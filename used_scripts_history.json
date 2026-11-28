@@ -344,7 +344,9 @@
     "The Mariana Trench's Abyss: Crushing Pressure of 8 Tons Per Square Inch! \ud83d\ude31",
     "The Elasmosaurus: Its Head Was Mistaken For Its TAIL! \ud83d\ude31",
     "The Terrifying Secret of Saint Croix's Glowing Waters! \ud83d\ude31",
-    "Stonefish Venom: Modern Killer vs. Ammonite's Armored Legacy! \ud83d\udc80"
+    "Stonefish Venom: Modern Killer vs. Ammonite's Armored Legacy! \ud83d\udc80",
+    "The Real-Life 'Sea Serpent' That Terrified Ancient Sailors! \ud83e\udd2f",
+    "WHO WINS: The Transparent Octopus vs. The Bioluminescent Hunter?! \u2694\ufe0f"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -691,7 +693,9 @@
     "The Mariana Trench's Challenger Deep is so extreme, its pressure could crush a submarine like a soda can! At 10,935 meters deep, it's over 2 kilometers farther from sea level than Mount Everest's peak. The pressure here is 111 MPa, or eight tons per square inch, feeling like 1,100 atmospheres! Even single-celled Monothalamea thrive here. What other mysteries could hide in the Mariana Trench's Challenger Deep? Let us know below because the Mariana Trench's Challenger Deep...",
     "The Elasmosaurus was so weird, paleontologist Edward Drinker Cope famously attached its head to its TAIL! This 10.3-meter ancient predator had a 7.1-meter neck, longer than an SUV, packed with 72 vertebrae \u2013 nearly double a modern giraffe's. Its slender skull sported large, fang-like front teeth, built for ambushing fish and smaller prey in the Late Cretaceous oceans. Imagine encountering this elongated monster! Which ancient ocean predator scares you most? Tell us below and subscribe because...",
     "Saint Croix's shimmering bioluminescent bay, a wonder on an island with 41,004 residents, faces a terrifying threat. This glowing ecosystem, where light pollution from its two 'Twin City' towns, Frederiksted and Christiansted, can extinguish the natural glow like flipping a switch. Runoff from the island's 355-meter Mount Eagle, like a silent poison, threatens this delicate balance. How long do you think these glowing waters can survive? Drop your guesses below and subscribe because Saint Croix's shimmering...",
-    "The Indo-Pacific Stonefish is the most venomous fish known; its stings are fatal to humans! This camouflaged menace could face an ancient ammonite, a shelled cephalopod that first appeared 410 million years ago. With over 10,000 species, ammonites used coiled shells to thrive for millions of years, vanishing 66 million years ago. Which ocean warrior, ancient or modern, do you prefer? Tell us and subscribe because the Indo-Pacific Stonefish is the most venomous fish known..."
+    "The Indo-Pacific Stonefish is the most venomous fish known; its stings are fatal to humans! This camouflaged menace could face an ancient ammonite, a shelled cephalopod that first appeared 410 million years ago. With over 10,000 species, ammonites used coiled shells to thrive for millions of years, vanishing 66 million years ago. Which ocean warrior, ancient or modern, do you prefer? Tell us and subscribe because the Indo-Pacific Stonefish is the most venomous fish known...",
+    "This creature, the world's longest ray-finned fish, inspired ancient sea serpent legends! Its body is ribbon-like, narrow, with magnificent crimson fins running its entire length. Imagine seeing this silver and blue giant undulating through the deep! Sailors mistook its movements for terrifying monsters. Can you guess this real-life 'sea serpent'? It\u2019s the Giant Oarfish! Which ocean mystery do you find most fascinating? Drop your answer and subscribe because this creature, the world's longest...",
+    "This 8-inch deep-sea octopus is completely transparent and sees through tubular eyes! The Telescope Octopus, Amphitretus pelagicus, looks right through its own head, a unique adaptation for spotting prey or predators like the deep-sea Dragonfish, which uses bioluminescent lures to hunt. While the 203mm octopus drifts, its translucent body offers camouflage from predators that can have razor-sharp fangs, making its survival a constant deep-sea duel. Which bizarre deep-sea adaptation do you find more incredible? Let us know below and subscribe because this 8-inch deep-sea octopus is completely transparent..."
   ],
   "used_fallbacks": {
     "facts": [],
@@ -846,7 +850,10 @@
     "elasmosaurus",
     "bioluminescent bays",
     "stonefish",
-    "ammonite"
+    "ammonite",
+    "giant oarfish",
+    "telescope octopus",
+    "dragonfish"
   ],
   "format_weights": {
     "weights": {
@@ -980,7 +987,9 @@
     "The Mariana Trench's Abyss: Crushing Pressure of 8 Tons Per Square Inch! \ud83d\ude31": "deep_dive",
     "The Elasmosaurus: Its Head Was Mistaken For Its TAIL! \ud83d\ude31": "deep_dive",
     "The Terrifying Secret of Saint Croix's Glowing Waters! \ud83d\ude31": "deep_dive",
-    "Stonefish Venom: Modern Killer vs. Ammonite's Armored Legacy! \ud83d\udc80": "duel"
+    "Stonefish Venom: Modern Killer vs. Ammonite's Armored Legacy! \ud83d\udc80": "duel",
+    "The Real-Life 'Sea Serpent' That Terrified Ancient Sailors! \ud83e\udd2f": "guess",
+    "WHO WINS: The Transparent Octopus vs. The Bioluminescent Hunter?! \u2694\ufe0f": "duel"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
