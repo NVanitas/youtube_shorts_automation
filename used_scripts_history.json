@@ -346,7 +346,9 @@
     "The Terrifying Secret of Saint Croix's Glowing Waters! \ud83d\ude31",
     "Stonefish Venom: Modern Killer vs. Ammonite's Armored Legacy! \ud83d\udc80",
     "The Real-Life 'Sea Serpent' That Terrified Ancient Sailors! \ud83e\udd2f",
-    "WHO WINS: The Transparent Octopus vs. The Bioluminescent Hunter?! \u2694\ufe0f"
+    "WHO WINS: The Transparent Octopus vs. The Bioluminescent Hunter?! \u2694\ufe0f",
+    "The Coconut Octopus: 2 TRUTHS and 1 LIE! Can you spot it? \ud83d\udc19",
+    "Guess the Mysterious Ocean GIANT Only Seen 296 Times! \ud83e\udd2f"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -695,7 +697,9 @@
     "Saint Croix's shimmering bioluminescent bay, a wonder on an island with 41,004 residents, faces a terrifying threat. This glowing ecosystem, where light pollution from its two 'Twin City' towns, Frederiksted and Christiansted, can extinguish the natural glow like flipping a switch. Runoff from the island's 355-meter Mount Eagle, like a silent poison, threatens this delicate balance. How long do you think these glowing waters can survive? Drop your guesses below and subscribe because Saint Croix's shimmering...",
     "The Indo-Pacific Stonefish is the most venomous fish known; its stings are fatal to humans! This camouflaged menace could face an ancient ammonite, a shelled cephalopod that first appeared 410 million years ago. With over 10,000 species, ammonites used coiled shells to thrive for millions of years, vanishing 66 million years ago. Which ocean warrior, ancient or modern, do you prefer? Tell us and subscribe because the Indo-Pacific Stonefish is the most venomous fish known...",
     "This creature, the world's longest ray-finned fish, inspired ancient sea serpent legends! Its body is ribbon-like, narrow, with magnificent crimson fins running its entire length. Imagine seeing this silver and blue giant undulating through the deep! Sailors mistook its movements for terrifying monsters. Can you guess this real-life 'sea serpent'? It\u2019s the Giant Oarfish! Which ocean mystery do you find most fascinating? Drop your answer and subscribe because this creature, the world's longest...",
-    "This 8-inch deep-sea octopus is completely transparent and sees through tubular eyes! The Telescope Octopus, Amphitretus pelagicus, looks right through its own head, a unique adaptation for spotting prey or predators like the deep-sea Dragonfish, which uses bioluminescent lures to hunt. While the 203mm octopus drifts, its translucent body offers camouflage from predators that can have razor-sharp fangs, making its survival a constant deep-sea duel. Which bizarre deep-sea adaptation do you find more incredible? Let us know below and subscribe because this 8-inch deep-sea octopus is completely transparent..."
+    "This 8-inch deep-sea octopus is completely transparent and sees through tubular eyes! The Telescope Octopus, Amphitretus pelagicus, looks right through its own head, a unique adaptation for spotting prey or predators like the deep-sea Dragonfish, which uses bioluminescent lures to hunt. While the 203mm octopus drifts, its translucent body offers camouflage from predators that can have razor-sharp fangs, making its survival a constant deep-sea duel. Which bizarre deep-sea adaptation do you find more incredible? Let us know below and subscribe because this 8-inch deep-sea octopus is completely transparent...",
+    "The coconut octopus can walk on two legs like a person! It also collects discarded coconut shells, using them as a portable fortress! And it can mimic a highly venomous sea snake to scare off predators. Two of those are true, one is a lie! Can you spot the fake superpower? Tell us below and subscribe because the...",
+    "This deep-sea creature, measuring up to 5.5 meters, has only been observed 296 times since 1976. It cruises with its enormous, rubbery mouth wide open, filtering plankton and jellyfish. Despite its size, it's the smallest of the three filter-feeding sharks and was only discovered in 1976. Can you guess this elusive ocean giant? Drop your answer below and subscribe, because this deep-sea creature..."
   ],
   "used_fallbacks": {
     "facts": [],
@@ -853,14 +857,16 @@
     "ammonite",
     "giant oarfish",
     "telescope octopus",
-    "dragonfish"
+    "dragonfish",
+    "coconut octopus",
+    "megamouth shark"
   ],
   "format_weights": {
     "weights": {
-      "deep_dive": 1.03,
-      "quiz": 0.7,
-      "duel": 1.01,
-      "guess": 1.24
+      "quiz": 0.69,
+      "duel": 0.98,
+      "deep_dive": 1.06,
+      "guess": 1.2
     },
     "top_titles": [
       "Who Wins: 20-Foot Crocodile vs. 160-Foot Deep Sea 'Jelly'?! \ud83e\udd2f",
@@ -870,10 +876,6 @@
       "Spot the Lie: Great White Shark's WEIRDEST Secrets! \ud83e\udd88"
     ],
     "stats": {
-      "deep_dive": {
-        "videos": 32,
-        "avg_views": 301
-      },
       "quiz": {
         "videos": 7,
         "avg_views": 167
@@ -882,12 +884,16 @@
         "videos": 17,
         "avg_views": 294
       },
+      "deep_dive": {
+        "videos": 32,
+        "avg_views": 324
+      },
       "guess": {
         "videos": 4,
         "avg_views": 410
       }
     },
-    "date": "2026-11-28"
+    "date": "2026-11-29"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -989,7 +995,9 @@
     "The Terrifying Secret of Saint Croix's Glowing Waters! \ud83d\ude31": "deep_dive",
     "Stonefish Venom: Modern Killer vs. Ammonite's Armored Legacy! \ud83d\udc80": "duel",
     "The Real-Life 'Sea Serpent' That Terrified Ancient Sailors! \ud83e\udd2f": "guess",
-    "WHO WINS: The Transparent Octopus vs. The Bioluminescent Hunter?! \u2694\ufe0f": "duel"
+    "WHO WINS: The Transparent Octopus vs. The Bioluminescent Hunter?! \u2694\ufe0f": "duel",
+    "The Coconut Octopus: 2 TRUTHS and 1 LIE! Can you spot it? \ud83d\udc19": "quiz",
+    "Guess the Mysterious Ocean GIANT Only Seen 296 Times! \ud83e\udd2f": "guess"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
