@@ -350,7 +350,8 @@
     "The Coconut Octopus: 2 TRUTHS and 1 LIE! Can you spot it? \ud83d\udc19",
     "Guess the Mysterious Ocean GIANT Only Seen 296 Times! \ud83e\udd2f",
     "Who has the DEADLIEST SUPERPOWER: Deep Sea Red Devil vs. 860-Volt Eel! \u26a1",
-    "1 Million Underwater Volcanoes Are Secretly Blasting Lava Right Now! \ud83c\udf0b"
+    "1 Million Underwater Volcanoes Are Secretly Blasting Lava Right Now! \ud83c\udf0b",
+    "The Viperfish Has Invisibility Powers Glowing In The Dark! \ud83d\udca1"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -703,7 +704,8 @@
     "The coconut octopus can walk on two legs like a person! It also collects discarded coconut shells, using them as a portable fortress! And it can mimic a highly venomous sea snake to scare off predators. Two of those are true, one is a lie! Can you spot the fake superpower? Tell us below and subscribe because the...",
     "This deep-sea creature, measuring up to 5.5 meters, has only been observed 296 times since 1976. It cruises with its enormous, rubbery mouth wide open, filtering plankton and jellyfish. Despite its size, it's the smallest of the three filter-feeding sharks and was only discovered in 1976. Can you guess this elusive ocean giant? Drop your answer below and subscribe, because this deep-sea creature...",
     "The Humboldt squid, a 1.5-meter 'Red Devil', can flash from red to white in milliseconds to disorient its prey. This predator of the deep Pacific hunts at 700 meters, its aggression notorious. Meanwhile, the freshwater electric eel unleashes a shocking 860-volt discharge! Its power helped invent the electric battery in 1800. Which creature\u2019s unique biological weapon is more impressive? Comment below and subscribe, because the Humboldt squid...",
-    "Submarine volcanoes spew seventy-five percent of Earth's total magma output beneath the waves. Over one million of these hidden monsters rest on the seafloor, with seventy-five thousand rising more than one kilometer tall! Surprisingly, hot hydrothermal vents around them host abundant biological life in total darkness. Which underwater threat terrifies you the most? Drop your answer below and subscribe before sailing over hidden"
+    "Submarine volcanoes spew seventy-five percent of Earth's total magma output beneath the waves. Over one million of these hidden monsters rest on the seafloor, with seventy-five thousand rising more than one kilometer tall! Surprisingly, hot hydrothermal vents around them host abundant biological life in total darkness. Which underwater threat terrifies you the most? Drop your answer below and subscribe before sailing over hidden",
+    "The 30 centimeter viperfish uses glowing belly organs to become completely invisible from below. Floating at 200 meters deep in twilight oceans, rows of photophores match the exact sunlight filtering down through the water. Which of these bizarre deep sea hunters would scare you the most? Drop your answer below and subscribe because"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -866,41 +868,42 @@
     "megamouth shark",
     "humboldt squid",
     "electric eel",
-    "underwater volcanoes erupting"
+    "underwater volcanoes erupting",
+    "viperfish"
   ],
   "format_weights": {
     "weights": {
-      "duel": 1.06,
-      "deep_dive": 1.01,
-      "guess": 1.16,
-      "quiz": 0.73
+      "deep_dive": 0.96,
+      "duel": 1.04,
+      "guess": 1.42,
+      "quiz": 0.71
     },
     "top_titles": [
       "Who Wins: 20-Foot Crocodile vs. 160-Foot Deep Sea 'Jelly'?! \ud83e\udd2f",
       "The Goblin Shark: Its Mouth DETACHES To Eat! \ud83e\udd2f",
       "The Ancient Ocean Monster So Weird, Scientists Put Its Head On Its Tail! \ud83e\udd2f",
-      "Stonefish Venom: Modern Killer vs. Ammonite's Armored Legacy! \ud83d\udc80",
-      "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88"
+      "Guess the Mysterious Ocean GIANT Only Seen 296 Times! \ud83e\udd2f",
+      "Stonefish Venom: Modern Killer vs. Ammonite's Armored Legacy! \ud83d\udc80"
     ],
     "stats": {
-      "duel": {
-        "videos": 18,
-        "avg_views": 343
-      },
       "deep_dive": {
         "videos": 32,
         "avg_views": 324
       },
+      "duel": {
+        "videos": 17,
+        "avg_views": 354
+      },
       "guess": {
-        "videos": 4,
-        "avg_views": 410
+        "videos": 5,
+        "avg_views": 568
       },
       "quiz": {
         "videos": 6,
         "avg_views": 190
       }
     },
-    "date": "2026-12-01"
+    "date": "2026-12-02"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1006,7 +1009,8 @@
     "The Coconut Octopus: 2 TRUTHS and 1 LIE! Can you spot it? \ud83d\udc19": "quiz",
     "Guess the Mysterious Ocean GIANT Only Seen 296 Times! \ud83e\udd2f": "guess",
     "Who has the DEADLIEST SUPERPOWER: Deep Sea Red Devil vs. 860-Volt Eel! \u26a1": "duel",
-    "1 Million Underwater Volcanoes Are Secretly Blasting Lava Right Now! \ud83c\udf0b": "deep_dive"
+    "1 Million Underwater Volcanoes Are Secretly Blasting Lava Right Now! \ud83c\udf0b": "deep_dive",
+    "The Viperfish Has Invisibility Powers Glowing In The Dark! \ud83d\udca1": "deep_dive"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
