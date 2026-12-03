@@ -351,7 +351,8 @@
     "Guess the Mysterious Ocean GIANT Only Seen 296 Times! \ud83e\udd2f",
     "Who has the DEADLIEST SUPERPOWER: Deep Sea Red Devil vs. 860-Volt Eel! \u26a1",
     "1 Million Underwater Volcanoes Are Secretly Blasting Lava Right Now! \ud83c\udf0b",
-    "The Viperfish Has Invisibility Powers Glowing In The Dark! \ud83d\udca1"
+    "The Viperfish Has Invisibility Powers Glowing In The Dark! \ud83d\udca1",
+    "The Permian Extinction Killed 81 Percent of Ocean Life! \ud83d\udc80"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -705,7 +706,8 @@
     "This deep-sea creature, measuring up to 5.5 meters, has only been observed 296 times since 1976. It cruises with its enormous, rubbery mouth wide open, filtering plankton and jellyfish. Despite its size, it's the smallest of the three filter-feeding sharks and was only discovered in 1976. Can you guess this elusive ocean giant? Drop your answer below and subscribe, because this deep-sea creature...",
     "The Humboldt squid, a 1.5-meter 'Red Devil', can flash from red to white in milliseconds to disorient its prey. This predator of the deep Pacific hunts at 700 meters, its aggression notorious. Meanwhile, the freshwater electric eel unleashes a shocking 860-volt discharge! Its power helped invent the electric battery in 1800. Which creature\u2019s unique biological weapon is more impressive? Comment below and subscribe, because the Humboldt squid...",
     "Submarine volcanoes spew seventy-five percent of Earth's total magma output beneath the waves. Over one million of these hidden monsters rest on the seafloor, with seventy-five thousand rising more than one kilometer tall! Surprisingly, hot hydrothermal vents around them host abundant biological life in total darkness. Which underwater threat terrifies you the most? Drop your answer below and subscribe before sailing over hidden",
-    "The 30 centimeter viperfish uses glowing belly organs to become completely invisible from below. Floating at 200 meters deep in twilight oceans, rows of photophores match the exact sunlight filtering down through the water. Which of these bizarre deep sea hunters would scare you the most? Drop your answer below and subscribe because"
+    "The 30 centimeter viperfish uses glowing belly organs to become completely invisible from below. Floating at 200 meters deep in twilight oceans, rows of photophores match the exact sunlight filtering down through the water. Which of these bizarre deep sea hunters would scare you the most? Drop your answer below and subscribe because",
+    "The Permian Triassic extinction event wiped out eighty one percent of all marine species in the oceans. Massive volcanic eruptions from the Siberian Traps released up to twelve thousand gigatonnes of carbon, turning ancient waters suffocating and acidic. Which of these vanished prehistoric creatures fascinates you the most? Drop your comment below and subscribe because the Permian Triassic extinction event"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -869,7 +871,8 @@
     "humboldt squid",
     "electric eel",
     "underwater volcanoes erupting",
-    "viperfish"
+    "viperfish",
+    "the great dying mass extinction"
   ],
   "format_weights": {
     "weights": {
@@ -896,14 +899,14 @@
       },
       "guess": {
         "videos": 5,
-        "avg_views": 568
+        "avg_views": 569
       },
       "quiz": {
         "videos": 6,
         "avg_views": 190
       }
     },
-    "date": "2026-12-02"
+    "date": "2026-12-03"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1010,7 +1013,8 @@
     "Guess the Mysterious Ocean GIANT Only Seen 296 Times! \ud83e\udd2f": "guess",
     "Who has the DEADLIEST SUPERPOWER: Deep Sea Red Devil vs. 860-Volt Eel! \u26a1": "duel",
     "1 Million Underwater Volcanoes Are Secretly Blasting Lava Right Now! \ud83c\udf0b": "deep_dive",
-    "The Viperfish Has Invisibility Powers Glowing In The Dark! \ud83d\udca1": "deep_dive"
+    "The Viperfish Has Invisibility Powers Glowing In The Dark! \ud83d\udca1": "deep_dive",
+    "The Permian Extinction Killed 81 Percent of Ocean Life! \ud83d\udc80": "deep_dive"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
