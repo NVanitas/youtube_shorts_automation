@@ -1,30 +1,26 @@
 # Relatório do canal - 04/12/2026
 
 ## Números
-- Inscritos: **65** | Views totais: **46.877** | Vídeos: 176
+- Inscritos: **65** | Views totais: **46.919** | Vídeos: 176
 - Últimos 80 Shorts (com 3+ dias): média **373** views, 12 passaram de 1.000, 36 travaram abaixo de 100
 - Taxa de likes: **1,30%** (Shorts que viralizam costumam ter 3-5%+)
 
 ## Monetização (YouTube Partner Program, caminho Shorts)
-- Views de Shorts publicados nos últimos 90 dias (aprox.): **43.264**
-- Nível completo (anúncios): 65/1.000 inscritos e 43.264/10.000.000 views em 90 dias
-- Nível inicial (Super Thanks, membros, Shopping): 65/500 inscritos e 43.264/3.000.000 views em 90 dias
-
-## ⚠️ ALERTA: comentários desativados
-- 100% dos vídeos recentes estão com comentários DESATIVADOS. Os roteiros pedem "comente abaixo" e o YouTube usa comentários como sinal de engajamento.
-- Verifique no YouTube Studio > Conteúdo > (vídeo) > Detalhes > Comentários, e em Configurações > Comunidade > Padrões. Se o YouTube desativou por "proteção de menores", a voz infantil + mascote criança podem ser a causa (o teste A/B de voz ajuda a confirmar).
+- Views de Shorts publicados nos últimos 90 dias (aprox.): **43.330**
+- Nível completo (anúncios): 65/1.000 inscritos e 43.330/10.000.000 views em 90 dias
+- Nível inicial (Super Thanks, membros, Shopping): 65/500 inscritos e 43.330/3.000.000 views em 90 dias
 
 ## O que o estrategista aprendeu
 
-Analisando os dados, percebemos que os Shorts de melhor desempenho focam em animais específicos com características bizarras reais ou duelos diretos, mantendo a duração entre 33 e 41 segundos. Em contrapartida, os piores vídeos falharam porque usaram temas abstratos, conceitos vagos como 'aliens' ou 'imortais', e foram penalizados pelo algoritmo logo no início. Para crescer, evite perguntas genéricas e clickbaits vazios, apostando em batalhas marinhas e fatos biológicos chocantes logo na primeira frase.
+Os vídeos de melhor desempenho focam em criaturas reais específicas com superpoderes biológicos bizarros e usam títulos diretos com números ou confrontos claros ('Quem Vence', 'Adivinhe'). Em contrapartida, os piores vídeos falharam porque usaram termos vagos e sensacionalistas de 'ficção científica' (como alienígenas imortais ou sombras vivas) e iniciaram com perguntas retóricas abstratas em vez de fatos concretos.
 
 Regras aplicadas automaticamente aos próximos roteiros:
-1. Keep video length between 33 and 41 seconds to maintain the optimal retention sweet spot.
-2. Focus topics on specific, weird animal behaviors rather than abstract concepts or generic quizzes.
-3. Use direct head-to-head showdowns or bizarre anatomical facts like detachable jaws and cookiecutter bites.
-4. Avoid sensationalist clickbait words like 'immortal', 'aliens', or 'shadows' that fail to deliver concrete ocean facts.
-5. Start titles with high-stakes action formats like 'Who Wins' or a shocking physiological reveal followed by an emoji.
-6. Ensure the first sentence plunges straight into the bizarre animal fact without preamble or generic introductory questions.
+1. Focus topics on specific, weird biological superpowers like detachable jaws or biting chunks out of whales, not vague concepts like living shadows.
+2. Start titles with high-stakes formats like 'Who Wins:', 'Guess the', or direct shocking facts instead of abstract questions.
+3. Open the very first sentence with concrete measurements, exact sizes, or specific physical actions rather than rhetorical questions.
+4. Never use clickbaity sci-fi buzzwords like 'immortal aliens' or 'shape-shifters' in titles; stick to real biological anomalies.
+5. Keep video durations strictly between 33 and 41 seconds to ensure optimal pacing based on the best-performing templates.
+6. Frame comparisons around tangible matchups such as specific crocodiles versus siphonophores, avoiding broad prehistoric versus modern debates.
 
 ## Top 5 recentes
 - 1254 views, 31 likes - The Goblin Shark: Its Mouth DETACHES To Eat! 🤯

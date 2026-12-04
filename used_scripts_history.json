@@ -352,7 +352,8 @@
     "Who has the DEADLIEST SUPERPOWER: Deep Sea Red Devil vs. 860-Volt Eel! \u26a1",
     "1 Million Underwater Volcanoes Are Secretly Blasting Lava Right Now! \ud83c\udf0b",
     "The Viperfish Has Invisibility Powers Glowing In The Dark! \ud83d\udca1",
-    "The Permian Extinction Killed 81 Percent of Ocean Life! \ud83d\udc80"
+    "The Permian Extinction Killed 81 Percent of Ocean Life! \ud83d\udc80",
+    "The Lionfish Has Venomous Spines That Are Pure Pure Chaos! \ud83e\udd81"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -707,7 +708,8 @@
     "The Humboldt squid, a 1.5-meter 'Red Devil', can flash from red to white in milliseconds to disorient its prey. This predator of the deep Pacific hunts at 700 meters, its aggression notorious. Meanwhile, the freshwater electric eel unleashes a shocking 860-volt discharge! Its power helped invent the electric battery in 1800. Which creature\u2019s unique biological weapon is more impressive? Comment below and subscribe, because the Humboldt squid...",
     "Submarine volcanoes spew seventy-five percent of Earth's total magma output beneath the waves. Over one million of these hidden monsters rest on the seafloor, with seventy-five thousand rising more than one kilometer tall! Surprisingly, hot hydrothermal vents around them host abundant biological life in total darkness. Which underwater threat terrifies you the most? Drop your answer below and subscribe before sailing over hidden",
     "The 30 centimeter viperfish uses glowing belly organs to become completely invisible from below. Floating at 200 meters deep in twilight oceans, rows of photophores match the exact sunlight filtering down through the water. Which of these bizarre deep sea hunters would scare you the most? Drop your answer below and subscribe because",
-    "The Permian Triassic extinction event wiped out eighty one percent of all marine species in the oceans. Massive volcanic eruptions from the Siberian Traps released up to twelve thousand gigatonnes of carbon, turning ancient waters suffocating and acidic. Which of these vanished prehistoric creatures fascinates you the most? Drop your comment below and subscribe because the Permian Triassic extinction event"
+    "The Permian Triassic extinction event wiped out eighty one percent of all marine species in the oceans. Massive volcanic eruptions from the Siberian Traps released up to twelve thousand gigatonnes of carbon, turning ancient waters suffocating and acidic. Which of these vanished prehistoric creatures fascinates you the most? Drop your comment below and subscribe because the Permian Triassic extinction event",
+    "Touching a lionfish unleashes pure neurological agony straight into your bloodstream. Native to Indo Pacific coral reefs this invasive predator wreaks havoc across the Caribbean Sea. Each spine acts like a hypodermic needle delivering agonizing neurotoxins. Which of these invasive fish would terrify you most in the wild? Drop your answer below and subscribe because the red lionfish sports ostentatious dorsal fins tipped with venomous spines for ultimate defense."
   ],
   "used_fallbacks": {
     "facts": [],
@@ -872,27 +874,24 @@
     "electric eel",
     "underwater volcanoes erupting",
     "viperfish",
-    "the great dying mass extinction"
+    "the great dying mass extinction",
+    "lionfish"
   ],
   "format_weights": {
     "weights": {
-      "deep_dive": 0.96,
-      "duel": 1.04,
-      "guess": 1.42,
-      "quiz": 0.71
+      "duel": 0.98,
+      "guess": 1.36,
+      "deep_dive": 1.01,
+      "quiz": 0.68
     },
     "top_titles": [
       "Who Wins: 20-Foot Crocodile vs. 160-Foot Deep Sea 'Jelly'?! \ud83e\udd2f",
       "The Goblin Shark: Its Mouth DETACHES To Eat! \ud83e\udd2f",
+      "The Viperfish Has Invisibility Powers Glowing In The Dark! \ud83d\udca1",
       "The Ancient Ocean Monster So Weird, Scientists Put Its Head On Its Tail! \ud83e\udd2f",
-      "Guess the Mysterious Ocean GIANT Only Seen 296 Times! \ud83e\udd2f",
-      "Stonefish Venom: Modern Killer vs. Ammonite's Armored Legacy! \ud83d\udc80"
+      "Guess the Mysterious Ocean GIANT Only Seen 296 Times! \ud83e\udd2f"
     ],
     "stats": {
-      "deep_dive": {
-        "videos": 32,
-        "avg_views": 324
-      },
       "duel": {
         "videos": 17,
         "avg_views": 354
@@ -901,12 +900,16 @@
         "videos": 5,
         "avg_views": 569
       },
+      "deep_dive": {
+        "videos": 32,
+        "avg_views": 363
+      },
       "quiz": {
         "videos": 6,
         "avg_views": 190
       }
     },
-    "date": "2026-12-03"
+    "date": "2026-12-04"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1014,7 +1017,8 @@
     "Who has the DEADLIEST SUPERPOWER: Deep Sea Red Devil vs. 860-Volt Eel! \u26a1": "duel",
     "1 Million Underwater Volcanoes Are Secretly Blasting Lava Right Now! \ud83c\udf0b": "deep_dive",
     "The Viperfish Has Invisibility Powers Glowing In The Dark! \ud83d\udca1": "deep_dive",
-    "The Permian Extinction Killed 81 Percent of Ocean Life! \ud83d\udc80": "deep_dive"
+    "The Permian Extinction Killed 81 Percent of Ocean Life! \ud83d\udc80": "deep_dive",
+    "The Lionfish Has Venomous Spines That Are Pure Pure Chaos! \ud83e\udd81": "deep_dive"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1037,5 +1041,37 @@
     "_-PkMuju0w8",
     "pSv2zPUNKec",
     "2po0QbCHKZM"
-  ]
+  ],
+  "strategy": {
+    "rules": [
+      "Focus topics on specific, weird biological superpowers like detachable jaws or biting chunks out of whales, not vague concepts like living shadows.",
+      "Start titles with high-stakes formats like 'Who Wins:', 'Guess the', or direct shocking facts instead of abstract questions.",
+      "Open the very first sentence with concrete measurements, exact sizes, or specific physical actions rather than rhetorical questions.",
+      "Never use clickbaity sci-fi buzzwords like 'immortal aliens' or 'shape-shifters' in titles; stick to real biological anomalies.",
+      "Keep video durations strictly between 33 and 41 seconds to ensure optimal pacing based on the best-performing templates.",
+      "Frame comparisons around tangible matchups such as specific crocodiles versus siphonophores, avoiding broad prehistoric versus modern debates."
+    ],
+    "summary_pt": "Os v\u00eddeos de melhor desempenho focam em criaturas reais espec\u00edficas com superpoderes biol\u00f3gicos bizarros e usam t\u00edtulos diretos com n\u00fameros ou confrontos claros ('Quem Vence', 'Adivinhe'). Em contrapartida, os piores v\u00eddeos falharam porque usaram termos vagos e sensacionalistas de 'fic\u00e7\u00e3o cient\u00edfica' (como alien\u00edgenas imortais ou sombras vivas) e iniciaram com perguntas ret\u00f3ricas abstratas em vez de fatos concretos.",
+    "date": "2026-12-04"
+  },
+  "uploads": [
+    {
+      "date": "2026-12-04",
+      "video_id": "aOrVeBLiG6A",
+      "title": "The Lionfish Has Venomous Spines That Are Pure Pure Chaos! \ud83e\udd81",
+      "category": "deep_dive",
+      "hook_text": "PURE NEUROLOGICAL AGONY",
+      "variants": {
+        "voice": "narrator"
+      }
+    }
+  ],
+  "video_meta": {
+    "aOrVeBLiG6A": {
+      "variants": {
+        "voice": "narrator"
+      },
+      "date": "2026-12-04"
+    }
+  }
 }
