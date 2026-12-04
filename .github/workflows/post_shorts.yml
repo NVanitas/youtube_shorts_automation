@@ -66,11 +66,15 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          # Facebook + Instagram Reels cross-posting (META_SETUP.md). Empty secrets = skipped.
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: |
-          # Automatically generates a new 'facts' video and uploads it
+          # Automatically generates a new 'facts' video, uploads it and cross-posts it as Reels
           python main.py --niche facts --upload
 
-      - name: Archive published Short (weekly compilation + TikTok/Reels reposting)
+      - name: Archive published Short (weekly compilation + TikTok reposting)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

@@ -112,18 +112,43 @@ def already_posted_today():
     return posted >= POSTS_PER_DAY
 
 
-def record_upload(url, script_data, variants):
-    """Logs the upload and the A/B variants it used, so the strategist can compare real results."""
+def record_upload(url, script_data, variants, crosspost=None):
+    """Logs the upload, the A/B variants it used (so the strategist can compare real results)
+    and the Facebook/Instagram Reel ids it was cross-posted as."""
     from script_generator import load_history, save_history
     history = load_history()
     video_id = url.rstrip("/").split("/")[-1]
     entry = {"date": _today_utc(), "video_id": video_id, "title": script_data.get("title", ""),
              "category": script_data.get("category"), "hook_text": script_data.get("hook_text", ""),
              "variants": variants}
+    meta = {"variants": variants, "date": entry["date"]}
+    if crosspost:
+        entry["crosspost"] = meta["crosspost"] = crosspost
     history.setdefault("uploads", []).append(entry)
     history["uploads"] = history["uploads"][-400:]
-    history.setdefault("video_meta", {})[video_id] = {"variants": variants, "date": entry["date"]}
+    history.setdefault("video_meta", {})[video_id] = meta
     save_history(history)
+
+
+def social_caption(script_data):
+    """Caption for Facebook/Instagram Reels and TikTok: title, follow line, specific + broad hashtags."""
+    subjects = script_data.get("subjects") or []
+    hashtags = [re.sub(r"[^a-z0-9]", "", s.split("(")[0].lower()) for s in subjects]
+    hashtags = [h for h in hashtags if h] + ["deepsea", "ocean", "marinebiology", "animalfacts", "fyp"]
+    hashtags = list(dict.fromkeys(hashtags))
+    return (f"{script_data.get('title', '').strip()}\n\n"
+            "🌊 Follow for a new deep sea fact every day!\n\n"
+            + " ".join(f"#{h}" for h in hashtags))
+
+
+def crosspost_short(final_video, caption):
+    """Facebook + Instagram Reels (cross_poster.py). Never raises, never blocks the YouTube flow."""
+    try:
+        import cross_poster
+        return cross_poster.post_everywhere(final_video, caption)
+    except Exception as e:
+        print(f"[CROSSPOST] Skipped: {e}")
+        return {}
 
 
 def replace_bad_scenes(niche_key, scenes, bg_assets, bad_scenes, video_dir, render_no, media):
@@ -313,11 +338,13 @@ def run_pipeline(niche_key, topic=None, whisper_model="base", auto_upload=False)
         return True
     uploaded_url = upload_video(niche_key, script_data, final_video)
     if uploaded_url:
+        caption = social_caption(script_data)
+        crosspost = crosspost_short(final_video, caption)
         try:
-            record_upload(uploaded_url, script_data, variants)
+            record_upload(uploaded_url, script_data, variants, crosspost)
         except Exception as re_err:
             print(f"[HISTORY] Could not record upload: {re_err}")
-        archive_published_short(final_video, script_data, uploaded_url)
+        archive_published_short(final_video, script_data, uploaded_url, caption)
         # Clean up local project directories to save space if upload was successful
         print(f"\n[CLEANUP] Deleting local video files to save disk space...")
         import gc
@@ -327,9 +354,9 @@ def run_pipeline(niche_key, topic=None, whisper_model="base", auto_upload=False)
     return bool(uploaded_url)
 
 
-def archive_published_short(final_video, script_data, url):
+def archive_published_short(final_video, script_data, url, caption=None):
     """Keeps a copy of every published Short in published/ (uploaded by CI to the 'shorts-archive'
-    GitHub release) for the weekly long-form compilation and for reposting on TikTok/Reels."""
+    GitHub release) for the weekly long-form compilation and for reposting on TikTok."""
     import json
     from config import BASE_DIR
     published = BASE_DIR / "published"
@@ -337,18 +364,15 @@ def archive_published_short(final_video, script_data, url):
     video_id = url.rstrip("/").split("/")[-1]
     stem = f"{datetime.now():%Y-%m-%d}_{video_id}"
     shutil.copy(final_video, published / f"{stem}.mp4")
-    subjects = script_data.get("subjects") or []
-    hashtags = [re.sub(r"[^a-z0-9]", "", s.split("(")[0].lower()) for s in subjects]
-    hashtags = [h for h in hashtags if h] + ["deepsea", "ocean", "marinebiology", "animalfacts", "fyp"]
     meta = {
         "video_id": video_id,
         "url": url,
         "date": f"{datetime.now():%Y-%m-%d}",
         "title": script_data.get("title", ""),
         "script": script_data.get("script", ""),
-        "subjects": subjects,
-        # Ready-to-paste caption for TikTok / Instagram Reels
-        "social_caption": f"{script_data.get('title', '')} " + " ".join(f"#{h}" for h in hashtags),
+        "subjects": script_data.get("subjects") or [],
+        # Ready-to-paste caption for TikTok (Facebook/Instagram Reels are posted automatically)
+        "social_caption": caption or social_caption(script_data),
     }
     with open(published / f"{stem}.json", "w", encoding="utf-8") as f:
         json.dump(meta, f, indent=2, ensure_ascii=False)
