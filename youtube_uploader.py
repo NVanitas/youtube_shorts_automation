@@ -19,7 +19,8 @@ if sys.platform == "win32":
 # YouTube Upload OAuth Scopes (Upload + Commenting)
 SCOPES = [
     'https://www.googleapis.com/auth/youtube.upload',
-    'https://www.googleapis.com/auth/youtube.force-ssl'
+    'https://www.googleapis.com/auth/youtube.force-ssl',
+    'https://www.googleapis.com/auth/yt-analytics.readonly'  # retention data for channel_strategist.py
 ]
 
 def get_authenticated_service():

@@ -40,6 +40,8 @@ def print_banner():
 # swapped between renders); if the script itself is the problem a new one is written.
 MAX_SCRIPT_ROUNDS = 2
 MAX_RENDERS_PER_SCRIPT = 2
+# Minimum AI video score (0-10) for the last-resort fallback render
+FALLBACK_MIN_SCORE = 4.5
 
 
 def prepare_effects_assets():
@@ -83,14 +85,42 @@ def prepare_effects_assets():
 
 
 def learn_from_channel_performance():
-    """Refreshes format weights from real view counts (once a day, never fatal)."""
+    """Refreshes format weights (daily) and the strategist's lessons + A/B results (weekly). Never fatal."""
     import performance_tracker
+    import channel_strategist
     from script_generator import load_history, save_history
     history = load_history()
-    date_before = history.get("format_weights", {}).get("date")
+    before = (history.get("format_weights", {}).get("date"), history.get("strategy", {}).get("date"))
     performance_tracker.refresh(history)
-    if history.get("format_weights", {}).get("date") != date_before:
+    channel_strategist.run(history)
+    if (history.get("format_weights", {}).get("date"), history.get("strategy", {}).get("date")) != before:
         save_history(history)
+
+
+def _today_utc():
+    from datetime import timezone
+    return datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+
+def already_posted_today():
+    """True when a Short was already uploaded today (UTC), so the backup cron run does nothing."""
+    from script_generator import load_history
+    uploads = load_history().get("uploads", [])
+    return bool(uploads) and uploads[-1].get("date") == _today_utc()
+
+
+def record_upload(url, script_data, variants):
+    """Logs the upload and the A/B variants it used, so the strategist can compare real results."""
+    from script_generator import load_history, save_history
+    history = load_history()
+    video_id = url.rstrip("/").split("/")[-1]
+    entry = {"date": _today_utc(), "video_id": video_id, "title": script_data.get("title", ""),
+             "category": script_data.get("category"), "hook_text": script_data.get("hook_text", ""),
+             "variants": variants}
+    history.setdefault("uploads", []).append(entry)
+    history["uploads"] = history["uploads"][-400:]
+    history.setdefault("video_meta", {})[video_id] = {"variants": variants, "date": entry["date"]}
+    save_history(history)
 
 
 def replace_bad_scenes(niche_key, scenes, bg_assets, bad_scenes, video_dir, render_no, media):
@@ -120,6 +150,10 @@ def run_pipeline(niche_key, topic=None, whisper_model="base", auto_upload=False)
         print(f"Error: Niche '{niche_key}' is not configured.")
         return False
 
+    if auto_upload and not topic and already_posted_today():
+        print("\n[SCHEDULE] A Short was already published today. Nothing to do (backup run).")
+        return True
+
     niche_name = NICHES[niche_key]["name"]
     print(f"\n[1/6] Starting pipeline for Niche: '{niche_name}'")
     prepare_effects_assets()
@@ -127,10 +161,21 @@ def run_pipeline(niche_key, topic=None, whisper_model="base", auto_upload=False)
 
     import quality_checker
     import ai_reviewer
+    import experiments
+    from script_generator import load_history
+
+    # A/B test variants for this Short (same for every render of this run)
+    variants = experiments.pick_variants(load_history(), niche_key)
+    if variants:
+        print(f"[EXPERIMENT] Variants for this Short: {variants}")
+    voice_settings = experiments.settings("voice", variants.get("voice")) if variants.get("voice") else None
 
     timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
     round_dirs = []
     best = None  # (ai_score, video_path, script_data) of the best fallback candidate
+    # Last resort so a strict AI review of the footage doesn't cost a whole day without a post:
+    # technically sound, factually OK, AI score >= FALLBACK_MIN_SCORE
+    fallback = None
     approved = None
     ai_rejected_before = False
 
@@ -156,7 +201,7 @@ def run_pipeline(niche_key, topic=None, whisper_model="base", auto_upload=False)
 
         try:
             # Step 2: Voiceover Generation
-            voiceover_path = generate_voice(niche_key, script_text, video_dir)
+            voiceover_path = generate_voice(niche_key, script_text, video_dir, voice_settings=voice_settings)
 
             # Step 3: Subtitle Generation (Whisper word-level transcription)
             print("\n[3/6] Starting audio transcription and subtitle styling...")
@@ -187,7 +232,8 @@ def run_pipeline(niche_key, topic=None, whisper_model="base", auto_upload=False)
             # Step 5: Video Composition + audio loudness normalization
             print(f"\n[5/6] Compiling final video (script {script_round}, render {render_no})...")
             try:
-                final_video = compose_video(niche_key, bg_assets, voiceover_path, bg_music_path, subtitles_path, video_dir, scenes=scenes)
+                final_video = compose_video(niche_key, bg_assets, voiceover_path, bg_music_path, subtitles_path, video_dir,
+                                            scenes=scenes, hook_text=script_data.get("hook_text"))
                 quality_checker.normalize_loudness(final_video)
             except Exception as e:
                 print(f"Video composition failed: {e}")
@@ -218,6 +264,11 @@ def run_pipeline(niche_key, topic=None, whisper_model="base", auto_upload=False)
                          and review["scores"]["visual_match"] >= ai_reviewer.MIN_VISUAL_SCORE - 1)
             if near_miss and (best is None or review["score"] > best[0]):
                 best = (review["score"], candidate, script_data, video_dir)
+            facts_ok = not (review and review["script_problem"])
+            fallback_score = review["score"] if review else ai_reviewer.MIN_VIDEO_SCORE
+            if (tech_passed and facts_ok and fallback_score >= FALLBACK_MIN_SCORE
+                    and (fallback is None or fallback_score > fallback[0])):
+                fallback = (fallback_score, candidate, script_data, video_dir)
 
             if review and review["script_problem"]:
                 print("[QUALITY LOOP] Script problem (hook/facts). Writing a new script...")
@@ -234,6 +285,11 @@ def run_pipeline(niche_key, topic=None, whisper_model="base", auto_upload=False)
     if not approved and best and best[0] >= ai_reviewer.MIN_VIDEO_SCORE - 1:
         print(f"\n[QUALITY LOOP] No render fully approved; using best candidate (AI score {best[0]}/10).")
         approved = best[1:]
+    # Posting every day matters more than a perfect footage match: use the best sound, accurate render
+    if not approved and fallback:
+        print(f"\n[QUALITY LOOP] Using fallback render (AI score {fallback[0]}/10): technically OK and "
+              "factually accurate, but the AI editor wanted better footage.")
+        approved = fallback[1:]
 
     if not approved:
         print("\n" + "=" * 60)
@@ -252,6 +308,10 @@ def run_pipeline(niche_key, topic=None, whisper_model="base", auto_upload=False)
         return True
     uploaded_url = upload_video(niche_key, script_data, final_video)
     if uploaded_url:
+        try:
+            record_upload(uploaded_url, script_data, variants)
+        except Exception as re_err:
+            print(f"[HISTORY] Could not record upload: {re_err}")
         archive_published_short(final_video, script_data, uploaded_url)
         # Clean up local project directories to save space if upload was successful
         print(f"\n[CLEANUP] Deleting local video files to save disk space...")

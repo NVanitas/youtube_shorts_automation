@@ -28,11 +28,12 @@ NICHES = {
         "margin_v": 750,             # Perfect center vertical positioning (no collision with top header or bottom CTA)
         "prompt_template": """
 Create a viral, highly engaging, educational YouTube Shorts script in English for a general audience about the sub-category given below (deep sea creatures, prehistoric ocean animals, animal superpowers, or strange ocean mysteries). Every fact MUST be scientifically accurate and specific (real names, real numbers) - no vague or invented claims.
-You MUST respond with a raw JSON object ONLY, containing exactly three keys: "title", "script", and "scenes".
+You MUST respond with a raw JSON object ONLY, containing exactly four keys: "title", "hook_text", "script", and "scenes".
 
 JSON Format:
 {
   "title": "A viral, curiosity-driven YouTube Short title in English with 1 emoji (e.g. The Real Monsters Living Inside Deep Sea Volcanoes! 🌋)",
+  "hook_text": "3-6 word on-screen text shown over the first 3 seconds (e.g. ITS JAW SHOOTS OUT TO EAT)",
   "script": "The full voiceover script text",
   "scenes": [
     {
@@ -45,9 +46,15 @@ JSON Format:
 RULES for "title":
 - Focus on bizarre, mysterious, or shocking nature facts (deep sea monsters, weird animal biology, strange natural phenomena).
 - Make it impossible to scroll past. Include 1 relevant emoji.
+- Prefer a bold, specific STATEMENT over a question (on this channel statement titles get ~2.5x the views of question titles).
+
+RULES for "hook_text":
+- 3 to 6 words, the single most shocking concrete claim of the video, readable in under 1 second with the sound off.
+- It must make sense on its own over the first clip (which shows the creature). Use a number or a vivid verb when possible.
+- Do NOT copy the title or the first sentence word for word. No emojis, no hashtags, no question marks.
 
 RULES for "script":
-- Keep it under 65-75 words so it fits in a fast-paced 16-20 second video.
+- Keep it between 75 and 90 words so it fits in a fast-paced 30-40 second video (on this channel 30-45s Shorts get far more views than 20-29s ones).
 - The script MUST follow this winning structure:
   1. INSTANT HOOK (0-2s): A specific, concrete, shocking claim in the FIRST sentence, naming the creature or thing (e.g. "This fish can swallow prey twice its own size." or "A sperm whale dives two kilometers down to fight a colossal squid."). NEVER start with "Did you know", "Get ready", "Imagine" or any other generic opener.
   2. 2 PUNCHY BIZARRE FACTS: Vivid analogies (e.g. "pressure like an elephant stepping on your thumb", "shoots pure boiling acid").
@@ -102,6 +109,11 @@ RULES for "keywords":
 """
     }
 }
+
+# Animated "SUBSCRIBE + bell" outro over the last 3.5s. Off: it covered the footage and cut the music,
+# so viewers swiped away at the end instead of letting the Short loop (rewatches drive Shorts reach).
+# The script still asks for the subscribe verbally.
+END_CTA_ENABLED = False
 
 # General Subtitle ASS Style template
 ASS_STYLE_TEMPLATE = """[Script Info]

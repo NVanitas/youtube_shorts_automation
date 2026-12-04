@@ -2,12 +2,20 @@ name: Generate and Post YouTube Short
 
 on:
   schedule:
-    # 1 post/day: fewer, more distinct videos beat 3 near-duplicates (YouTube suppresses repetitive channels)
-    - cron: '0 17 * * *' # 12:00 PM EST / 14:00 BRT (US Lunch)
+    # 1 post/day: fewer, more distinct videos beat 3 near-duplicates (YouTube suppresses repetitive channels).
+    # Off-the-hour minutes: GitHub delays (or drops) schedules at :00 the most.
+    - cron: '37 15 * * *' # 10:37 AM EST / 12:37 BRT
+    # Backup run: does nothing if the first one already published today (main.py checks history["uploads"])
+    - cron: '13 21 * * *' # 4:13 PM EST / 18:13 BRT
   workflow_dispatch: # Allows you to trigger this manually from the GitHub website whenever you want!
 
 permissions:
   contents: write
+
+# Never run two pipelines at once (the backup run waits for the first one to finish)
+concurrency:
+  group: post-shorts
+  cancel-in-progress: false
 
 jobs:
   run-pipeline:
@@ -79,6 +87,7 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add used_scripts_history.json
+          if [ -d reports ]; then git add reports; fi
           git commit -m "Auto-update used scripts history [skip ci]" || echo "No changes to commit"
           git pull --rebase || echo "Rebase failed"
           git push || echo "No changes to push"

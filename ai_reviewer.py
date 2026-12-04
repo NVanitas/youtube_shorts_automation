@@ -147,7 +147,7 @@ SCRIPT: {script}
 The background footage is a sequence of {len(scenes)} clips shown in this order, each roughly the same length (search term used to find each clip):
 {scene_list}
 
-Notes: the script's last sentence intentionally trails off to loop into the first one (not an error). The cartoon character sticker is the channel mascot; only flag it if it covers important visuals.
+Notes: the script's last sentence intentionally trails off to loop into the first one (not an error). The cartoon character sticker is the channel mascot; only flag it if it covers important visuals. The white caption box during the first 3 seconds is the intentional on-screen hook text (judge whether it makes you stop scrolling; do not flag it as covering the footage).
 
 Score each 0-10:
 - "hook": do the first 2 seconds (visual + audio) make you stop scrolling?

@@ -8,12 +8,15 @@ async def generate_voice_async(text, voice, rate, output_path, pitch="+0Hz"):
     communicate = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch)
     await communicate.save(output_path)
 
-def generate_voice(niche_key, text, video_dir, output_filename=None):
-    """Synchronous wrapper to generate voiceover audio using edge-tts."""
+def generate_voice(niche_key, text, video_dir, output_filename=None, voice_settings=None):
+    """Synchronous wrapper to generate voiceover audio using edge-tts.
+
+    voice_settings: optional {"voice", "rate", "pitch"} overriding the niche defaults (A/B experiments).
+    """
     if niche_key not in NICHES:
         raise ValueError(f"Niche '{niche_key}' is not configured.")
-        
-    niche = NICHES[niche_key]
+
+    niche = {**NICHES[niche_key], **(voice_settings or {})}
     voice = niche["voice"]
     rate = niche["rate"]
     pitch = niche.get("pitch", "+0Hz")

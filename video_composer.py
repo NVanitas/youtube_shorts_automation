@@ -13,12 +13,17 @@ if not shutil.which("ffmpeg"):
 
 from moviepy import VideoFileClip, AudioFileClip, CompositeAudioClip, ImageClip, concatenate_videoclips, CompositeVideoClip, VideoClip
 from moviepy.video.fx import Loop
+from moviepy.video.fx import CrossFadeOut
 from moviepy.audio.fx import AudioLoop, AudioFadeOut
-from config import BASE_DIR
+from config import BASE_DIR, END_CTA_ENABLED
 from generate_reactions import get_reaction_path, REACTIONS_DIR
 
-def compose_video(niche_key, bg_assets, voiceover_path, bg_music_path, subtitles_ass_path, video_dir, scenes=None):
-    """Combines multiple background assets, voiceover, music, character overlays, and burns subtitles into the final video."""
+def compose_video(niche_key, bg_assets, voiceover_path, bg_music_path, subtitles_ass_path, video_dir, scenes=None,
+                  hook_text=None):
+    """Combines multiple background assets, voiceover, music, character overlays, and burns subtitles into the final video.
+
+    hook_text: short claim shown as a white caption card over the first seconds (what makes viewers stop scrolling).
+    """
     print("Initializing video composition...")
     
     # Paths for intermediate and final outputs
@@ -55,16 +60,19 @@ def compose_video(niche_key, bg_assets, voiceover_path, bg_music_path, subtitles
     
     # CTA Timing: ALWAYS display the Subscribe CTA widget strictly in the final 3.5 seconds of the video (Outro only)
     cta_time = max(0.0, duration - 3.5)
-    print(f"CTA Outro animation scheduled strictly for the final seconds at: {cta_time:.2f}s (duration: {duration:.2f}s)")
-        
+
     bell_path = BASE_DIR / "assets" / "bell.wav"
     click_path = BASE_DIR / "assets" / "click.wav"
     sub_img_path = BASE_DIR / "assets" / "subscribe.png"
     like_img_path = BASE_DIR / "assets" / "like.png"
     bell_icon_path = BASE_DIR / "assets" / "bell_icon.png"
-    
-    has_cta = (bell_path.exists() and sub_img_path.exists() and 
+
+    has_cta = (END_CTA_ENABLED and bell_path.exists() and sub_img_path.exists() and
                like_img_path.exists() and click_path.exists() and bell_icon_path.exists())
+    if has_cta:
+        print(f"CTA outro scheduled for the final seconds at: {cta_time:.2f}s (duration: {duration:.2f}s)")
+    else:
+        print("End CTA outro disabled: the Short loops straight back into the hook.")
     
     # 1-to-1 Synchronized Scene Durations: Each background asset corresponds exactly to its spoken scene
     num_assets = len(bg_assets)
@@ -275,17 +283,18 @@ def compose_video(niche_key, bg_assets, voiceover_path, bg_music_path, subtitles
         video_clip = video_clip.transform(apply_overlays)
     
     # Process background music (Loop or Cut)
-    # VIRAL EDIT: Cut background music 3.5 seconds before the end for dramatic silence hook
-    cut_time = max(0, duration - 3.5)
-    
+    # With the CTA outro the music stops 3.5s early for a "dramatic silence"; without it the music runs
+    # to the last frame so the Short loops back into the hook without an audible gap.
+    cut_time = max(0, duration - 3.5) if has_cta else duration
+
     if bg_music_audio.duration < cut_time:
         bg_music_audio = bg_music_audio.with_effects([AudioLoop(duration=cut_time)])
     else:
         bg_music_audio = bg_music_audio.subclipped(0, cut_time)
-        
+
     music_vol = 0.04 if niche_key == "stoicism" else 0.06
     # Short fade instead of a hard cut, so the dramatic silence does not sound like a glitch
-    bg_music_audio = bg_music_audio.with_volume_scaled(music_vol).with_effects([AudioFadeOut(0.6)])
+    bg_music_audio = bg_music_audio.with_volume_scaled(music_vol).with_effects([AudioFadeOut(0.6 if has_cta else 0.25)])
     
     audio_tracks = [voiceover_audio, bg_music_audio]
     
@@ -488,7 +497,24 @@ def compose_video(niche_key, bg_assets, voiceover_path, bg_music_path, subtitles
         cta_layers
     except NameError:
         cta_layers = [video_clip]
-        
+
+    # Hook caption card over the opening seconds (visible on the very first frame, fades out)
+    if hook_text:
+        try:
+            from hook_overlay import render_hook_card, HOOK_SECONDS, HOOK_TOP_Y
+            card_path = render_hook_card(hook_text, video_dir / "hook_card.png")
+            if card_path:
+                hook_dur = min(HOOK_SECONDS, duration)
+                hook_clip = (ImageClip(str(card_path))
+                             .with_start(0)
+                             .with_duration(hook_dur)
+                             .with_position(("center", HOOK_TOP_Y))
+                             .with_effects([CrossFadeOut(0.25)]))
+                cta_layers.append(hook_clip)
+                print(f"Added hook caption card for the first {hook_dur:.1f}s: '{hook_text}'")
+        except Exception as he:
+            print(f"Hook card skipped: {he}")
+
     video_clip = CompositeVideoClip(cta_layers)
     
     # NOTE: Flash cut removed — crossfade transitions are now applied above for a

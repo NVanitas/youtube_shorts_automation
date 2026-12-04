@@ -488,7 +488,7 @@ def _call_gemini(prompt, temperature=0.9, extra_parts=None, json_mode=False, tim
     return resp.json()['candidates'][0]['content']['parts'][0]['text'].strip()
 
 def _parse_response(raw_text, niche_key):
-    """Parses a Gemini response into (title, script, scenes, keywords), or None if unusable."""
+    """Parses a Gemini response into (title, script, scenes, keywords, hook_text), or None if unusable."""
     cleaned_text = clean_json_response(raw_text)
 
     # Attempt 1: Direct JSON parse
@@ -574,7 +574,14 @@ def _parse_response(raw_text, niche_key):
         title = f"Mind-Blowing {niche_key.capitalize()} You Need To Know 🤯" if niche_key == "facts" else "Stoic Rule To Master Your Life 🏛️"
 
     script_content = str(data["script"]).strip().replace('\\"', '"').replace('\n', ' ')
-    return title, script_content, scenes, keywords
+
+    from hook_overlay import clean_hook_text, hook_from_title
+    hook_text = data.get("hook_text")
+    if not hook_text:
+        m = re.search(r'"hook_text"\s*:\s*"([^"]+)"', raw_text)
+        hook_text = m.group(1) if m else ""
+    hook_text = clean_hook_text(hook_text) or hook_from_title(title)
+    return title, script_content, scenes, keywords, hook_text
 
 def generate_script(niche_key, video_dir, topic=None):
     """Generates a structured video script, viral title, and keywords/scenes using Gemini API.
@@ -648,6 +655,12 @@ def generate_script(niche_key, video_dir, topic=None):
             top_titles = history.get("format_weights", {}).get("top_titles", [])
             if top_titles:
                 prompt += f"\n\nThese past titles got the MOST views on this channel. Match their energy and title style, but NOT their topics: [{', '.join(top_titles)}]."
+            # Rules the strategist agent learned from this channel's own top vs bottom Shorts
+            strategy_rules = history.get("strategy", {}).get("rules", [])
+            if strategy_rules and niche_key == "facts":
+                prompt += ("\n\nLESSONS FROM THIS CHANNEL'S OWN ANALYTICS (what separated the best Shorts from the "
+                           "worst). Follow them unless they conflict with the rules above:\n- "
+                           + "\n- ".join(strategy_rules[:8]))
             if retry_with:
                 prompt += f"\n\nA previous draft on this topic was REJECTED by the editor for these reasons, fix them: {retry_with[3]}"
 
@@ -657,7 +670,7 @@ def generate_script(niche_key, video_dir, topic=None):
                 print(f"[!] Gemini response could not be parsed (attempt {attempt + 1}/{max_attempts}).")
                 continue
 
-            title, script_content, scenes, keywords = parsed
+            title, script_content, scenes, keywords, hook_text = parsed
             script_start = script_content[:50].lower()
             duplicate_opening = any(script_start == past[:50].lower() for past in used_scripts)
             if (duplicate_opening or is_too_similar(title, used_titles)) and attempt < max_attempts - 1:
@@ -707,10 +720,12 @@ def generate_script(niche_key, video_dir, topic=None):
 
         result = {
             "title": title,
+            "hook_text": hook_text,
             "script": script_content,
             "scenes": scenes,
             "keywords": [k.strip() for k in keywords],
-            "subjects": subjects
+            "subjects": subjects,
+            "category": category,
         }
 
         # Save script text to file

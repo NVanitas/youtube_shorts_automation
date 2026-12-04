@@ -12,7 +12,10 @@ token_file = BASE_DIR / "token.pickle"
 
 SCOPES = [
     'https://www.googleapis.com/auth/youtube.upload',
-    'https://www.googleapis.com/auth/youtube.force-ssl'
+    'https://www.googleapis.com/auth/youtube.force-ssl',
+    # Read-only retention / subscribers-gained per video for channel_strategist.py
+    # (also enable "YouTube Analytics API" in the Google Cloud project)
+    'https://www.googleapis.com/auth/yt-analytics.readonly'
 ]
 
 print("=" * 65)
