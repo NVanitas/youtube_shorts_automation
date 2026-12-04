@@ -110,6 +110,10 @@ RULES for "keywords":
     }
 }
 
+# Shorts published per day (UTC). The workflow has 3 time slots; a slot does nothing once this many
+# Shorts were published that day, so a failed slot is covered by the next one.
+POSTS_PER_DAY = 2
+
 # Animated "SUBSCRIBE + bell" outro over the last 3.5s. Off: it covered the footage and cut the music,
 # so viewers swiped away at the end instead of letting the Short loop (rewatches drive Shorts reach).
 # The script still asks for the subscribe verbally.

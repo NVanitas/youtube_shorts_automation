@@ -90,7 +90,8 @@ def get_authenticated_service():
             
     return build('youtube', 'v3', credentials=credentials)
 
-def upload_short(video_path, title, description, tags=None, category_id="27", privacy_status="public", hide_likes=True, comment_text=None):
+def upload_short(video_path, title, description, tags=None, category_id="27", privacy_status="public", hide_likes=True,
+                 comment_text=None, language="en"):
     """Uploads a video to YouTube as a Short.
     
     Args:
@@ -124,7 +125,11 @@ def upload_short(video_path, title, description, tags=None, category_id="27", pr
             'title': title,
             'description': description,
             'tags': tags,
-            'categoryId': category_id
+            'categoryId': category_id,
+            # Without these YouTube guesses the language (one Short was tagged German), which sends
+            # the first test views to the wrong audience
+            'defaultLanguage': language,
+            'defaultAudioLanguage': language
         },
         'status': {
             'privacyStatus': privacy_status,

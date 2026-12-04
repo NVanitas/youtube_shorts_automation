@@ -18,6 +18,11 @@ from moviepy.audio.fx import AudioLoop, AudioFadeOut
 from config import BASE_DIR, END_CTA_ENABLED
 from generate_reactions import get_reaction_path, REACTIONS_DIR
 
+# Punch-in cut in the middle of each scene (zoom factor; scenes shorter than PUNCH_IN_MIN_SCENE seconds keep one framing)
+PUNCH_IN_ENABLED = True
+PUNCH_IN_ZOOM = 1.18
+PUNCH_IN_MIN_SCENE = 2.4
+
 def compose_video(niche_key, bg_assets, voiceover_path, bg_music_path, subtitles_ass_path, video_dir, scenes=None,
                   hook_text=None):
     """Combines multiple background assets, voiceover, music, character overlays, and burns subtitles into the final video.
@@ -130,8 +135,9 @@ def compose_video(niche_key, bg_assets, voiceover_path, bg_music_path, subtitles
                 else:
                     factor = 1.0 / (1.0 + zf - (0.05 * t))
                     
-                # Snap Zoom effect: instant 15% zoom halfway through the scene for high energy
-                apply_snap = (i_val % 3 == 0 and i_val > 0)
+                # Snap Zoom effect: instant 15% punch-in halfway through every scene, so the frame changes
+                # about every 2s (Shorts that hold viewers rarely keep one framing for 4-5s)
+                apply_snap = PUNCH_IN_ENABLED and clip_dur >= PUNCH_IN_MIN_SCENE
                 is_snapping = False
                 if apply_snap and t > clip_dur * 0.5:
                     factor *= 0.85
@@ -198,7 +204,19 @@ def compose_video(niche_key, bg_assets, voiceover_path, bg_music_path, subtitles
                 clip = clip.with_effects([Loop(duration=current_clip_duration)])
             else:
                 clip = clip.subclipped(0, current_clip_duration)
-                
+
+            # Punch-in cut halfway through: same footage, tighter framing (a "new shot" without a new asset)
+            if PUNCH_IN_ENABLED and current_clip_duration >= PUNCH_IN_MIN_SCENE:
+                mid = current_clip_duration / 2
+                cw, ch = int(1080 / PUNCH_IN_ZOOM) // 2 * 2, int(1920 / PUNCH_IN_ZOOM) // 2 * 2
+                cx1 = (1080 - cw) // 2
+                # Alternate the vertical focus so consecutive punch-ins don't look identical
+                cy1 = (1920 - ch) // 2 + (-60 if i % 2 else 60)
+                tight = (clip.subclipped(mid, current_clip_duration)
+                         .cropped(x1=cx1, y1=cy1, x2=cx1 + cw, y2=cy1 + ch)
+                         .resized((1080, 1920)))
+                clip = concatenate_videoclips([clip.subclipped(0, mid), tight])
+
             processed_clips.append(clip)
             
 
@@ -290,7 +308,10 @@ def compose_video(niche_key, bg_assets, voiceover_path, bg_music_path, subtitles
     if bg_music_audio.duration < cut_time:
         bg_music_audio = bg_music_audio.with_effects([AudioLoop(duration=cut_time)])
     else:
-        bg_music_audio = bg_music_audio.subclipped(0, cut_time)
+        # Random start point: the same track opening on every upload makes every Short sound identical
+        import random as _random
+        music_start = _random.uniform(0, max(0.0, bg_music_audio.duration - cut_time - 1.0))
+        bg_music_audio = bg_music_audio.subclipped(music_start, music_start + cut_time)
 
     music_vol = 0.04 if niche_key == "stoicism" else 0.06
     # Short fade instead of a hard cut, so the dramatic silence does not sound like a glitch

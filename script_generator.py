@@ -97,6 +97,9 @@ def classify_title(title):
 
 # How many past videos a subject must wait before it can be reused
 SUBJECT_COOLDOWN = 80
+# Phenomena (underwater rivers, trenches, extinctions...) have little real footage, so most of their
+# renders were rejected for mismatched visuals; named creatures also got more views. Pick them less.
+PHENOMENON_WEIGHT = 0.5
 STOICISM_SUBTOPICS = [
     "how to deal with difficult people", "overcoming fear of failure", "embracing change and mortality",
     "mastering anger and emotions", "finding peace in a chaotic world", "letting go of things you can't control",
@@ -157,7 +160,8 @@ def pick_fresh_facts_subtopic(history, exclude=()):
         phenomena = [p for p in FACTS_PHENOMENA if p not in history.get("used_subjects", [])[-SUBJECT_COOLDOWN // 2:]]
 
     category_weights = history.get("format_weights", {}).get("weights", {})
-    weights = [category_weights.get(f[0], 1.0) for f in FACTS_FORMATS]
+    weights = [category_weights.get(f[0], 1.0) * (PHENOMENON_WEIGHT if f[1] == "phenomenon" else 1.0)
+               for f in FACTS_FORMATS]
     category, kind, template = random.choices(FACTS_FORMATS, weights=weights)[0]
     if kind == "duel":
         subjects = random.sample(creatures, 2)
@@ -678,6 +682,12 @@ def generate_script(niche_key, video_dir, topic=None):
                 rejected_subjects.extend(subjects)
                 retry_with = None
                 continue
+
+            # Hook agent: try stronger openings before the editor fact-checks the final script
+            if niche_key == "facts":
+                import hook_optimizer
+                script_content, hook_text, hook_report = hook_optimizer.optimize(title, script_content, hook_text, reference)
+                print(f"[HOOK OPTIMIZER] {hook_report}")
 
             # Editorial review before spending minutes on rendering
             review = ai_reviewer.review_script(title, script_content, scenes, reference)

@@ -2,11 +2,12 @@ name: Generate and Post YouTube Short
 
 on:
   schedule:
-    # 1 post/day: fewer, more distinct videos beat 3 near-duplicates (YouTube suppresses repetitive channels).
+    # POSTS_PER_DAY (config.py, default 2) distinct Shorts a day. Each slot publishes only while today's
+    # count is below that number (main.py checks history["uploads"]), so the 3rd slot covers a failed one.
     # Off-the-hour minutes: GitHub delays (or drops) schedules at :00 the most.
-    - cron: '37 15 * * *' # 10:37 AM EST / 12:37 BRT
-    # Backup run: does nothing if the first one already published today (main.py checks history["uploads"])
-    - cron: '13 21 * * *' # 4:13 PM EST / 18:13 BRT
+    - cron: '37 14 * * *' # 9:37 AM EST / 11:37 BRT
+    - cron: '37 19 * * *' # 2:37 PM EST / 16:37 BRT
+    - cron: '37 23 * * *' # 6:37 PM EST / 20:37 BRT (backup)
   workflow_dispatch: # Allows you to trigger this manually from the GitHub website whenever you want!
 
 permissions:

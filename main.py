@@ -40,8 +40,9 @@ def print_banner():
 # swapped between renders); if the script itself is the problem a new one is written.
 MAX_SCRIPT_ROUNDS = 2
 MAX_RENDERS_PER_SCRIPT = 2
-# Minimum AI video score (0-10) for the last-resort fallback render
+# Minimum AI video score (0-10) for the last-resort fallback render, and minimum facts score
 FALLBACK_MIN_SCORE = 4.5
+FALLBACK_MIN_FACTS = 6
 
 
 def prepare_effects_assets():
@@ -103,10 +104,12 @@ def _today_utc():
 
 
 def already_posted_today():
-    """True when a Short was already uploaded today (UTC), so the backup cron run does nothing."""
+    """True when today's (UTC) quota of Shorts is already published, so the remaining cron slots do nothing."""
+    from config import POSTS_PER_DAY
     from script_generator import load_history
-    uploads = load_history().get("uploads", [])
-    return bool(uploads) and uploads[-1].get("date") == _today_utc()
+    today = _today_utc()
+    posted = sum(1 for u in load_history().get("uploads", []) if u.get("date") == today)
+    return posted >= POSTS_PER_DAY
 
 
 def record_upload(url, script_data, variants):
@@ -151,7 +154,7 @@ def run_pipeline(niche_key, topic=None, whisper_model="base", auto_upload=False)
         return False
 
     if auto_upload and not topic and already_posted_today():
-        print("\n[SCHEDULE] A Short was already published today. Nothing to do (backup run).")
+        print("\n[SCHEDULE] Today's Shorts are already published. Nothing to do in this slot.")
         return True
 
     niche_name = NICHES[niche_key]["name"]
@@ -264,7 +267,9 @@ def run_pipeline(niche_key, topic=None, whisper_model="base", auto_upload=False)
                          and review["scores"]["visual_match"] >= ai_reviewer.MIN_VISUAL_SCORE - 1)
             if near_miss and (best is None or review["score"] > best[0]):
                 best = (review["score"], candidate, script_data, video_dir)
-            facts_ok = not (review and review["script_problem"])
+            # The script was already fact-checked against Wikipedia before rendering; the video reviewer
+            # (no references) only blocks the fallback when it rates the facts clearly wrong
+            facts_ok = not review or review["scores"]["facts"] >= FALLBACK_MIN_FACTS
             fallback_score = review["score"] if review else ai_reviewer.MIN_VIDEO_SCORE
             if (tech_passed and facts_ok and fallback_score >= FALLBACK_MIN_SCORE
                     and (fallback is None or fallback_score > fallback[0])):
@@ -371,7 +376,8 @@ def upload_video(niche_key, script_data, final_video):
                 "prehistoric ocean", "ocean facts", "shorts"]
             cat_id = "27" # Education
             video_description = (f"{generated_title}\n\n{script_text}\n\n"
-                                 "🌊 New deep sea & prehistoric ocean facts every day - subscribe so you don't miss the next one!\n\n"
+                                 "🌊 New deep sea & prehistoric ocean facts every day - subscribe so you don't miss the next one!\n"
+                                 "👉 https://www.youtube.com/@nicosaurus.official?sub_confirmation=1\n\n"
                                  + " ".join(f"#{h}" for h in hashtags))
         else:
             video_title = generated_title if generated_title else "How to Master Your Mind (Stoic Wisdom) 🏛️ #shorts"
