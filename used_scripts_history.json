@@ -354,7 +354,8 @@
     "The Viperfish Has Invisibility Powers Glowing In The Dark! \ud83d\udca1",
     "The Permian Extinction Killed 81 Percent of Ocean Life! \ud83d\udc80",
     "The Lionfish Has Venomous Spines That Are Pure Pure Chaos! \ud83e\udd81",
-    "Giant Kelp Forests Grow 50 Centimeters Every Single Day! \ud83c\udf3f"
+    "Giant Kelp Forests Grow 50 Centimeters Every Single Day! \ud83c\udf3f",
+    "The Hagfish Slimes Its Enemies With Pure Protein! \ud83e\udd2e"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -711,7 +712,8 @@
     "The 30 centimeter viperfish uses glowing belly organs to become completely invisible from below. Floating at 200 meters deep in twilight oceans, rows of photophores match the exact sunlight filtering down through the water. Which of these bizarre deep sea hunters would scare you the most? Drop your answer below and subscribe because",
     "The Permian Triassic extinction event wiped out eighty one percent of all marine species in the oceans. Massive volcanic eruptions from the Siberian Traps released up to twelve thousand gigatonnes of carbon, turning ancient waters suffocating and acidic. Which of these vanished prehistoric creatures fascinates you the most? Drop your comment below and subscribe because the Permian Triassic extinction event",
     "Touching a lionfish unleashes pure neurological agony straight into your bloodstream. Native to Indo Pacific coral reefs this invasive predator wreaks havoc across the Caribbean Sea. Each spine acts like a hypodermic needle delivering agonizing neurotoxins. Which of these invasive fish would terrify you most in the wild? Drop your answer below and subscribe because the red lionfish sports ostentatious dorsal fins tipped with venomous spines for ultimate defense.",
-    "Brown macroalgae builds towering underwater jungles that vanish into barren wastelands. These massive brown macroalgae form one of the most productive ecosystems on Earth. If you swam inside them, overfishing and climate change might have already left behind an empty barren landscape. Marine protected areas are now used to manage these vulnerable habitats. Which underwater ecosystem would you explore first? Drop your answer below and subscribe because giant kelp forests grow up to fifty centimeters every single day"
+    "Brown macroalgae builds towering underwater jungles that vanish into barren wastelands. These massive brown macroalgae form one of the most productive ecosystems on Earth. If you swam inside them, overfishing and climate change might have already left behind an empty barren landscape. Marine protected areas are now used to manage these vulnerable habitats. Which underwater ecosystem would you explore first? Drop your answer below and subscribe because giant kelp forests grow up to fifty centimeters every single day",
+    "Hagfish produce enough gooey slime in seconds to choke a massive ocean predator. One of two fake facts here is that it suffocates sharks with sticky slime. The second fake fact is that it hunts using a poisonous tail stinger. Can you spot the fake fact before the loop restarts. Which of these bizarre creatures would scare you the most? Drop your answer below and subscribe because the hagfish is the only living animal with a skull and rudimentary vertebrae but no true backbone."
   ],
   "used_fallbacks": {
     "facts": [],
@@ -878,7 +880,8 @@
     "viperfish",
     "the great dying mass extinction",
     "lionfish",
-    "underwater forests of giant kelp"
+    "underwater forests of giant kelp",
+    "hagfish"
   ],
   "format_weights": {
     "weights": {
@@ -1022,7 +1025,8 @@
     "The Viperfish Has Invisibility Powers Glowing In The Dark! \ud83d\udca1": "deep_dive",
     "The Permian Extinction Killed 81 Percent of Ocean Life! \ud83d\udc80": "deep_dive",
     "The Lionfish Has Venomous Spines That Are Pure Pure Chaos! \ud83e\udd81": "deep_dive",
-    "Giant Kelp Forests Grow 50 Centimeters Every Single Day! \ud83c\udf3f": "deep_dive"
+    "Giant Kelp Forests Grow 50 Centimeters Every Single Day! \ud83c\udf3f": "deep_dive",
+    "The Hagfish Slimes Its Enemies With Pure Protein! \ud83e\udd2e": "quiz"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1078,6 +1082,16 @@
       "variants": {
         "voice": "kid"
       }
+    },
+    {
+      "date": "2026-12-05",
+      "video_id": "Yak3WPVt51Q",
+      "title": "The Hagfish Slimes Its Enemies With Pure Protein! \ud83e\udd2e",
+      "category": "quiz",
+      "hook_text": "CHOKES SEA PREDATORS",
+      "variants": {
+        "voice": "kid"
+      }
     }
   ],
   "video_meta": {
@@ -1088,6 +1102,12 @@
       "date": "2026-12-04"
     },
     "VMmIlmKRaBw": {
+      "variants": {
+        "voice": "kid"
+      },
+      "date": "2026-12-05"
+    },
+    "Yak3WPVt51Q": {
       "variants": {
         "voice": "kid"
       },
