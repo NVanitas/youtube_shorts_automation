@@ -357,7 +357,8 @@
     "Giant Kelp Forests Grow 50 Centimeters Every Single Day! \ud83c\udf3f",
     "The Hagfish Slimes Its Enemies With Pure Protein! \ud83e\udd2e",
     "Guess the 50-Centimeter Deep Sea Isopod That Looks Like a Monster Woodlouse! \ud83d\udc1b",
-    "This Predator Has TWO Sets of Jaws to Swallow Prey Alive! \ud83e\uddb7"
+    "This Predator Has TWO Sets of Jaws to Swallow Prey Alive! \ud83e\uddb7",
+    "Guess the 500-Year-Old Deep Sea Sleeper Shark! \ud83e\udd88"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -717,7 +718,8 @@
     "Brown macroalgae builds towering underwater jungles that vanish into barren wastelands. These massive brown macroalgae form one of the most productive ecosystems on Earth. If you swam inside them, overfishing and climate change might have already left behind an empty barren landscape. Marine protected areas are now used to manage these vulnerable habitats. Which underwater ecosystem would you explore first? Drop your answer below and subscribe because giant kelp forests grow up to fifty centimeters every single day",
     "Hagfish produce enough gooey slime in seconds to choke a massive ocean predator. One of two fake facts here is that it suffocates sharks with sticky slime. The second fake fact is that it hunts using a poisonous tail stinger. Can you spot the fake fact before the loop restarts. Which of these bizarre creatures would scare you the most? Drop your answer below and subscribe because the hagfish is the only living animal with a skull and rudimentary vertebrae but no true backbone.",
     "French zoologists in 1879 pulled a monstrous, half-meter-long woodlouse relative from the dark ocean floor. This deep sea scavenger can grow up to fifty centimeters long and closely resembles terrestrial woodlice despite living thousands of meters down. Which of these bizarre ocean bottom dwellers would scare you the most? Drop your answer below and subscribe because",
-    "Like a sci-fi monster, the moray eel deploys a hidden second jaw to swallow victims alive. First clue, it belongs to a family containing around two hundred species found across global marine waters. Second clue, its historical name dates back to early seventeenth century trade roots. Final clue, it lacks pectoral fins and hides inside dark coral crevices all day. Can you name this secret hunter? This incredible animal is the moray eel, which uses its terrifying second set of jaws to pull food back because..."
+    "Like a sci-fi monster, the moray eel deploys a hidden second jaw to swallow victims alive. First clue, it belongs to a family containing around two hundred species found across global marine waters. Second clue, its historical name dates back to early seventeenth century trade roots. Final clue, it lacks pectoral fins and hides inside dark coral crevices all day. Can you name this secret hunter? This incredible animal is the moray eel, which uses its terrifying second set of jaws to pull food back because...",
+    "Greenland shark meat is so toxic it will make you violently drunk. Its thick flesh is completely toxic to mammals due to high levels of trimethylamine oxide. It can grow up to twenty one feet long in the freezing dark depths of the Arctic Ocean. Can you guess this record-breaking vertebrate before the timer ends? Drop your answer below and subscribe because this massive marine predator takes a staggering one hundred and fifty years to reach sexual maturity"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -887,7 +889,8 @@
     "underwater forests of giant kelp",
     "hagfish",
     "giant isopod",
-    "moray eel"
+    "moray eel",
+    "greenland shark"
   ],
   "format_weights": {
     "weights": {
@@ -1034,7 +1037,8 @@
     "Giant Kelp Forests Grow 50 Centimeters Every Single Day! \ud83c\udf3f": "deep_dive",
     "The Hagfish Slimes Its Enemies With Pure Protein! \ud83e\udd2e": "quiz",
     "Guess the 50-Centimeter Deep Sea Isopod That Looks Like a Monster Woodlouse! \ud83d\udc1b": "guess",
-    "This Predator Has TWO Sets of Jaws to Swallow Prey Alive! \ud83e\uddb7": "guess"
+    "This Predator Has TWO Sets of Jaws to Swallow Prey Alive! \ud83e\uddb7": "guess",
+    "Guess the 500-Year-Old Deep Sea Sleeper Shark! \ud83e\udd88": "guess"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1110,6 +1114,16 @@
       "variants": {
         "voice": "narrator"
       }
+    },
+    {
+      "date": "2026-12-06",
+      "video_id": "a6lWFedtiHI",
+      "title": "Guess the 500-Year-Old Deep Sea Sleeper Shark! \ud83e\udd88",
+      "category": "guess",
+      "hook_text": "DEADLY TOXIC MEAT",
+      "variants": {
+        "voice": "kid"
+      }
     }
   ],
   "video_meta": {
@@ -1134,6 +1148,12 @@
     "6VY-eD5P7gg": {
       "variants": {
         "voice": "narrator"
+      },
+      "date": "2026-12-06"
+    },
+    "a6lWFedtiHI": {
+      "variants": {
+        "voice": "kid"
       },
       "date": "2026-12-06"
     }
