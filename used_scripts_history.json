@@ -359,7 +359,8 @@
     "Guess the 50-Centimeter Deep Sea Isopod That Looks Like a Monster Woodlouse! \ud83d\udc1b",
     "This Predator Has TWO Sets of Jaws to Swallow Prey Alive! \ud83e\uddb7",
     "Guess the 500-Year-Old Deep Sea Sleeper Shark! \ud83e\udd88",
-    "The Fangtooth Fish Has Teeth So Long They Avoid Its Brain! \ud83e\uddb7"
+    "The Fangtooth Fish Has Teeth So Long They Avoid Its Brain! \ud83e\uddb7",
+    "This 12-Foot Crab Has the Longest Legs on Earth! \ud83e\udd80"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -721,7 +722,8 @@
     "French zoologists in 1879 pulled a monstrous, half-meter-long woodlouse relative from the dark ocean floor. This deep sea scavenger can grow up to fifty centimeters long and closely resembles terrestrial woodlice despite living thousands of meters down. Which of these bizarre ocean bottom dwellers would scare you the most? Drop your answer below and subscribe because",
     "Like a sci-fi monster, the moray eel deploys a hidden second jaw to swallow victims alive. First clue, it belongs to a family containing around two hundred species found across global marine waters. Second clue, its historical name dates back to early seventeenth century trade roots. Final clue, it lacks pectoral fins and hides inside dark coral crevices all day. Can you name this secret hunter? This incredible animal is the moray eel, which uses its terrifying second set of jaws to pull food back because...",
     "Greenland shark meat is so toxic it will make you violently drunk. Its thick flesh is completely toxic to mammals due to high levels of trimethylamine oxide. It can grow up to twenty one feet long in the freezing dark depths of the Arctic Ocean. Can you guess this record-breaking vertebrate before the timer ends? Drop your answer below and subscribe because this massive marine predator takes a staggering one hundred and fifty years to reach sexual maturity",
-    "The tiny fangtooth fish carries teeth so monstrously oversized they have to stab right past its skull. Because its lower fangs are so insanely long, special sockets in its skull prevent the teeth from piercing its own braincase. This deep sea predator roams down to 5,000 meters deep where it relies purely on touch and vibration to ambush prey. Which of these bizarre ocean traits shocks you the most? Drop your answer below and subscribe because"
+    "The tiny fangtooth fish carries teeth so monstrously oversized they have to stab right past its skull. Because its lower fangs are so insanely long, special sockets in its skull prevent the teeth from piercing its own braincase. This deep sea predator roams down to 5,000 meters deep where it relies purely on touch and vibration to ambush prey. Which of these bizarre ocean traits shocks you the most? Drop your answer below and subscribe because",
+    "The Japanese giant spider crab spans a massive 3.75 meters across, giving it the largest leg-span of any living arthropod on Earth. Starting from a prezoeal stage and passing through three main larval phases, this behemoth grows into the sole surviving species of its ancient genus. Highly prized in Japanese fisheries, strict conservation efforts now protect its wild populations from overexploitation. Which giant ocean arthropod fascinates you the most? Drop your answer below and subscribe because"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -893,7 +895,8 @@
     "giant isopod",
     "moray eel",
     "greenland shark",
-    "fangtooth fish"
+    "fangtooth fish",
+    "japanese spider crab"
   ],
   "format_weights": {
     "weights": {
@@ -1042,7 +1045,8 @@
     "Guess the 50-Centimeter Deep Sea Isopod That Looks Like a Monster Woodlouse! \ud83d\udc1b": "guess",
     "This Predator Has TWO Sets of Jaws to Swallow Prey Alive! \ud83e\uddb7": "guess",
     "Guess the 500-Year-Old Deep Sea Sleeper Shark! \ud83e\udd88": "guess",
-    "The Fangtooth Fish Has Teeth So Long They Avoid Its Brain! \ud83e\uddb7": "deep_dive"
+    "The Fangtooth Fish Has Teeth So Long They Avoid Its Brain! \ud83e\uddb7": "deep_dive",
+    "This 12-Foot Crab Has the Longest Legs on Earth! \ud83e\udd80": "deep_dive"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1150,6 +1154,16 @@
       "variants": {
         "voice": "narrator"
       }
+    },
+    {
+      "date": "2026-12-07",
+      "video_id": "o03MtFQ57pc",
+      "title": "This 12-Foot Crab Has the Longest Legs on Earth! \ud83e\udd80",
+      "category": "deep_dive",
+      "hook_text": "ITS LEGS SPAN 3.75 METERS",
+      "variants": {
+        "voice": "narrator"
+      }
     }
   ],
   "video_meta": {
@@ -1184,6 +1198,12 @@
       "date": "2026-12-06"
     },
     "ahLI-isN-UI": {
+      "variants": {
+        "voice": "narrator"
+      },
+      "date": "2026-12-07"
+    },
+    "o03MtFQ57pc": {
       "variants": {
         "voice": "narrator"
       },
