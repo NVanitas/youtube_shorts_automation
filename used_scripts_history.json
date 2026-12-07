@@ -358,7 +358,8 @@
     "The Hagfish Slimes Its Enemies With Pure Protein! \ud83e\udd2e",
     "Guess the 50-Centimeter Deep Sea Isopod That Looks Like a Monster Woodlouse! \ud83d\udc1b",
     "This Predator Has TWO Sets of Jaws to Swallow Prey Alive! \ud83e\uddb7",
-    "Guess the 500-Year-Old Deep Sea Sleeper Shark! \ud83e\udd88"
+    "Guess the 500-Year-Old Deep Sea Sleeper Shark! \ud83e\udd88",
+    "The Fangtooth Fish Has Teeth So Long They Avoid Its Brain! \ud83e\uddb7"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -719,7 +720,8 @@
     "Hagfish produce enough gooey slime in seconds to choke a massive ocean predator. One of two fake facts here is that it suffocates sharks with sticky slime. The second fake fact is that it hunts using a poisonous tail stinger. Can you spot the fake fact before the loop restarts. Which of these bizarre creatures would scare you the most? Drop your answer below and subscribe because the hagfish is the only living animal with a skull and rudimentary vertebrae but no true backbone.",
     "French zoologists in 1879 pulled a monstrous, half-meter-long woodlouse relative from the dark ocean floor. This deep sea scavenger can grow up to fifty centimeters long and closely resembles terrestrial woodlice despite living thousands of meters down. Which of these bizarre ocean bottom dwellers would scare you the most? Drop your answer below and subscribe because",
     "Like a sci-fi monster, the moray eel deploys a hidden second jaw to swallow victims alive. First clue, it belongs to a family containing around two hundred species found across global marine waters. Second clue, its historical name dates back to early seventeenth century trade roots. Final clue, it lacks pectoral fins and hides inside dark coral crevices all day. Can you name this secret hunter? This incredible animal is the moray eel, which uses its terrifying second set of jaws to pull food back because...",
-    "Greenland shark meat is so toxic it will make you violently drunk. Its thick flesh is completely toxic to mammals due to high levels of trimethylamine oxide. It can grow up to twenty one feet long in the freezing dark depths of the Arctic Ocean. Can you guess this record-breaking vertebrate before the timer ends? Drop your answer below and subscribe because this massive marine predator takes a staggering one hundred and fifty years to reach sexual maturity"
+    "Greenland shark meat is so toxic it will make you violently drunk. Its thick flesh is completely toxic to mammals due to high levels of trimethylamine oxide. It can grow up to twenty one feet long in the freezing dark depths of the Arctic Ocean. Can you guess this record-breaking vertebrate before the timer ends? Drop your answer below and subscribe because this massive marine predator takes a staggering one hundred and fifty years to reach sexual maturity",
+    "The tiny fangtooth fish carries teeth so monstrously oversized they have to stab right past its skull. Because its lower fangs are so insanely long, special sockets in its skull prevent the teeth from piercing its own braincase. This deep sea predator roams down to 5,000 meters deep where it relies purely on touch and vibration to ambush prey. Which of these bizarre ocean traits shocks you the most? Drop your answer below and subscribe because"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -890,14 +892,15 @@
     "hagfish",
     "giant isopod",
     "moray eel",
-    "greenland shark"
+    "greenland shark",
+    "fangtooth fish"
   ],
   "format_weights": {
     "weights": {
-      "guess": 1.36,
-      "deep_dive": 0.98,
-      "quiz": 0.68,
-      "duel": 1.03
+      "deep_dive": 0.99,
+      "quiz": 0.67,
+      "duel": 0.98,
+      "guess": 1.5
     },
     "top_titles": [
       "Who Wins: 20-Foot Crocodile vs. 160-Foot Deep Sea 'Jelly'?! \ud83e\udd2f",
@@ -907,13 +910,9 @@
       "Guess the Mysterious Ocean GIANT Only Seen 296 Times! \ud83e\udd2f"
     ],
     "stats": {
-      "guess": {
-        "videos": 5,
-        "avg_views": 569
-      },
       "deep_dive": {
-        "videos": 33,
-        "avg_views": 353
+        "videos": 34,
+        "avg_views": 378
       },
       "quiz": {
         "videos": 6,
@@ -922,9 +921,13 @@
       "duel": {
         "videos": 16,
         "avg_views": 373
+      },
+      "guess": {
+        "videos": 4,
+        "avg_views": 711
       }
     },
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1038,7 +1041,8 @@
     "The Hagfish Slimes Its Enemies With Pure Protein! \ud83e\udd2e": "quiz",
     "Guess the 50-Centimeter Deep Sea Isopod That Looks Like a Monster Woodlouse! \ud83d\udc1b": "guess",
     "This Predator Has TWO Sets of Jaws to Swallow Prey Alive! \ud83e\uddb7": "guess",
-    "Guess the 500-Year-Old Deep Sea Sleeper Shark! \ud83e\udd88": "guess"
+    "Guess the 500-Year-Old Deep Sea Sleeper Shark! \ud83e\udd88": "guess",
+    "The Fangtooth Fish Has Teeth So Long They Avoid Its Brain! \ud83e\uddb7": "deep_dive"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1136,6 +1140,16 @@
       "variants": {
         "voice": "kid"
       }
+    },
+    {
+      "date": "2026-12-07",
+      "video_id": "ahLI-isN-UI",
+      "title": "The Fangtooth Fish Has Teeth So Long They Avoid Its Brain! \ud83e\uddb7",
+      "category": "deep_dive",
+      "hook_text": "TEETH STAB PAST SKULL",
+      "variants": {
+        "voice": "narrator"
+      }
     }
   ],
   "video_meta": {
@@ -1168,6 +1182,12 @@
         "voice": "kid"
       },
       "date": "2026-12-06"
+    },
+    "ahLI-isN-UI": {
+      "variants": {
+        "voice": "narrator"
+      },
+      "date": "2026-12-07"
     }
   }
 }
