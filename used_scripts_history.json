@@ -360,7 +360,9 @@
     "This Predator Has TWO Sets of Jaws to Swallow Prey Alive! \ud83e\uddb7",
     "Guess the 500-Year-Old Deep Sea Sleeper Shark! \ud83e\udd88",
     "The Fangtooth Fish Has Teeth So Long They Avoid Its Brain! \ud83e\uddb7",
-    "This 12-Foot Crab Has the Longest Legs on Earth! \ud83e\udd80"
+    "This 12-Foot Crab Has the Longest Legs on Earth! \ud83e\udd80",
+    "Who Wins: 20-Meter Basilosaurus vs. Arctic Beluga Whale! \ud83e\udd4a",
+    "Who Wins: The Vampire Squid vs The See-Through Glass Octopus?! \ud83e\udd4a"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -723,7 +725,9 @@
     "Like a sci-fi monster, the moray eel deploys a hidden second jaw to swallow victims alive. First clue, it belongs to a family containing around two hundred species found across global marine waters. Second clue, its historical name dates back to early seventeenth century trade roots. Final clue, it lacks pectoral fins and hides inside dark coral crevices all day. Can you name this secret hunter? This incredible animal is the moray eel, which uses its terrifying second set of jaws to pull food back because...",
     "Greenland shark meat is so toxic it will make you violently drunk. Its thick flesh is completely toxic to mammals due to high levels of trimethylamine oxide. It can grow up to twenty one feet long in the freezing dark depths of the Arctic Ocean. Can you guess this record-breaking vertebrate before the timer ends? Drop your answer below and subscribe because this massive marine predator takes a staggering one hundred and fifty years to reach sexual maturity",
     "The tiny fangtooth fish carries teeth so monstrously oversized they have to stab right past its skull. Because its lower fangs are so insanely long, special sockets in its skull prevent the teeth from piercing its own braincase. This deep sea predator roams down to 5,000 meters deep where it relies purely on touch and vibration to ambush prey. Which of these bizarre ocean traits shocks you the most? Drop your answer below and subscribe because",
-    "The Japanese giant spider crab spans a massive 3.75 meters across, giving it the largest leg-span of any living arthropod on Earth. Starting from a prezoeal stage and passing through three main larval phases, this behemoth grows into the sole surviving species of its ancient genus. Highly prized in Japanese fisheries, strict conservation efforts now protect its wild populations from overexploitation. Which giant ocean arthropod fascinates you the most? Drop your answer below and subscribe because"
+    "The Japanese giant spider crab spans a massive 3.75 meters across, giving it the largest leg-span of any living arthropod on Earth. Starting from a prezoeal stage and passing through three main larval phases, this behemoth grows into the sole surviving species of its ancient genus. Highly prized in Japanese fisheries, strict conservation efforts now protect its wild populations from overexploitation. Which giant ocean arthropod fascinates you the most? Drop your answer below and subscribe because",
+    "Your entire car weighs less than a single fifteen ton Basilosaurus roaming ancient shallows. Its jaws crushed sharks and marine mammals with ease, leaving deep bite marks in prey like Dorudon. Meanwhile, modern arctic belugas weigh sixteen hundred kilograms and rely on echolocation beneath sheet ice. If these two crossed paths, the ancient king lizard whale would easily overpower any modern cetacean. Which prehistoric leviathan would scare you the most? Drop your answer below and subscribe because",
+    "The vampire squid wears a blood-red cape and survives where oxygen levels kill almost everything else. Facing it in this size and power showdown is the glass octopus, featuring a completely transparent gelatinous body that hides it from predators. While the vampire squid relies on its ancient surviving lineage, the glass octopus maneuvers through tropical oceans with total invisibility. Which of these bizarre deep sea cephalopods would win this ultimate faceoff? Drop your answer below and subscribe because the vampire squid survives in oxygen-depleted deep waters"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -896,41 +900,45 @@
     "moray eel",
     "greenland shark",
     "fangtooth fish",
-    "japanese spider crab"
+    "japanese spider crab",
+    "basilosaurus",
+    "beluga whale",
+    "vampire squid",
+    "glass octopus"
   ],
   "format_weights": {
     "weights": {
-      "deep_dive": 0.99,
-      "quiz": 0.67,
-      "duel": 0.98,
-      "guess": 1.5
+      "deep_dive": 0.97,
+      "quiz": 0.92,
+      "duel": 0.88,
+      "guess": 1.49
     },
     "top_titles": [
       "Who Wins: 20-Foot Crocodile vs. 160-Foot Deep Sea 'Jelly'?! \ud83e\udd2f",
-      "The Goblin Shark: Its Mouth DETACHES To Eat! \ud83e\udd2f",
       "The Viperfish Has Invisibility Powers Glowing In The Dark! \ud83d\udca1",
+      "The Goblin Shark: Its Mouth DETACHES To Eat! \ud83e\udd2f",
       "The Ancient Ocean Monster So Weird, Scientists Put Its Head On Its Tail! \ud83e\udd2f",
-      "Guess the Mysterious Ocean GIANT Only Seen 296 Times! \ud83e\udd2f"
+      "The Hagfish Slimes Its Enemies With Pure Protein! \ud83e\udd2e"
     ],
     "stats": {
       "deep_dive": {
-        "videos": 34,
-        "avg_views": 378
+        "videos": 33,
+        "avg_views": 418
       },
       "quiz": {
         "videos": 6,
-        "avg_views": 190
+        "avg_views": 383
       },
       "duel": {
         "videos": 16,
         "avg_views": 373
       },
       "guess": {
-        "videos": 4,
-        "avg_views": 711
+        "videos": 5,
+        "avg_views": 768
       }
     },
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1046,7 +1054,9 @@
     "This Predator Has TWO Sets of Jaws to Swallow Prey Alive! \ud83e\uddb7": "guess",
     "Guess the 500-Year-Old Deep Sea Sleeper Shark! \ud83e\udd88": "guess",
     "The Fangtooth Fish Has Teeth So Long They Avoid Its Brain! \ud83e\uddb7": "deep_dive",
-    "This 12-Foot Crab Has the Longest Legs on Earth! \ud83e\udd80": "deep_dive"
+    "This 12-Foot Crab Has the Longest Legs on Earth! \ud83e\udd80": "deep_dive",
+    "Who Wins: 20-Meter Basilosaurus vs. Arctic Beluga Whale! \ud83e\udd4a": "duel",
+    "Who Wins: The Vampire Squid vs The See-Through Glass Octopus?! \ud83e\udd4a": "duel"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1164,6 +1174,16 @@
       "variants": {
         "voice": "narrator"
       }
+    },
+    {
+      "date": "2026-12-08",
+      "video_id": "H0-msFNh0wk",
+      "title": "Who Wins: The Vampire Squid vs The See-Through Glass Octopus?! \ud83e\udd4a",
+      "category": "duel",
+      "hook_text": "LIVING IN HELL",
+      "variants": {
+        "voice": "kid"
+      }
     }
   ],
   "video_meta": {
@@ -1208,6 +1228,12 @@
         "voice": "narrator"
       },
       "date": "2026-12-07"
+    },
+    "H0-msFNh0wk": {
+      "variants": {
+        "voice": "kid"
+      },
+      "date": "2026-12-08"
     }
   }
 }
