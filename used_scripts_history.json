@@ -364,7 +364,9 @@
     "Who Wins: 20-Meter Basilosaurus vs. Arctic Beluga Whale! \ud83e\udd4a",
     "Who Wins: The Vampire Squid vs The See-Through Glass Octopus?! \ud83e\udd4a",
     "The Orca Passes Down Complex Hunting Culture Through Generations! \ud83d\udc0b",
-    "Guess the 20-Centimeter Cephalopod With Venom That Kills Humans! \ud83d\udc19"
+    "Guess the 20-Centimeter Cephalopod With Venom That Kills Humans! \ud83d\udc19",
+    "The Jurassic Predator Whose Size Was Faked By TV! \ud83e\udd96",
+    "The Ancient Shark With a Circular Buzzsaw Jaw! \ud83e\udd88"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -731,7 +733,9 @@
     "Your entire car weighs less than a single fifteen ton Basilosaurus roaming ancient shallows. Its jaws crushed sharks and marine mammals with ease, leaving deep bite marks in prey like Dorudon. Meanwhile, modern arctic belugas weigh sixteen hundred kilograms and rely on echolocation beneath sheet ice. If these two crossed paths, the ancient king lizard whale would easily overpower any modern cetacean. Which prehistoric leviathan would scare you the most? Drop your answer below and subscribe because",
     "The vampire squid wears a blood-red cape and survives where oxygen levels kill almost everything else. Facing it in this size and power showdown is the glass octopus, featuring a completely transparent gelatinous body that hides it from predators. While the vampire squid relies on its ancient surviving lineage, the glass octopus maneuvers through tropical oceans with total invisibility. Which of these bizarre deep sea cephalopods would win this ultimate faceoff? Drop your answer below and subscribe because the vampire squid survives in oxygen-depleted deep waters",
     "Your local human town has nothing on killer whale pods that pass down distinct generational hunting cultures. Individual pods specialize in distinct prey ranging from bony fish and rays to massive marine mammals. Living in stable matrilineal family groups, these apex predators coordinate complex attacks across polar and tropical seas. Which of these marine mammal pods would surprise you the most with their teamwork? Drop your answer below and subscribe because the orca passes down sophisticated hunting techniques from generation to generation as a true animal culture.",
-    "This tiny Pacific octopus carries enough tetrodotoxin to kill twenty adult humans in minutes. Measuring just twelve to twenty centimeters long, it flashes neon blue and black rings across its yellowish skin when threatened. It hunts small crabs and shrimp in tide pool crevices from Japan down to Australia. Can you guess this deadly marine animal before it loops back around to this tiny Pacific octopus?"
+    "This tiny Pacific octopus carries enough tetrodotoxin to kill twenty adult humans in minutes. Measuring just twelve to twenty centimeters long, it flashes neon blue and black rings across its yellowish skin when threatened. It hunts small crabs and shrimp in tide pool crevices from Japan down to Australia. Can you guess this deadly marine animal before it loops back around to this tiny Pacific octopus?",
+    "Liopleurodon was eighty-two feet smaller than television lied about, but still eight meters of terror. While a famous dinosaur television show wildly exaggerated it to twenty five meters, real fossils reveal it hunted fish and marine reptiles with four powerful flippers. Which of these prehistoric giants would scare you the most? Drop your answer below and subscribe because Liopleurodon grew up to eight point one meters long and ruled the Middle to Late Jurassic seas as an apex ambush predator.",
+    "Helicoprion packed a terrifying lower jaw built like a spinning circular buzzsaw. Living two hundred ninety million years ago, this pelagic predator used its fused tooth spiral to slice soft-bodied cephalopods and shell nautiloids. Its strange rolling bite mechanism ground down prey with terrifying efficiency. Which ancient ocean monster would scare you the most today? Drop your answer below and subscribe because"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -910,14 +914,16 @@
     "vampire squid",
     "glass octopus",
     "orca",
-    "blue-ringed octopus"
+    "blue-ringed octopus",
+    "liopleurodon",
+    "helicoprion"
   ],
   "format_weights": {
     "weights": {
-      "deep_dive": 0.97,
-      "quiz": 0.92,
-      "duel": 0.88,
-      "guess": 1.49
+      "deep_dive": 0.96,
+      "quiz": 0.9,
+      "duel": 0.86,
+      "guess": 1.54
     },
     "top_titles": [
       "Who Wins: 20-Foot Crocodile vs. 160-Foot Deep Sea 'Jelly'?! \ud83e\udd2f",
@@ -928,8 +934,8 @@
     ],
     "stats": {
       "deep_dive": {
-        "videos": 33,
-        "avg_views": 418
+        "videos": 32,
+        "avg_views": 430
       },
       "quiz": {
         "videos": 6,
@@ -940,11 +946,11 @@
         "avg_views": 373
       },
       "guess": {
-        "videos": 5,
-        "avg_views": 768
+        "videos": 6,
+        "avg_views": 813
       }
     },
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1064,7 +1070,9 @@
     "Who Wins: 20-Meter Basilosaurus vs. Arctic Beluga Whale! \ud83e\udd4a": "duel",
     "Who Wins: The Vampire Squid vs The See-Through Glass Octopus?! \ud83e\udd4a": "duel",
     "The Orca Passes Down Complex Hunting Culture Through Generations! \ud83d\udc0b": "deep_dive",
-    "Guess the 20-Centimeter Cephalopod With Venom That Kills Humans! \ud83d\udc19": "guess"
+    "Guess the 20-Centimeter Cephalopod With Venom That Kills Humans! \ud83d\udc19": "guess",
+    "The Jurassic Predator Whose Size Was Faked By TV! \ud83e\udd96": "deep_dive",
+    "The Ancient Shark With a Circular Buzzsaw Jaw! \ud83e\udd88": "deep_dive"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1202,6 +1210,16 @@
       "variants": {
         "voice": "kid"
       }
+    },
+    {
+      "date": "2026-12-09",
+      "video_id": "hKKwelxz6QI",
+      "title": "The Ancient Shark With a Circular Buzzsaw Jaw! \ud83e\udd88",
+      "category": "deep_dive",
+      "hook_text": "A BUZZSAW JAW",
+      "variants": {
+        "voice": "narrator"
+      }
     }
   ],
   "video_meta": {
@@ -1258,6 +1276,12 @@
         "voice": "kid"
       },
       "date": "2026-12-08"
+    },
+    "hKKwelxz6QI": {
+      "variants": {
+        "voice": "narrator"
+      },
+      "date": "2026-12-09"
     }
   }
 }
