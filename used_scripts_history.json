@@ -366,7 +366,8 @@
     "The Orca Passes Down Complex Hunting Culture Through Generations! \ud83d\udc0b",
     "Guess the 20-Centimeter Cephalopod With Venom That Kills Humans! \ud83d\udc19",
     "The Jurassic Predator Whose Size Was Faked By TV! \ud83e\udd96",
-    "The Ancient Shark With a Circular Buzzsaw Jaw! \ud83e\udd88"
+    "The Ancient Shark With a Circular Buzzsaw Jaw! \ud83e\udd88",
+    "The Dumbo Octopus Flies Through the Abyss With Elephant Ears! \ud83d\udc18"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -735,7 +736,8 @@
     "Your local human town has nothing on killer whale pods that pass down distinct generational hunting cultures. Individual pods specialize in distinct prey ranging from bony fish and rays to massive marine mammals. Living in stable matrilineal family groups, these apex predators coordinate complex attacks across polar and tropical seas. Which of these marine mammal pods would surprise you the most with their teamwork? Drop your answer below and subscribe because the orca passes down sophisticated hunting techniques from generation to generation as a true animal culture.",
     "This tiny Pacific octopus carries enough tetrodotoxin to kill twenty adult humans in minutes. Measuring just twelve to twenty centimeters long, it flashes neon blue and black rings across its yellowish skin when threatened. It hunts small crabs and shrimp in tide pool crevices from Japan down to Australia. Can you guess this deadly marine animal before it loops back around to this tiny Pacific octopus?",
     "Liopleurodon was eighty-two feet smaller than television lied about, but still eight meters of terror. While a famous dinosaur television show wildly exaggerated it to twenty five meters, real fossils reveal it hunted fish and marine reptiles with four powerful flippers. Which of these prehistoric giants would scare you the most? Drop your answer below and subscribe because Liopleurodon grew up to eight point one meters long and ruled the Middle to Late Jurassic seas as an apex ambush predator.",
-    "Helicoprion packed a terrifying lower jaw built like a spinning circular buzzsaw. Living two hundred ninety million years ago, this pelagic predator used its fused tooth spiral to slice soft-bodied cephalopods and shell nautiloids. Its strange rolling bite mechanism ground down prey with terrifying efficiency. Which ancient ocean monster would scare you the most today? Drop your answer below and subscribe because"
+    "Helicoprion packed a terrifying lower jaw built like a spinning circular buzzsaw. Living two hundred ninety million years ago, this pelagic predator used its fused tooth spiral to slice soft-bodied cephalopods and shell nautiloids. Its strange rolling bite mechanism ground down prey with terrifying efficiency. Which ancient ocean monster would scare you the most today? Drop your answer below and subscribe because",
+    "The dumbo octopus cruises the extreme deep ocean using two massive ear-like fins that make it look like a flying elephant. Unlike other octopuses that rely on fast jet propulsion, this gelatinous creature gently flaps its fins to conserve precious energy in the dark abyss. Its diet consists of tiny worms, bivalves, and copepods hiding on the muddy sea floor. Which deep sea creature has the weirdest adaptation of them all? Drop your answer below and subscribe because the dumbo octopus cruises the extreme deep ocean using two massive ear-like fins that make it look like a flying elephant."
   ],
   "used_fallbacks": {
     "facts": [],
@@ -916,7 +918,8 @@
     "orca",
     "blue-ringed octopus",
     "liopleurodon",
-    "helicoprion"
+    "helicoprion",
+    "dumbo octopus"
   ],
   "format_weights": {
     "weights": {
@@ -1072,7 +1075,8 @@
     "The Orca Passes Down Complex Hunting Culture Through Generations! \ud83d\udc0b": "deep_dive",
     "Guess the 20-Centimeter Cephalopod With Venom That Kills Humans! \ud83d\udc19": "guess",
     "The Jurassic Predator Whose Size Was Faked By TV! \ud83e\udd96": "deep_dive",
-    "The Ancient Shark With a Circular Buzzsaw Jaw! \ud83e\udd88": "deep_dive"
+    "The Ancient Shark With a Circular Buzzsaw Jaw! \ud83e\udd88": "deep_dive",
+    "The Dumbo Octopus Flies Through the Abyss With Elephant Ears! \ud83d\udc18": "deep_dive"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1220,6 +1224,16 @@
       "variants": {
         "voice": "narrator"
       }
+    },
+    {
+      "date": "2026-12-09",
+      "video_id": "bgLruKwr7ms",
+      "title": "The Dumbo Octopus Flies Through the Abyss With Elephant Ears! \ud83d\udc18",
+      "category": "deep_dive",
+      "hook_text": "FLIES THROUGH THE ABYSS WITH EARS",
+      "variants": {
+        "voice": "narrator"
+      }
     }
   ],
   "video_meta": {
@@ -1278,6 +1292,12 @@
       "date": "2026-12-08"
     },
     "hKKwelxz6QI": {
+      "variants": {
+        "voice": "narrator"
+      },
+      "date": "2026-12-09"
+    },
+    "bgLruKwr7ms": {
       "variants": {
         "voice": "narrator"
       },
