@@ -367,7 +367,9 @@
     "Guess the 20-Centimeter Cephalopod With Venom That Kills Humans! \ud83d\udc19",
     "The Jurassic Predator Whose Size Was Faked By TV! \ud83e\udd96",
     "The Ancient Shark With a Circular Buzzsaw Jaw! \ud83e\udd88",
-    "The Dumbo Octopus Flies Through the Abyss With Elephant Ears! \ud83d\udc18"
+    "The Dumbo Octopus Flies Through the Abyss With Elephant Ears! \ud83d\udc18",
+    "Guess the Deep Sea Predator With a Pelagic Pouch! \ud83c\udf0a",
+    "Who Wins: The 2.5-Meter Sea Scorpion vs. The 1.5-Meter Comb Jelly?! \ud83e\udd4a"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -737,7 +739,9 @@
     "This tiny Pacific octopus carries enough tetrodotoxin to kill twenty adult humans in minutes. Measuring just twelve to twenty centimeters long, it flashes neon blue and black rings across its yellowish skin when threatened. It hunts small crabs and shrimp in tide pool crevices from Japan down to Australia. Can you guess this deadly marine animal before it loops back around to this tiny Pacific octopus?",
     "Liopleurodon was eighty-two feet smaller than television lied about, but still eight meters of terror. While a famous dinosaur television show wildly exaggerated it to twenty five meters, real fossils reveal it hunted fish and marine reptiles with four powerful flippers. Which of these prehistoric giants would scare you the most? Drop your answer below and subscribe because Liopleurodon grew up to eight point one meters long and ruled the Middle to Late Jurassic seas as an apex ambush predator.",
     "Helicoprion packed a terrifying lower jaw built like a spinning circular buzzsaw. Living two hundred ninety million years ago, this pelagic predator used its fused tooth spiral to slice soft-bodied cephalopods and shell nautiloids. Its strange rolling bite mechanism ground down prey with terrifying efficiency. Which ancient ocean monster would scare you the most today? Drop your answer below and subscribe because",
-    "The dumbo octopus cruises the extreme deep ocean using two massive ear-like fins that make it look like a flying elephant. Unlike other octopuses that rely on fast jet propulsion, this gelatinous creature gently flaps its fins to conserve precious energy in the dark abyss. Its diet consists of tiny worms, bivalves, and copepods hiding on the muddy sea floor. Which deep sea creature has the weirdest adaptation of them all? Drop your answer below and subscribe because the dumbo octopus cruises the extreme deep ocean using two massive ear-like fins that make it look like a flying elephant."
+    "The dumbo octopus cruises the extreme deep ocean using two massive ear-like fins that make it look like a flying elephant. Unlike other octopuses that rely on fast jet propulsion, this gelatinous creature gently flaps its fins to conserve precious energy in the dark abyss. Its diet consists of tiny worms, bivalves, and copepods hiding on the muddy sea floor. Which deep sea creature has the weirdest adaptation of them all? Drop your answer below and subscribe because the dumbo octopus cruises the extreme deep ocean using two massive ear-like fins that make it look like a flying elephant.",
+    "Living three thousand meters down, this eel's giant mouth works just like a pelican pouch. Second clue it cruises the dark abyss reaching up to one meter in length. Third clue its tail tip lights up with a glowing organ to trick hungry victims. Can you name this bizarre umbrella mouth gulper living three thousand meters down. Drop your guess in the comments and subscribe because",
+    "Stepping into Paleozoic waters meant facing a heavily armored sea scorpion packing terrifying crushing claw appendages. Meanwhile, the modern comb jelly reaches 1.5 meters in size, using rows of synchronized cilia combs to hunt without any bones at all. While the eurypterid ruled the Paleozoic with heavy armor, the giant comb jelly glides as the largest animal to swim using cilia. Which of these marine predators would win in a prehistoric showdown? Drop your answer below and subscribe because the prehistoric sea scorpion grew up to 2.5 meters long."
   ],
   "used_fallbacks": {
     "facts": [],
@@ -919,14 +923,17 @@
     "blue-ringed octopus",
     "liopleurodon",
     "helicoprion",
-    "dumbo octopus"
+    "dumbo octopus",
+    "gulper eel",
+    "sea scorpion (eurypterid)",
+    "comb jelly"
   ],
   "format_weights": {
     "weights": {
-      "deep_dive": 0.96,
-      "quiz": 0.9,
-      "duel": 0.86,
-      "guess": 1.54
+      "duel": 0.8,
+      "deep_dive": 1.0,
+      "quiz": 0.97,
+      "guess": 1.47
     },
     "top_titles": [
       "Who Wins: 20-Foot Crocodile vs. 160-Foot Deep Sea 'Jelly'?! \ud83e\udd2f",
@@ -936,24 +943,24 @@
       "The Hagfish Slimes Its Enemies With Pure Protein! \ud83e\udd2e"
     ],
     "stats": {
-      "deep_dive": {
-        "videos": 32,
-        "avg_views": 430
-      },
-      "quiz": {
-        "videos": 6,
-        "avg_views": 383
-      },
       "duel": {
         "videos": 16,
-        "avg_views": 373
+        "avg_views": 365
+      },
+      "deep_dive": {
+        "videos": 33,
+        "avg_views": 478
+      },
+      "quiz": {
+        "videos": 5,
+        "avg_views": 458
       },
       "guess": {
         "videos": 6,
-        "avg_views": 813
+        "avg_views": 815
       }
     },
-    "date": "2026-12-09"
+    "date": "2026-12-10"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1076,7 +1083,9 @@
     "Guess the 20-Centimeter Cephalopod With Venom That Kills Humans! \ud83d\udc19": "guess",
     "The Jurassic Predator Whose Size Was Faked By TV! \ud83e\udd96": "deep_dive",
     "The Ancient Shark With a Circular Buzzsaw Jaw! \ud83e\udd88": "deep_dive",
-    "The Dumbo Octopus Flies Through the Abyss With Elephant Ears! \ud83d\udc18": "deep_dive"
+    "The Dumbo Octopus Flies Through the Abyss With Elephant Ears! \ud83d\udc18": "deep_dive",
+    "Guess the Deep Sea Predator With a Pelagic Pouch! \ud83c\udf0a": "guess",
+    "Who Wins: The 2.5-Meter Sea Scorpion vs. The 1.5-Meter Comb Jelly?! \ud83e\udd4a": "duel"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1234,6 +1243,16 @@
       "variants": {
         "voice": "narrator"
       }
+    },
+    {
+      "date": "2026-12-10",
+      "video_id": "o8UFuHJQl3Y",
+      "title": "Guess the Deep Sea Predator With a Pelagic Pouch! \ud83c\udf0a",
+      "category": "guess",
+      "hook_text": "THREE THOUSAND METERS DOWN",
+      "variants": {
+        "voice": "kid"
+      }
     }
   ],
   "video_meta": {
@@ -1302,6 +1321,12 @@
         "voice": "narrator"
       },
       "date": "2026-12-09"
+    },
+    "o8UFuHJQl3Y": {
+      "variants": {
+        "voice": "kid"
+      },
+      "date": "2026-12-10"
     }
   }
 }
