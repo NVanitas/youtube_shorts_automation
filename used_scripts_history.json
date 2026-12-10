@@ -369,7 +369,9 @@
     "The Ancient Shark With a Circular Buzzsaw Jaw! \ud83e\udd88",
     "The Dumbo Octopus Flies Through the Abyss With Elephant Ears! \ud83d\udc18",
     "Guess the Deep Sea Predator With a Pelagic Pouch! \ud83c\udf0a",
-    "Who Wins: The 2.5-Meter Sea Scorpion vs. The 1.5-Meter Comb Jelly?! \ud83e\udd4a"
+    "Who Wins: The 2.5-Meter Sea Scorpion vs. The 1.5-Meter Comb Jelly?! \ud83e\udd4a",
+    "This 36-Meter Jellyfish Has Tentacles Longer Than A Blue Whale! \ud83c\udf0a",
+    "Who Wins: The Glowing Anglerfish vs The Yeti Crab?! \ud83e\udd4a"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -741,7 +743,9 @@
     "Helicoprion packed a terrifying lower jaw built like a spinning circular buzzsaw. Living two hundred ninety million years ago, this pelagic predator used its fused tooth spiral to slice soft-bodied cephalopods and shell nautiloids. Its strange rolling bite mechanism ground down prey with terrifying efficiency. Which ancient ocean monster would scare you the most today? Drop your answer below and subscribe because",
     "The dumbo octopus cruises the extreme deep ocean using two massive ear-like fins that make it look like a flying elephant. Unlike other octopuses that rely on fast jet propulsion, this gelatinous creature gently flaps its fins to conserve precious energy in the dark abyss. Its diet consists of tiny worms, bivalves, and copepods hiding on the muddy sea floor. Which deep sea creature has the weirdest adaptation of them all? Drop your answer below and subscribe because the dumbo octopus cruises the extreme deep ocean using two massive ear-like fins that make it look like a flying elephant.",
     "Living three thousand meters down, this eel's giant mouth works just like a pelican pouch. Second clue it cruises the dark abyss reaching up to one meter in length. Third clue its tail tip lights up with a glowing organ to trick hungry victims. Can you name this bizarre umbrella mouth gulper living three thousand meters down. Drop your guess in the comments and subscribe because",
-    "Stepping into Paleozoic waters meant facing a heavily armored sea scorpion packing terrifying crushing claw appendages. Meanwhile, the modern comb jelly reaches 1.5 meters in size, using rows of synchronized cilia combs to hunt without any bones at all. While the eurypterid ruled the Paleozoic with heavy armor, the giant comb jelly glides as the largest animal to swim using cilia. Which of these marine predators would win in a prehistoric showdown? Drop your answer below and subscribe because the prehistoric sea scorpion grew up to 2.5 meters long."
+    "Stepping into Paleozoic waters meant facing a heavily armored sea scorpion packing terrifying crushing claw appendages. Meanwhile, the modern comb jelly reaches 1.5 meters in size, using rows of synchronized cilia combs to hunt without any bones at all. While the eurypterid ruled the Paleozoic with heavy armor, the giant comb jelly glides as the largest animal to swim using cilia. Which of these marine predators would win in a prehistoric showdown? Drop your answer below and subscribe because the prehistoric sea scorpion grew up to 2.5 meters long.",
+    "The lion's mane jellyfish stretches a staggering 36.6 meters long with its trailing tentacles. Found drifting in the freezing boreal waters of the Arctic and North Pacific oceans, this giant packs a punch with hundreds of stinging threads. Its largest recorded specimen measured a colossal seven-foot bell diameter off the coast of Massachusetts. Could you swim past thirty-six meters of venomous tentacles without panicking? Drop your answer below and subscribe because the lion's mane jellyfish stretches a staggering",
+    "Female anglerfish permanently fuse their tiny male mates into living body-horror parasites. Meanwhile, the yeti crab thrives near hydrothermal vents using bristly setae on its claws to farm sulfur-oxidizing bacteria for food in freezing waters. Which of these bizarre deep-sea survivors would win this ultimate faceoff? Drop your answer below and subscribe because"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -926,7 +930,10 @@
     "dumbo octopus",
     "gulper eel",
     "sea scorpion (eurypterid)",
-    "comb jelly"
+    "comb jelly",
+    "lion's mane jellyfish",
+    "anglerfish",
+    "yeti crab"
   ],
   "format_weights": {
     "weights": {
@@ -1085,7 +1092,9 @@
     "The Ancient Shark With a Circular Buzzsaw Jaw! \ud83e\udd88": "deep_dive",
     "The Dumbo Octopus Flies Through the Abyss With Elephant Ears! \ud83d\udc18": "deep_dive",
     "Guess the Deep Sea Predator With a Pelagic Pouch! \ud83c\udf0a": "guess",
-    "Who Wins: The 2.5-Meter Sea Scorpion vs. The 1.5-Meter Comb Jelly?! \ud83e\udd4a": "duel"
+    "Who Wins: The 2.5-Meter Sea Scorpion vs. The 1.5-Meter Comb Jelly?! \ud83e\udd4a": "duel",
+    "This 36-Meter Jellyfish Has Tentacles Longer Than A Blue Whale! \ud83c\udf0a": "deep_dive",
+    "Who Wins: The Glowing Anglerfish vs The Yeti Crab?! \ud83e\udd4a": "duel"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1253,6 +1262,16 @@
       "variants": {
         "voice": "kid"
       }
+    },
+    {
+      "date": "2026-12-10",
+      "video_id": "do-TsXQBaic",
+      "title": "Who Wins: The Glowing Anglerfish vs The Yeti Crab?! \ud83e\udd4a",
+      "category": "duel",
+      "hook_text": "BONE-CHILLING BODY HORROR",
+      "variants": {
+        "voice": "narrator"
+      }
     }
   ],
   "video_meta": {
@@ -1325,6 +1344,12 @@
     "o8UFuHJQl3Y": {
       "variants": {
         "voice": "kid"
+      },
+      "date": "2026-12-10"
+    },
+    "do-TsXQBaic": {
+      "variants": {
+        "voice": "narrator"
       },
       "date": "2026-12-10"
     }
