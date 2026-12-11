@@ -371,7 +371,9 @@
     "Guess the Deep Sea Predator With a Pelagic Pouch! \ud83c\udf0a",
     "Who Wins: The 2.5-Meter Sea Scorpion vs. The 1.5-Meter Comb Jelly?! \ud83e\udd4a",
     "This 36-Meter Jellyfish Has Tentacles Longer Than A Blue Whale! \ud83c\udf0a",
-    "Who Wins: The Glowing Anglerfish vs The Yeti Crab?! \ud83e\udd4a"
+    "Who Wins: The Glowing Anglerfish vs The Yeti Crab?! \ud83e\udd4a",
+    "The Mantis Shrimp Can Punch With the Speed of a Bullet! \ud83e\udd4a",
+    "The Great White Shark Has A Massive Liver That Powers Its Warm Blood! \ud83e\udd88"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -745,7 +747,9 @@
     "Living three thousand meters down, this eel's giant mouth works just like a pelican pouch. Second clue it cruises the dark abyss reaching up to one meter in length. Third clue its tail tip lights up with a glowing organ to trick hungry victims. Can you name this bizarre umbrella mouth gulper living three thousand meters down. Drop your guess in the comments and subscribe because",
     "Stepping into Paleozoic waters meant facing a heavily armored sea scorpion packing terrifying crushing claw appendages. Meanwhile, the modern comb jelly reaches 1.5 meters in size, using rows of synchronized cilia combs to hunt without any bones at all. While the eurypterid ruled the Paleozoic with heavy armor, the giant comb jelly glides as the largest animal to swim using cilia. Which of these marine predators would win in a prehistoric showdown? Drop your answer below and subscribe because the prehistoric sea scorpion grew up to 2.5 meters long.",
     "The lion's mane jellyfish stretches a staggering 36.6 meters long with its trailing tentacles. Found drifting in the freezing boreal waters of the Arctic and North Pacific oceans, this giant packs a punch with hundreds of stinging threads. Its largest recorded specimen measured a colossal seven-foot bell diameter off the coast of Massachusetts. Could you swim past thirty-six meters of venomous tentacles without panicking? Drop your answer below and subscribe because the lion's mane jellyfish stretches a staggering",
-    "Female anglerfish permanently fuse their tiny male mates into living body-horror parasites. Meanwhile, the yeti crab thrives near hydrothermal vents using bristly setae on its claws to farm sulfur-oxidizing bacteria for food in freezing waters. Which of these bizarre deep-sea survivors would win this ultimate faceoff? Drop your answer below and subscribe because"
+    "Female anglerfish permanently fuse their tiny male mates into living body-horror parasites. Meanwhile, the yeti crab thrives near hydrothermal vents using bristly setae on its claws to farm sulfur-oxidizing bacteria for food in freezing waters. Which of these bizarre deep-sea survivors would win this ultimate faceoff? Drop your answer below and subscribe because",
+    "Handling a mantis shrimp can instantly split your thumb clean open. This thumb splitter accelerates its raptorial appendage so fast it boils the surrounding water through cavitation. Ancient Assyrians dubbed these tropical predators sea locusts while Australian fishermen call them prawn killers. Operating for over four hundred million years across five hundred species, which bizarre marine weapon would scare you the most? Drop your answer below and subscribe because",
+    "The great white shark carries a massive fatty liver that reaches over a quarter of its total body weight to store boundless energy and provide buoyancy. This apex predator has about three hundred serrated triangular teeth that continuously replace themselves throughout its life. It uses partial warm blooded adaptations to stay active in freezing waters while hunting marine mammals. Which of these terrifying shark superpowers would scare you the most? Drop your answer below and subscribe because"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -933,14 +937,16 @@
     "comb jelly",
     "lion's mane jellyfish",
     "anglerfish",
-    "yeti crab"
+    "yeti crab",
+    "mantis shrimp",
+    "great white shark"
   ],
   "format_weights": {
     "weights": {
-      "duel": 0.8,
       "deep_dive": 1.0,
-      "quiz": 0.97,
-      "guess": 1.47
+      "quiz": 0.92,
+      "duel": 0.8,
+      "guess": 1.42
     },
     "top_titles": [
       "Who Wins: 20-Foot Crocodile vs. 160-Foot Deep Sea 'Jelly'?! \ud83e\udd2f",
@@ -950,24 +956,24 @@
       "The Hagfish Slimes Its Enemies With Pure Protein! \ud83e\udd2e"
     ],
     "stats": {
-      "duel": {
-        "videos": 16,
-        "avg_views": 365
-      },
       "deep_dive": {
-        "videos": 33,
-        "avg_views": 478
+        "videos": 34,
+        "avg_views": 520
       },
       "quiz": {
         "videos": 5,
         "avg_views": 458
       },
+      "duel": {
+        "videos": 14,
+        "avg_views": 395
+      },
       "guess": {
-        "videos": 6,
-        "avg_views": 815
+        "videos": 7,
+        "avg_views": 836
       }
     },
-    "date": "2026-12-10"
+    "date": "2026-12-11"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1094,7 +1100,9 @@
     "Guess the Deep Sea Predator With a Pelagic Pouch! \ud83c\udf0a": "guess",
     "Who Wins: The 2.5-Meter Sea Scorpion vs. The 1.5-Meter Comb Jelly?! \ud83e\udd4a": "duel",
     "This 36-Meter Jellyfish Has Tentacles Longer Than A Blue Whale! \ud83c\udf0a": "deep_dive",
-    "Who Wins: The Glowing Anglerfish vs The Yeti Crab?! \ud83e\udd4a": "duel"
+    "Who Wins: The Glowing Anglerfish vs The Yeti Crab?! \ud83e\udd4a": "duel",
+    "The Mantis Shrimp Can Punch With the Speed of a Bullet! \ud83e\udd4a": "deep_dive",
+    "The Great White Shark Has A Massive Liver That Powers Its Warm Blood! \ud83e\udd88": "deep_dive"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1132,15 +1140,14 @@
   ],
   "strategy": {
     "rules": [
-      "Focus topics on specific, weird biological superpowers like detachable jaws or biting chunks out of whales, not vague concepts like living shadows.",
-      "Start titles with high-stakes formats like 'Who Wins:', 'Guess the', or direct shocking facts instead of abstract questions.",
-      "Open the very first sentence with concrete measurements, exact sizes, or specific physical actions rather than rhetorical questions.",
-      "Never use clickbaity sci-fi buzzwords like 'immortal aliens' or 'shape-shifters' in titles; stick to real biological anomalies.",
-      "Keep video durations strictly between 33 and 41 seconds to ensure optimal pacing based on the best-performing templates.",
-      "Frame comparisons around tangible matchups such as specific crocodiles versus siphonophores, avoiding broad prehistoric versus modern debates."
+      "Always use a specific, weird biological weapon or body part in the title, like detaching jaws or protein slime.",
+      "Start the very first sentence immediately with a hard fact or shocking superpower, never with a generic 'Did you know' question.",
+      "Focus on concrete, single-subject animal profiles or direct VS matchups instead of vague abstract themes like immortal aliens or living shadows.",
+      "Keep runtime between 30 and 40 seconds to ensure high audience retention during the initial YouTube test phase.",
+      "Incorporate high-stakes physical comparisons, such as exact measurements or specific prey-predator dynamics, directly into the hook."
     ],
-    "summary_pt": "Os v\u00eddeos de melhor desempenho focam em criaturas reais espec\u00edficas com superpoderes biol\u00f3gicos bizarros e usam t\u00edtulos diretos com n\u00fameros ou confrontos claros ('Quem Vence', 'Adivinhe'). Em contrapartida, os piores v\u00eddeos falharam porque usaram termos vagos e sensacionalistas de 'fic\u00e7\u00e3o cient\u00edfica' (como alien\u00edgenas imortais ou sombras vivas) e iniciaram com perguntas ret\u00f3ricas abstratas em vez de fatos concretos.",
-    "date": "2026-12-04"
+    "summary_pt": "Analisando os dados, percebi que os Shorts que estouram a barreira inicial focam em um \u00fanico animal bizarro com uma superpot\u00eancia corporal bizarra e mensur\u00e1vel, direto ao ponto no t\u00edtulo e na primeira frase. Em contrapartida, os v\u00eddeos que falharam usam perguntas gen\u00e9ricas, conceitos abstratos demais como 'aliens imortais' ou quizzes vagos que fazem o espectador rolar a tela imediatamente. Para crescer, o canal precisa abandonar o mist\u00e9rio abstrato e focar em fatos biol\u00f3gicos absurdos e tang\u00edveis desde o primeiro segundo.",
+    "date": "2026-12-11"
   },
   "uploads": [
     {
@@ -1272,6 +1279,16 @@
       "variants": {
         "voice": "narrator"
       }
+    },
+    {
+      "date": "2026-12-11",
+      "video_id": "8n78-9d481Q",
+      "title": "The Great White Shark Has A Massive Liver That Powers Its Warm Blood! \ud83e\udd88",
+      "category": "deep_dive",
+      "hook_text": "LIVER WEIGHS A QUARTER OF BODY",
+      "variants": {
+        "voice": "kid"
+      }
     }
   ],
   "video_meta": {
@@ -1352,6 +1369,26 @@
         "voice": "narrator"
       },
       "date": "2026-12-10"
+    },
+    "8n78-9d481Q": {
+      "variants": {
+        "voice": "kid"
+      },
+      "date": "2026-12-11"
+    }
+  },
+  "experiment_results": {
+    "voice": {
+      "narrator": {
+        "videos": 4,
+        "mean_views": 1067,
+        "median_views": 1046
+      },
+      "kid": {
+        "videos": 5,
+        "mean_views": 848,
+        "median_views": 999
+      }
     }
   }
 }
