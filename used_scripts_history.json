@@ -374,7 +374,8 @@
     "Who Wins: The Glowing Anglerfish vs The Yeti Crab?! \ud83e\udd4a",
     "The Mantis Shrimp Can Punch With the Speed of a Bullet! \ud83e\udd4a",
     "The Great White Shark Has A Massive Liver That Powers Its Warm Blood! \ud83e\udd88",
-    "This Tiny Shrimp Snaps Its Claw With Bullet Speed! \ud83e\udd90"
+    "This Tiny Shrimp Snaps Its Claw With Bullet Speed! \ud83e\udd90",
+    "Jawless Stone Licker vs 30-Meter Venom Tentacles! \ud83e\udd4a"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -751,7 +752,8 @@
     "Female anglerfish permanently fuse their tiny male mates into living body-horror parasites. Meanwhile, the yeti crab thrives near hydrothermal vents using bristly setae on its claws to farm sulfur-oxidizing bacteria for food in freezing waters. Which of these bizarre deep-sea survivors would win this ultimate faceoff? Drop your answer below and subscribe because",
     "Handling a mantis shrimp can instantly split your thumb clean open. This thumb splitter accelerates its raptorial appendage so fast it boils the surrounding water through cavitation. Ancient Assyrians dubbed these tropical predators sea locusts while Australian fishermen call them prawn killers. Operating for over four hundred million years across five hundred species, which bizarre marine weapon would scare you the most? Drop your answer below and subscribe because",
     "The great white shark carries a massive fatty liver that reaches over a quarter of its total body weight to store boundless energy and provide buoyancy. This apex predator has about three hundred serrated triangular teeth that continuously replace themselves throughout its life. It uses partial warm blooded adaptations to stay active in freezing waters while hunting marine mammals. Which of these terrifying shark superpowers would scare you the most? Drop your answer below and subscribe because",
-    "This pistol shrimp fires a snapping claw that reaches boiling water temperatures and creates a shockwave loud enough to interfere with submarine sonar. Meanwhile, the leafy seadragon drifts silently along the coasts of Australia using transparent pectoral fins, completely hiding inside floating seaweed camouflage instead of fighting. Which of these bizarre marine animals would win a clash of power, drop your answer below and subscribe because this pistol shrimp fires a snapping claw that reaches boiling water temperatures."
+    "This pistol shrimp fires a snapping claw that reaches boiling water temperatures and creates a shockwave loud enough to interfere with submarine sonar. Meanwhile, the leafy seadragon drifts silently along the coasts of Australia using transparent pectoral fins, completely hiding inside floating seaweed camouflage instead of fighting. Which of these bizarre marine animals would win a clash of power, drop your answer below and subscribe because this pistol shrimp fires a snapping claw that reaches boiling water temperatures.",
+    "The Portuguese man o war drifts across the ocean surface using a gas filled pneumatophore while dragging thirty meter venomous tentacles behind it. Meanwhile, the jawless lamprey bores straight into the flesh of living fish with a terrifying toothed, funnel-like sucking mouth. Out of these two nightmare weapons, which bizarre predator would terrify you more in the open water? Drop your answer below and subscribe because"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -943,41 +945,43 @@
     "mantis shrimp",
     "great white shark",
     "leafy seadragon",
-    "pistol shrimp"
+    "pistol shrimp",
+    "lamprey",
+    "portuguese man o' war"
   ],
   "format_weights": {
     "weights": {
-      "deep_dive": 1.0,
       "quiz": 0.92,
+      "deep_dive": 0.98,
       "duel": 0.8,
-      "guess": 1.42
+      "guess": 1.45
     },
     "top_titles": [
       "Who Wins: 20-Foot Crocodile vs. 160-Foot Deep Sea 'Jelly'?! \ud83e\udd2f",
-      "The Viperfish Has Invisibility Powers Glowing In The Dark! \ud83d\udca1",
       "The Goblin Shark: Its Mouth DETACHES To Eat! \ud83e\udd2f",
+      "The Viperfish Has Invisibility Powers Glowing In The Dark! \ud83d\udca1",
       "The Ancient Ocean Monster So Weird, Scientists Put Its Head On Its Tail! \ud83e\udd2f",
       "The Hagfish Slimes Its Enemies With Pure Protein! \ud83e\udd2e"
     ],
     "stats": {
-      "deep_dive": {
-        "videos": 34,
-        "avg_views": 520
-      },
       "quiz": {
         "videos": 5,
         "avg_views": 458
+      },
+      "deep_dive": {
+        "videos": 33,
+        "avg_views": 513
       },
       "duel": {
         "videos": 14,
         "avg_views": 395
       },
       "guess": {
-        "videos": 7,
-        "avg_views": 836
+        "videos": 8,
+        "avg_views": 852
       }
     },
-    "date": "2026-12-11"
+    "date": "2026-12-12"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1107,7 +1111,8 @@
     "Who Wins: The Glowing Anglerfish vs The Yeti Crab?! \ud83e\udd4a": "duel",
     "The Mantis Shrimp Can Punch With the Speed of a Bullet! \ud83e\udd4a": "deep_dive",
     "The Great White Shark Has A Massive Liver That Powers Its Warm Blood! \ud83e\udd88": "deep_dive",
-    "This Tiny Shrimp Snaps Its Claw With Bullet Speed! \ud83e\udd90": "duel"
+    "This Tiny Shrimp Snaps Its Claw With Bullet Speed! \ud83e\udd90": "duel",
+    "Jawless Stone Licker vs 30-Meter Venom Tentacles! \ud83e\udd4a": "duel"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1304,6 +1309,16 @@
       "variants": {
         "voice": "kid"
       }
+    },
+    {
+      "date": "2026-12-12",
+      "video_id": "7rPCa7egCP0",
+      "title": "Jawless Stone Licker vs 30-Meter Venom Tentacles! \ud83e\udd4a",
+      "category": "duel",
+      "hook_text": "THIRTY METER POISON TENTACLES VERSUS",
+      "variants": {
+        "voice": "narrator"
+      }
     }
   ],
   "video_meta": {
@@ -1396,6 +1411,12 @@
         "voice": "kid"
       },
       "date": "2026-12-11"
+    },
+    "7rPCa7egCP0": {
+      "variants": {
+        "voice": "narrator"
+      },
+      "date": "2026-12-12"
     }
   },
   "experiment_results": {
