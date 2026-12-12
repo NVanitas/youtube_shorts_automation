@@ -375,7 +375,9 @@
     "The Mantis Shrimp Can Punch With the Speed of a Bullet! \ud83e\udd4a",
     "The Great White Shark Has A Massive Liver That Powers Its Warm Blood! \ud83e\udd88",
     "This Tiny Shrimp Snaps Its Claw With Bullet Speed! \ud83e\udd90",
-    "Jawless Stone Licker vs 30-Meter Venom Tentacles! \ud83e\udd4a"
+    "Jawless Stone Licker vs 30-Meter Venom Tentacles! \ud83e\udd4a",
+    "A Dead Whale Fall Feeds Deep Sea Ecosystems For 100 Years! \ud83d\udc0b",
+    "This Mammal Dives 3,000 Meters Deep Without Crushing! \ud83d\udc0b"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -753,7 +755,9 @@
     "Handling a mantis shrimp can instantly split your thumb clean open. This thumb splitter accelerates its raptorial appendage so fast it boils the surrounding water through cavitation. Ancient Assyrians dubbed these tropical predators sea locusts while Australian fishermen call them prawn killers. Operating for over four hundred million years across five hundred species, which bizarre marine weapon would scare you the most? Drop your answer below and subscribe because",
     "The great white shark carries a massive fatty liver that reaches over a quarter of its total body weight to store boundless energy and provide buoyancy. This apex predator has about three hundred serrated triangular teeth that continuously replace themselves throughout its life. It uses partial warm blooded adaptations to stay active in freezing waters while hunting marine mammals. Which of these terrifying shark superpowers would scare you the most? Drop your answer below and subscribe because",
     "This pistol shrimp fires a snapping claw that reaches boiling water temperatures and creates a shockwave loud enough to interfere with submarine sonar. Meanwhile, the leafy seadragon drifts silently along the coasts of Australia using transparent pectoral fins, completely hiding inside floating seaweed camouflage instead of fighting. Which of these bizarre marine animals would win a clash of power, drop your answer below and subscribe because this pistol shrimp fires a snapping claw that reaches boiling water temperatures.",
-    "The Portuguese man o war drifts across the ocean surface using a gas filled pneumatophore while dragging thirty meter venomous tentacles behind it. Meanwhile, the jawless lamprey bores straight into the flesh of living fish with a terrifying toothed, funnel-like sucking mouth. Out of these two nightmare weapons, which bizarre predator would terrify you more in the open water? Drop your answer below and subscribe because"
+    "The Portuguese man o war drifts across the ocean surface using a gas filled pneumatophore while dragging thirty meter venomous tentacles behind it. Meanwhile, the jawless lamprey bores straight into the flesh of living fish with a terrifying toothed, funnel-like sucking mouth. Out of these two nightmare weapons, which bizarre predator would terrify you more in the open water? Drop your answer below and subscribe because",
+    "A 173-tonne dead whale plunging into the abyss feeds an entire alien ecosystem for a century. When this 173 tonne giant drops into the pitch black bathypelagic zone, specialized bone eating worms instantly consume the skeleton. Thousands of scavengers gather across multiple distinct stages of decay, turning a single carcass into a bustling deep sea oasis. Which of these bizarre marine creatures would scare you the most? Drop your answer below and subscribe because",
+    "You would implode instantly at the 2,992-meter depths where Cuvier's beaked whale routinely hunts in pitch darkness. Growing up to eight meters long, it navigates offshore waters down to 2,992 meters deep, facing crushing ocean pressure. Which elusive deep-diving creature is this? Drop your guess in the comments and subscribe because this pelagic marine mammal holds the record for the deepest and longest dive of any animal on Earth, lasting 222 minutes beneath the surface."
   ],
   "used_fallbacks": {
     "facts": [],
@@ -947,7 +951,9 @@
     "leafy seadragon",
     "pistol shrimp",
     "lamprey",
-    "portuguese man o' war"
+    "portuguese man o' war",
+    "whale falls feeding entire ecosystems",
+    "cuvier's beaked whale"
   ],
   "format_weights": {
     "weights": {
@@ -1112,7 +1118,9 @@
     "The Mantis Shrimp Can Punch With the Speed of a Bullet! \ud83e\udd4a": "deep_dive",
     "The Great White Shark Has A Massive Liver That Powers Its Warm Blood! \ud83e\udd88": "deep_dive",
     "This Tiny Shrimp Snaps Its Claw With Bullet Speed! \ud83e\udd90": "duel",
-    "Jawless Stone Licker vs 30-Meter Venom Tentacles! \ud83e\udd4a": "duel"
+    "Jawless Stone Licker vs 30-Meter Venom Tentacles! \ud83e\udd4a": "duel",
+    "A Dead Whale Fall Feeds Deep Sea Ecosystems For 100 Years! \ud83d\udc0b": "deep_dive",
+    "This Mammal Dives 3,000 Meters Deep Without Crushing! \ud83d\udc0b": "guess"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1319,6 +1327,16 @@
       "variants": {
         "voice": "narrator"
       }
+    },
+    {
+      "date": "2026-12-12",
+      "video_id": "24-Ujmm_2NU",
+      "title": "A Dead Whale Fall Feeds Deep Sea Ecosystems For 100 Years! \ud83d\udc0b",
+      "category": "deep_dive",
+      "hook_text": "A CENTURY IN THE DARK",
+      "variants": {
+        "voice": "kid"
+      }
     }
   ],
   "video_meta": {
@@ -1415,6 +1433,12 @@
     "7rPCa7egCP0": {
       "variants": {
         "voice": "narrator"
+      },
+      "date": "2026-12-12"
+    },
+    "24-Ujmm_2NU": {
+      "variants": {
+        "voice": "kid"
       },
       "date": "2026-12-12"
     }
