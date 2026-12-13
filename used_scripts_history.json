@@ -377,7 +377,9 @@
     "This Tiny Shrimp Snaps Its Claw With Bullet Speed! \ud83e\udd90",
     "Jawless Stone Licker vs 30-Meter Venom Tentacles! \ud83e\udd4a",
     "A Dead Whale Fall Feeds Deep Sea Ecosystems For 100 Years! \ud83d\udc0b",
-    "This Mammal Dives 3,000 Meters Deep Without Crushing! \ud83d\udc0b"
+    "This Mammal Dives 3,000 Meters Deep Without Crushing! \ud83d\udc0b",
+    "This Extreme Worm Survives Boiling Water At Hydrothermal Vents! \ud83c\udf0b",
+    "Tiny Pufferfish Build 2-Meter Geometric Underwater Craters! \ud83e\udd2f"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -757,7 +759,9 @@
     "This pistol shrimp fires a snapping claw that reaches boiling water temperatures and creates a shockwave loud enough to interfere with submarine sonar. Meanwhile, the leafy seadragon drifts silently along the coasts of Australia using transparent pectoral fins, completely hiding inside floating seaweed camouflage instead of fighting. Which of these bizarre marine animals would win a clash of power, drop your answer below and subscribe because this pistol shrimp fires a snapping claw that reaches boiling water temperatures.",
     "The Portuguese man o war drifts across the ocean surface using a gas filled pneumatophore while dragging thirty meter venomous tentacles behind it. Meanwhile, the jawless lamprey bores straight into the flesh of living fish with a terrifying toothed, funnel-like sucking mouth. Out of these two nightmare weapons, which bizarre predator would terrify you more in the open water? Drop your answer below and subscribe because",
     "A 173-tonne dead whale plunging into the abyss feeds an entire alien ecosystem for a century. When this 173 tonne giant drops into the pitch black bathypelagic zone, specialized bone eating worms instantly consume the skeleton. Thousands of scavengers gather across multiple distinct stages of decay, turning a single carcass into a bustling deep sea oasis. Which of these bizarre marine creatures would scare you the most? Drop your answer below and subscribe because",
-    "You would implode instantly at the 2,992-meter depths where Cuvier's beaked whale routinely hunts in pitch darkness. Growing up to eight meters long, it navigates offshore waters down to 2,992 meters deep, facing crushing ocean pressure. Which elusive deep-diving creature is this? Drop your guess in the comments and subscribe because this pelagic marine mammal holds the record for the deepest and longest dive of any animal on Earth, lasting 222 minutes beneath the surface."
+    "You would implode instantly at the 2,992-meter depths where Cuvier's beaked whale routinely hunts in pitch darkness. Growing up to eight meters long, it navigates offshore waters down to 2,992 meters deep, facing crushing ocean pressure. Which elusive deep-diving creature is this? Drop your guess in the comments and subscribe because this pelagic marine mammal holds the record for the deepest and longest dive of any animal on Earth, lasting 222 minutes beneath the surface.",
+    "The Pompeii worm wears a living blanket of bacteria that shields it from lethal heat. French marine biologists discovered this extremophile polychaete in the early nineteen eighties off the Galapagos Islands. It builds protective tubes and farms chemosynthetic bacteria on its back to survive toxic conditions. Can you guess this bizarre deep sea worm living in boiling vents? Drop your answer below and subscribe because the Pompeii worm thrives directly on Pacific Ocean hydrothermal vents where water temperatures reach eighty degrees Celsius.",
+    "Male white-spotted pufferfish build two-meter geometric underwater crop circles using only their fins to attract females. This tiny ten-centimeter fish spends seven to nine days continuously shoveling sand and carving ridges under crushing pressure. If you stood inside one, you would watch female pufferfish inspect the peak sediment crests before laying eggs in the center. Which of these bizarre ocean architects blows your mind the most? Drop your answer below and subscribe because"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -953,14 +957,16 @@
     "lamprey",
     "portuguese man o' war",
     "whale falls feeding entire ecosystems",
-    "cuvier's beaked whale"
+    "cuvier's beaked whale",
+    "pompeii worm",
+    "underwater crop circles made by pufferfish"
   ],
   "format_weights": {
     "weights": {
-      "quiz": 0.92,
-      "deep_dive": 0.98,
-      "duel": 0.8,
-      "guess": 1.45
+      "deep_dive": 0.95,
+      "duel": 0.84,
+      "quiz": 1.03,
+      "guess": 1.41
     },
     "top_titles": [
       "Who Wins: 20-Foot Crocodile vs. 160-Foot Deep Sea 'Jelly'?! \ud83e\udd2f",
@@ -970,24 +976,24 @@
       "The Hagfish Slimes Its Enemies With Pure Protein! \ud83e\udd2e"
     ],
     "stats": {
-      "quiz": {
-        "videos": 5,
-        "avg_views": 458
-      },
       "deep_dive": {
         "videos": 33,
         "avg_views": 513
       },
       "duel": {
-        "videos": 14,
-        "avg_views": 395
+        "videos": 15,
+        "avg_views": 437
+      },
+      "quiz": {
+        "videos": 4,
+        "avg_views": 572
       },
       "guess": {
         "videos": 8,
         "avg_views": 852
       }
     },
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1120,7 +1126,9 @@
     "This Tiny Shrimp Snaps Its Claw With Bullet Speed! \ud83e\udd90": "duel",
     "Jawless Stone Licker vs 30-Meter Venom Tentacles! \ud83e\udd4a": "duel",
     "A Dead Whale Fall Feeds Deep Sea Ecosystems For 100 Years! \ud83d\udc0b": "deep_dive",
-    "This Mammal Dives 3,000 Meters Deep Without Crushing! \ud83d\udc0b": "guess"
+    "This Mammal Dives 3,000 Meters Deep Without Crushing! \ud83d\udc0b": "guess",
+    "This Extreme Worm Survives Boiling Water At Hydrothermal Vents! \ud83c\udf0b": "guess",
+    "Tiny Pufferfish Build 2-Meter Geometric Underwater Craters! \ud83e\udd2f": "deep_dive"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1337,6 +1345,16 @@
       "variants": {
         "voice": "kid"
       }
+    },
+    {
+      "date": "2026-12-13",
+      "video_id": "yBJLTCq7SqA",
+      "title": "This Extreme Worm Survives Boiling Water At Hydrothermal Vents! \ud83c\udf0b",
+      "category": "guess",
+      "hook_text": "ARMORED BY BACTERIA",
+      "variants": {
+        "voice": "narrator"
+      }
     }
   ],
   "video_meta": {
@@ -1441,6 +1459,12 @@
         "voice": "kid"
       },
       "date": "2026-12-12"
+    },
+    "yBJLTCq7SqA": {
+      "variants": {
+        "voice": "narrator"
+      },
+      "date": "2026-12-13"
     }
   },
   "experiment_results": {
