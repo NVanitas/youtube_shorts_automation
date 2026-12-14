@@ -381,7 +381,8 @@
     "This Extreme Worm Survives Boiling Water At Hydrothermal Vents! \ud83c\udf0b",
     "Tiny Pufferfish Build 2-Meter Geometric Underwater Craters! \ud83e\udd2f",
     "This Tiny Shark Bites Perfect Circular Plugs Out of Whales! \ud83e\udd88",
-    "Who Wins: The 18-Foot Bluntnose Sixgill Shark vs 16-Foot Giant Squid?! \ud83e\udd4a"
+    "Who Wins: The 18-Foot Bluntnose Sixgill Shark vs 16-Foot Giant Squid?! \ud83e\udd4a",
+    "The Immortal Jellyfish Can Reverse Its Entire Life Cycle! \ud83e\uddec"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -765,7 +766,8 @@
     "The Pompeii worm wears a living blanket of bacteria that shields it from lethal heat. French marine biologists discovered this extremophile polychaete in the early nineteen eighties off the Galapagos Islands. It builds protective tubes and farms chemosynthetic bacteria on its back to survive toxic conditions. Can you guess this bizarre deep sea worm living in boiling vents? Drop your answer below and subscribe because the Pompeii worm thrives directly on Pacific Ocean hydrothermal vents where water temperatures reach eighty degrees Celsius.",
     "Male white-spotted pufferfish build two-meter geometric underwater crop circles using only their fins to attract females. This tiny ten-centimeter fish spends seven to nine days continuously shoveling sand and carving ridges under crushing pressure. If you stood inside one, you would watch female pufferfish inspect the peak sediment crests before laying eggs in the center. Which of these bizarre ocean architects blows your mind the most? Drop your answer below and subscribe because",
     "This tiny shark measures only fifty centimeters long yet attacks whales twice its size. It glows with green light underneath to trick predators while hovering in the dark ocean. Then it locks onto flesh with suction lips and uses bandsaw teeth to carve a round hole. Can you name this deep sea cigar shark that also leaves bite marks on nuclear submarines and keep watching this loop",
-    "An 18-foot bluntnose sixgill shark prowls the deep as a living apex predator. Meanwhile, the giant squid grows up to sixteen feet in body length with hidden feeding tentacles stretching thirty three feet across the abyssal zone. While the massive shark possesses incredible raw power, the giant squid commands extreme reach in the deep ocean. Which of these ocean titans would win this ultimate deep sea duel? Drop your answer below and subscribe because the bluntnose sixgill shark reaches eighteen feet long and cruises tropical and temperate waters worldwide as an apex predator."
+    "An 18-foot bluntnose sixgill shark prowls the deep as a living apex predator. Meanwhile, the giant squid grows up to sixteen feet in body length with hidden feeding tentacles stretching thirty three feet across the abyssal zone. While the massive shark possesses incredible raw power, the giant squid commands extreme reach in the deep ocean. Which of these ocean titans would win this ultimate deep sea duel? Drop your answer below and subscribe because the bluntnose sixgill shark reaches eighteen feet long and cruises tropical and temperate waters worldwide as an apex predator.",
+    "The immortal jellyfish can completely reverse its entire life cycle when exposed to stress or old age. When this tiny creature gets sick or physically damaged, its cells transform entirely through transdifferentiation, turning adult tissue back into a brand new polyp colony. This biological reset button allows it to repeat the process indefinitely, bypassing natural death entirely. Which of these bizarre animals would you test this superpower on? Drop your answer below and subscribe because the immortal jellyfish can completely reverse its entire life cycle when exposed to stress or old age."
   ],
   "used_fallbacks": {
     "facts": [],
@@ -966,14 +968,15 @@
     "underwater crop circles made by pufferfish",
     "cookiecutter shark",
     "bluntnose sixgill shark",
-    "giant squid"
+    "giant squid",
+    "immortal jellyfish"
   ],
   "format_weights": {
     "weights": {
+      "quiz": 0.99,
+      "duel": 0.89,
       "deep_dive": 0.95,
-      "duel": 0.84,
-      "quiz": 1.03,
-      "guess": 1.41
+      "guess": 1.35
     },
     "top_titles": [
       "Who Wins: 20-Foot Crocodile vs. 160-Foot Deep Sea 'Jelly'?! \ud83e\udd2f",
@@ -983,24 +986,24 @@
       "The Hagfish Slimes Its Enemies With Pure Protein! \ud83e\udd2e"
     ],
     "stats": {
-      "deep_dive": {
-        "videos": 33,
-        "avg_views": 513
-      },
-      "duel": {
-        "videos": 15,
-        "avg_views": 437
-      },
       "quiz": {
         "videos": 4,
         "avg_views": 572
       },
+      "duel": {
+        "videos": 15,
+        "avg_views": 505
+      },
+      "deep_dive": {
+        "videos": 33,
+        "avg_views": 546
+      },
       "guess": {
         "videos": 8,
-        "avg_views": 852
+        "avg_views": 853
       }
     },
-    "date": "2026-12-13"
+    "date": "2026-12-14"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1137,7 +1140,8 @@
     "This Extreme Worm Survives Boiling Water At Hydrothermal Vents! \ud83c\udf0b": "guess",
     "Tiny Pufferfish Build 2-Meter Geometric Underwater Craters! \ud83e\udd2f": "deep_dive",
     "This Tiny Shark Bites Perfect Circular Plugs Out of Whales! \ud83e\udd88": "guess",
-    "Who Wins: The 18-Foot Bluntnose Sixgill Shark vs 16-Foot Giant Squid?! \ud83e\udd4a": "duel"
+    "Who Wins: The 18-Foot Bluntnose Sixgill Shark vs 16-Foot Giant Squid?! \ud83e\udd4a": "duel",
+    "The Immortal Jellyfish Can Reverse Its Entire Life Cycle! \ud83e\uddec": "deep_dive"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1374,6 +1378,16 @@
       "variants": {
         "voice": "kid"
       }
+    },
+    {
+      "date": "2026-12-14",
+      "video_id": "tCUzv1X24DA",
+      "title": "The Immortal Jellyfish Can Reverse Its Entire Life Cycle! \ud83e\uddec",
+      "category": "deep_dive",
+      "hook_text": "REVERSES ITS ENTIRE LIFE CYCLE",
+      "variants": {
+        "voice": "narrator"
+      }
     }
   ],
   "video_meta": {
@@ -1490,6 +1504,12 @@
         "voice": "kid"
       },
       "date": "2026-12-13"
+    },
+    "tCUzv1X24DA": {
+      "variants": {
+        "voice": "narrator"
+      },
+      "date": "2026-12-14"
     }
   },
   "experiment_results": {
