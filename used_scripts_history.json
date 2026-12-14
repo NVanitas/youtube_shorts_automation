@@ -382,7 +382,8 @@
     "Tiny Pufferfish Build 2-Meter Geometric Underwater Craters! \ud83e\udd2f",
     "This Tiny Shark Bites Perfect Circular Plugs Out of Whales! \ud83e\udd88",
     "Who Wins: The 18-Foot Bluntnose Sixgill Shark vs 16-Foot Giant Squid?! \ud83e\udd4a",
-    "The Immortal Jellyfish Can Reverse Its Entire Life Cycle! \ud83e\uddec"
+    "The Immortal Jellyfish Can Reverse Its Entire Life Cycle! \ud83e\uddec",
+    "This Living Fossil Has 300 Needle-Like Teeth In Rows! \ud83e\udd88"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -767,7 +768,8 @@
     "Male white-spotted pufferfish build two-meter geometric underwater crop circles using only their fins to attract females. This tiny ten-centimeter fish spends seven to nine days continuously shoveling sand and carving ridges under crushing pressure. If you stood inside one, you would watch female pufferfish inspect the peak sediment crests before laying eggs in the center. Which of these bizarre ocean architects blows your mind the most? Drop your answer below and subscribe because",
     "This tiny shark measures only fifty centimeters long yet attacks whales twice its size. It glows with green light underneath to trick predators while hovering in the dark ocean. Then it locks onto flesh with suction lips and uses bandsaw teeth to carve a round hole. Can you name this deep sea cigar shark that also leaves bite marks on nuclear submarines and keep watching this loop",
     "An 18-foot bluntnose sixgill shark prowls the deep as a living apex predator. Meanwhile, the giant squid grows up to sixteen feet in body length with hidden feeding tentacles stretching thirty three feet across the abyssal zone. While the massive shark possesses incredible raw power, the giant squid commands extreme reach in the deep ocean. Which of these ocean titans would win this ultimate deep sea duel? Drop your answer below and subscribe because the bluntnose sixgill shark reaches eighteen feet long and cruises tropical and temperate waters worldwide as an apex predator.",
-    "The immortal jellyfish can completely reverse its entire life cycle when exposed to stress or old age. When this tiny creature gets sick or physically damaged, its cells transform entirely through transdifferentiation, turning adult tissue back into a brand new polyp colony. This biological reset button allows it to repeat the process indefinitely, bypassing natural death entirely. Which of these bizarre animals would you test this superpower on? Drop your answer below and subscribe because the immortal jellyfish can completely reverse its entire life cycle when exposed to stress or old age."
+    "The immortal jellyfish can completely reverse its entire life cycle when exposed to stress or old age. When this tiny creature gets sick or physically damaged, its cells transform entirely through transdifferentiation, turning adult tissue back into a brand new polyp colony. This biological reset button allows it to repeat the process indefinitely, bypassing natural death entirely. Which of these bizarre animals would you test this superpower on? Drop your answer below and subscribe because the immortal jellyfish can completely reverse its entire life cycle when exposed to stress or old age.",
+    "This eel-like predator grows two meters long and hunts with three hundred recurved needle teeth. Six pairs of fringed gill slits line its throat like dark ruffles as it swims near the ocean floor. It bends its flexible body and lunges like a snake to swallow whole prey in the deep sea. Can you guess this living fossil hiding in the outer continental slope? Drop your answer below and subscribe because this living fossil has three hundred recurved needle teeth."
   ],
   "used_fallbacks": {
     "facts": [],
@@ -969,7 +971,8 @@
     "cookiecutter shark",
     "bluntnose sixgill shark",
     "giant squid",
-    "immortal jellyfish"
+    "immortal jellyfish",
+    "frilled shark"
   ],
   "format_weights": {
     "weights": {
@@ -1141,7 +1144,8 @@
     "Tiny Pufferfish Build 2-Meter Geometric Underwater Craters! \ud83e\udd2f": "deep_dive",
     "This Tiny Shark Bites Perfect Circular Plugs Out of Whales! \ud83e\udd88": "guess",
     "Who Wins: The 18-Foot Bluntnose Sixgill Shark vs 16-Foot Giant Squid?! \ud83e\udd4a": "duel",
-    "The Immortal Jellyfish Can Reverse Its Entire Life Cycle! \ud83e\uddec": "deep_dive"
+    "The Immortal Jellyfish Can Reverse Its Entire Life Cycle! \ud83e\uddec": "deep_dive",
+    "This Living Fossil Has 300 Needle-Like Teeth In Rows! \ud83e\udd88": "guess"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1403,6 +1407,16 @@
       "variants": {
         "voice": "narrator"
       }
+    },
+    {
+      "date": "2026-12-14",
+      "video_id": "OdaSXuBIWv4",
+      "title": "This Living Fossil Has 300 Needle-Like Teeth In Rows! \ud83e\udd88",
+      "category": "guess",
+      "hook_text": "LIZARD SHARK HAS 300 TEETH",
+      "variants": {
+        "voice": "kid"
+      }
     }
   ],
   "video_meta": {
@@ -1523,6 +1537,12 @@
     "tCUzv1X24DA": {
       "variants": {
         "voice": "narrator"
+      },
+      "date": "2026-12-14"
+    },
+    "OdaSXuBIWv4": {
+      "variants": {
+        "voice": "kid"
       },
       "date": "2026-12-14"
     }
