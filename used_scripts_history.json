@@ -384,7 +384,8 @@
     "Who Wins: The 18-Foot Bluntnose Sixgill Shark vs 16-Foot Giant Squid?! \ud83e\udd4a",
     "The Immortal Jellyfish Can Reverse Its Entire Life Cycle! \ud83e\uddec",
     "This Living Fossil Has 300 Needle-Like Teeth In Rows! \ud83e\udd88",
-    "This 3-Meter Sea Floor Predator Slashes Prey With Hidden Jaws! \ud83d\udc1b"
+    "This 3-Meter Sea Floor Predator Slashes Prey With Hidden Jaws! \ud83d\udc1b",
+    "Lake Nyos Let Out A Killer Gas Cloud That Suffocated 1,746 People! \u2620\ufe0f"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -771,7 +772,8 @@
     "An 18-foot bluntnose sixgill shark prowls the deep as a living apex predator. Meanwhile, the giant squid grows up to sixteen feet in body length with hidden feeding tentacles stretching thirty three feet across the abyssal zone. While the massive shark possesses incredible raw power, the giant squid commands extreme reach in the deep ocean. Which of these ocean titans would win this ultimate deep sea duel? Drop your answer below and subscribe because the bluntnose sixgill shark reaches eighteen feet long and cruises tropical and temperate waters worldwide as an apex predator.",
     "The immortal jellyfish can completely reverse its entire life cycle when exposed to stress or old age. When this tiny creature gets sick or physically damaged, its cells transform entirely through transdifferentiation, turning adult tissue back into a brand new polyp colony. This biological reset button allows it to repeat the process indefinitely, bypassing natural death entirely. Which of these bizarre animals would you test this superpower on? Drop your answer below and subscribe because the immortal jellyfish can completely reverse its entire life cycle when exposed to stress or old age.",
     "This eel-like predator grows two meters long and hunts with three hundred recurved needle teeth. Six pairs of fringed gill slits line its throat like dark ruffles as it swims near the ocean floor. It bends its flexible body and lunges like a snake to swallow whole prey in the deep sea. Can you guess this living fossil hiding in the outer continental slope? Drop your answer below and subscribe because this living fossil has three hundred recurved needle teeth.",
-    "You could step right over a ten-foot bobbit worm hiding beneath the warm sediment. Its colorful exoskeleton ranges from black to purple while it waits quietly for passing prey using sensory antennae. When an animal triggers its trap, it strikes instantly with razor sharp mandibles. Fossil burrows left by this sand striker date back twenty million years. Can you name this famous ambush predator before it pulls you under because"
+    "You could step right over a ten-foot bobbit worm hiding beneath the warm sediment. Its colorful exoskeleton ranges from black to purple while it waits quietly for passing prey using sensory antennae. When an animal triggers its trap, it strikes instantly with razor sharp mandibles. Fossil burrows left by this sand striker date back twenty million years. Can you name this famous ambush predator before it pulls you under because",
+    "Lake Nyos instantly suffocated 1,746 sleeping villagers when an invisible gas cloud erupted from the water. A pocket of magma deep beneath the inactive volcano leaks carbon dioxide directly into the water, transforming the crater lake into a giant tank of carbonic acid. Today, degassing tubes safely siphon the lethal gas layers upward before a tremor causes another catastrophic limnic eruption. Which of these silent natural disasters terrifies you the most? Drop your answer below and subscribe because"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -975,7 +977,8 @@
     "giant squid",
     "immortal jellyfish",
     "frilled shark",
-    "bobbit worm"
+    "bobbit worm",
+    "Lake Nyos and limnic eruptions"
   ],
   "format_weights": {
     "weights": {
@@ -1149,7 +1152,8 @@
     "Who Wins: The 18-Foot Bluntnose Sixgill Shark vs 16-Foot Giant Squid?! \ud83e\udd4a": "duel",
     "The Immortal Jellyfish Can Reverse Its Entire Life Cycle! \ud83e\uddec": "deep_dive",
     "This Living Fossil Has 300 Needle-Like Teeth In Rows! \ud83e\udd88": "guess",
-    "This 3-Meter Sea Floor Predator Slashes Prey With Hidden Jaws! \ud83d\udc1b": "guess"
+    "This 3-Meter Sea Floor Predator Slashes Prey With Hidden Jaws! \ud83d\udc1b": "guess",
+    "Lake Nyos Let Out A Killer Gas Cloud That Suffocated 1,746 People! \u2620\ufe0f": "deep_dive"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1431,6 +1435,16 @@
       "variants": {
         "voice": "narrator"
       }
+    },
+    {
+      "date": "2026-12-15",
+      "video_id": "X_NV-aMsIlE",
+      "title": "Lake Nyos Let Out A Killer Gas Cloud That Suffocated 1,746 People! \u2620\ufe0f",
+      "category": "deep_dive",
+      "hook_text": "INVISIBLE DEATH IN CAMEROON",
+      "variants": {
+        "voice": "narrator"
+      }
     }
   ],
   "video_meta": {
@@ -1561,6 +1575,12 @@
       "date": "2026-12-14"
     },
     "tM3sO7fuaks": {
+      "variants": {
+        "voice": "narrator"
+      },
+      "date": "2026-12-15"
+    },
+    "X_NV-aMsIlE": {
       "variants": {
         "voice": "narrator"
       },
