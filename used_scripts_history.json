@@ -385,7 +385,8 @@
     "The Immortal Jellyfish Can Reverse Its Entire Life Cycle! \ud83e\uddec",
     "This Living Fossil Has 300 Needle-Like Teeth In Rows! \ud83e\udd88",
     "This 3-Meter Sea Floor Predator Slashes Prey With Hidden Jaws! \ud83d\udc1b",
-    "Lake Nyos Let Out A Killer Gas Cloud That Suffocated 1,746 People! \u2620\ufe0f"
+    "Lake Nyos Let Out A Killer Gas Cloud That Suffocated 1,746 People! \u2620\ufe0f",
+    "Who Wins: The 90-Tentacle Nautilus vs. The Deep Sea Black Swallower! \ud83e\udd4a"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -773,7 +774,8 @@
     "The immortal jellyfish can completely reverse its entire life cycle when exposed to stress or old age. When this tiny creature gets sick or physically damaged, its cells transform entirely through transdifferentiation, turning adult tissue back into a brand new polyp colony. This biological reset button allows it to repeat the process indefinitely, bypassing natural death entirely. Which of these bizarre animals would you test this superpower on? Drop your answer below and subscribe because the immortal jellyfish can completely reverse its entire life cycle when exposed to stress or old age.",
     "This eel-like predator grows two meters long and hunts with three hundred recurved needle teeth. Six pairs of fringed gill slits line its throat like dark ruffles as it swims near the ocean floor. It bends its flexible body and lunges like a snake to swallow whole prey in the deep sea. Can you guess this living fossil hiding in the outer continental slope? Drop your answer below and subscribe because this living fossil has three hundred recurved needle teeth.",
     "You could step right over a ten-foot bobbit worm hiding beneath the warm sediment. Its colorful exoskeleton ranges from black to purple while it waits quietly for passing prey using sensory antennae. When an animal triggers its trap, it strikes instantly with razor sharp mandibles. Fossil burrows left by this sand striker date back twenty million years. Can you name this famous ambush predator before it pulls you under because",
-    "Lake Nyos instantly suffocated 1,746 sleeping villagers when an invisible gas cloud erupted from the water. A pocket of magma deep beneath the inactive volcano leaks carbon dioxide directly into the water, transforming the crater lake into a giant tank of carbonic acid. Today, degassing tubes safely siphon the lethal gas layers upward before a tremor causes another catastrophic limnic eruption. Which of these silent natural disasters terrifies you the most? Drop your answer below and subscribe because"
+    "Lake Nyos instantly suffocated 1,746 sleeping villagers when an invisible gas cloud erupted from the water. A pocket of magma deep beneath the inactive volcano leaks carbon dioxide directly into the water, transforming the crater lake into a giant tank of carbonic acid. Today, degassing tubes safely siphon the lethal gas layers upward before a tremor causes another catastrophic limnic eruption. Which of these silent natural disasters terrifies you the most? Drop your answer below and subscribe because",
+    "The black swallower is a deep sea terror capable of swallowing prey twice its own length. But pitting it against the chambered nautilus changes the game completely. The nautilus hides inside an equiangular spiral shell featuring countershading for stealth and wields about 90 tentacle-like cirri with zero suckers. Because the black swallower attacks open-water fish rather than armored cephalopods, the nautilus uses its pinhole camera eyes and chemical-detecting rhinophores to outsmart the predator. Which of these deep sea beasts would win this brutal ocean duel? Drop your answer below and subscribe because"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -978,14 +980,16 @@
     "immortal jellyfish",
     "frilled shark",
     "bobbit worm",
-    "Lake Nyos and limnic eruptions"
+    "Lake Nyos and limnic eruptions",
+    "chambered nautilus",
+    "black swallower"
   ],
   "format_weights": {
     "weights": {
-      "guess": 1.28,
+      "duel": 0.92,
       "deep_dive": 0.92,
-      "duel": 0.94,
-      "quiz": 1.09
+      "quiz": 1.08,
+      "guess": 1.36
     },
     "top_titles": [
       "Who Wins: 20-Foot Crocodile vs. 160-Foot Deep Sea 'Jelly'?! \ud83e\udd2f",
@@ -995,24 +999,24 @@
       "The Hagfish Slimes Its Enemies With Pure Protein! \ud83e\udd2e"
     ],
     "stats": {
-      "guess": {
-        "videos": 9,
-        "avg_views": 872
-      },
-      "deep_dive": {
-        "videos": 32,
-        "avg_views": 583
-      },
       "duel": {
         "videos": 16,
         "avg_views": 590
       },
+      "deep_dive": {
+        "videos": 33,
+        "avg_views": 595
+      },
       "quiz": {
         "videos": 3,
         "avg_views": 756
+      },
+      "guess": {
+        "videos": 8,
+        "avg_views": 979
       }
     },
-    "date": "2026-12-15"
+    "date": "2026-12-16"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1153,7 +1157,8 @@
     "The Immortal Jellyfish Can Reverse Its Entire Life Cycle! \ud83e\uddec": "deep_dive",
     "This Living Fossil Has 300 Needle-Like Teeth In Rows! \ud83e\udd88": "guess",
     "This 3-Meter Sea Floor Predator Slashes Prey With Hidden Jaws! \ud83d\udc1b": "guess",
-    "Lake Nyos Let Out A Killer Gas Cloud That Suffocated 1,746 People! \u2620\ufe0f": "deep_dive"
+    "Lake Nyos Let Out A Killer Gas Cloud That Suffocated 1,746 People! \u2620\ufe0f": "deep_dive",
+    "Who Wins: The 90-Tentacle Nautilus vs. The Deep Sea Black Swallower! \ud83e\udd4a": "duel"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1445,6 +1450,16 @@
       "variants": {
         "voice": "narrator"
       }
+    },
+    {
+      "date": "2026-12-16",
+      "video_id": "WtmHbSchyaE",
+      "title": "Who Wins: The 90-Tentacle Nautilus vs. The Deep Sea Black Swallower! \ud83e\udd4a",
+      "category": "duel",
+      "hook_text": "SWALLOWS PREY WHOLE",
+      "variants": {
+        "voice": "kid"
+      }
     }
   ],
   "video_meta": {
@@ -1585,6 +1600,12 @@
         "voice": "narrator"
       },
       "date": "2026-12-15"
+    },
+    "WtmHbSchyaE": {
+      "variants": {
+        "voice": "kid"
+      },
+      "date": "2026-12-16"
     }
   },
   "experiment_results": {
