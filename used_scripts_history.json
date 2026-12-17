@@ -388,7 +388,9 @@
     "Lake Nyos Let Out A Killer Gas Cloud That Suffocated 1,746 People! \u2620\ufe0f",
     "Who Wins: The 90-Tentacle Nautilus vs. The Deep Sea Black Swallower! \ud83e\udd4a",
     "Dunkleosteus vs Nudibranch: The Ultimate Ancient Ocean Clash! \ud83e\udd4a",
-    "The Thresher Shark Whips Its Tail Like A Baseball Bat! \ud83e\udd88"
+    "The Thresher Shark Whips Its Tail Like A Baseball Bat! \ud83e\udd88",
+    "The Underwater Cave System Hiding Ice Age Mastodons! \ud83e\uddb4",
+    "The Sarcastic Fringehead Expands Its Mouth To Freak Out Rivals! \ud83d\ude32"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -779,7 +781,9 @@
     "Lake Nyos instantly suffocated 1,746 sleeping villagers when an invisible gas cloud erupted from the water. A pocket of magma deep beneath the inactive volcano leaks carbon dioxide directly into the water, transforming the crater lake into a giant tank of carbonic acid. Today, degassing tubes safely siphon the lethal gas layers upward before a tremor causes another catastrophic limnic eruption. Which of these silent natural disasters terrifies you the most? Drop your answer below and subscribe because",
     "The black swallower is a deep sea terror capable of swallowing prey twice its own length. But pitting it against the chambered nautilus changes the game completely. The nautilus hides inside an equiangular spiral shell featuring countershading for stealth and wields about 90 tentacle-like cirri with zero suckers. Because the black swallower attacks open-water fish rather than armored cephalopods, the nautilus uses its pinhole camera eyes and chemical-detecting rhinophores to outsmart the predator. Which of these deep sea beasts would win this brutal ocean duel? Drop your answer below and subscribe because",
     "Dunkleosteus was a four-ton prehistoric apex predator that ruled open waters three hundred eighty million years ago with terrifying armor plates. Meanwhile, three thousand species of soft-bodied nudibranchs shed their shells after the larval stage, crawling along the ocean floor in brilliant colors. If these two crossed paths in a hypothetical duel, the enormous plate-skinned fish would easily crush the tiny sea slug in a single bite. Which prehistoric matchup should we feature next? Drop your comment and subscribe because",
-    "The thresher shark hunts by cracking its massive tail like an underwater whip. Growing into a massive predatory sport fish, it hunts with pinpoint accuracy. Against it stands the ancient Cambrian arthropod Anomalocaris. Found in the Burgess Shale of British Columbia, this prehistoric apex predator reached up to thirty-eight centimeters long and grasped prey with spiky frontal appendages and large compound eyes. Which of these unique hunting weapons would you fear more? Drop your answer below and subscribe because the thresher shark uses its gigantic upper tail lobe as a biological whip to stun schooling fish in temperate and tropical oceans worldwide."
+    "The thresher shark hunts by cracking its massive tail like an underwater whip. Growing into a massive predatory sport fish, it hunts with pinpoint accuracy. Against it stands the ancient Cambrian arthropod Anomalocaris. Found in the Burgess Shale of British Columbia, this prehistoric apex predator reached up to thirty-eight centimeters long and grasped prey with spiky frontal appendages and large compound eyes. Which of these unique hunting weapons would you fear more? Drop your answer below and subscribe because the thresher shark uses its gigantic upper tail lobe as a biological whip to stun schooling fish in temperate and tropical oceans worldwide.",
+    "Ten extinct ice age mammals lie preserved within dark underwater caves at Wakulla Springs. Located twenty three kilometers south of Tallahassee, this first magnitude spring holds secrets from the last glacial period. Divers navigate pitch black underwater passages where colossal mastodon bones rest undisturbed in freezing water. Which of these ancient prehistoric discoveries would shock you the most? Drop your answer below and subscribe because Wakulla Springs preserves the fossilized remains of at least ten extinct mammals hidden deep inside the Floridan Aquifer.",
+    "The sarcastic fringehead turns underwater turf wars into a nightmare with its absurdly oversized jaws. This small tube blenny uses its flamboyant tissue ruff to intimidate rivals in explosive underwater showdowns. Named after Dr. S. B. Blanchard who collected the first specimens, this tiny fish turns aggressive combat into a bizarre spectacle. Which of these weird underwater battles would you watch next, and subscribe because the sarcastic fringehead"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -991,7 +995,9 @@
     "dunkleosteus",
     "nudibranch",
     "thresher shark",
-    "anomalocaris"
+    "anomalocaris",
+    "underwater cave systems (cenotes)",
+    "sarcastic fringehead"
   ],
   "format_weights": {
     "weights": {
@@ -1169,7 +1175,9 @@
     "Lake Nyos Let Out A Killer Gas Cloud That Suffocated 1,746 People! \u2620\ufe0f": "deep_dive",
     "Who Wins: The 90-Tentacle Nautilus vs. The Deep Sea Black Swallower! \ud83e\udd4a": "duel",
     "Dunkleosteus vs Nudibranch: The Ultimate Ancient Ocean Clash! \ud83e\udd4a": "duel",
-    "The Thresher Shark Whips Its Tail Like A Baseball Bat! \ud83e\udd88": "duel"
+    "The Thresher Shark Whips Its Tail Like A Baseball Bat! \ud83e\udd88": "duel",
+    "The Underwater Cave System Hiding Ice Age Mastodons! \ud83e\uddb4": "deep_dive",
+    "The Sarcastic Fringehead Expands Its Mouth To Freak Out Rivals! \ud83d\ude32": "deep_dive"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1491,6 +1499,16 @@
       "variants": {
         "voice": "kid"
       }
+    },
+    {
+      "date": "2026-12-17",
+      "video_id": "kfQgpr43EcA",
+      "title": "The Sarcastic Fringehead Expands Its Mouth To Freak Out Rivals! \ud83d\ude32",
+      "category": "deep_dive",
+      "hook_text": "ABSURDLY OVERSIZED UNDERWATER JAWS",
+      "variants": {
+        "voice": "narrator"
+      }
     }
   ],
   "video_meta": {
@@ -1647,6 +1665,12 @@
     "CQfKyWSyEpI": {
       "variants": {
         "voice": "kid"
+      },
+      "date": "2026-12-17"
+    },
+    "kfQgpr43EcA": {
+      "variants": {
+        "voice": "narrator"
       },
       "date": "2026-12-17"
     }
