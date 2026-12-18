@@ -391,7 +391,8 @@
     "The Thresher Shark Whips Its Tail Like A Baseball Bat! \ud83e\udd88",
     "The Underwater Cave System Hiding Ice Age Mastodons! \ud83e\uddb4",
     "The Sarcastic Fringehead Expands Its Mouth To Freak Out Rivals! \ud83d\ude32",
-    "The Saltwater Crocodile Weighs 1,500 Kilograms And Crushing Prey Alive! \ud83d\udc0a"
+    "The Saltwater Crocodile Weighs 1,500 Kilograms And Crushing Prey Alive! \ud83d\udc0a",
+    "The Mimic Octopus Shapeshifts Into Deadly Sea Snakes! \ud83d\udc19"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -785,7 +786,8 @@
     "The thresher shark hunts by cracking its massive tail like an underwater whip. Growing into a massive predatory sport fish, it hunts with pinpoint accuracy. Against it stands the ancient Cambrian arthropod Anomalocaris. Found in the Burgess Shale of British Columbia, this prehistoric apex predator reached up to thirty-eight centimeters long and grasped prey with spiky frontal appendages and large compound eyes. Which of these unique hunting weapons would you fear more? Drop your answer below and subscribe because the thresher shark uses its gigantic upper tail lobe as a biological whip to stun schooling fish in temperate and tropical oceans worldwide.",
     "Ten extinct ice age mammals lie preserved within dark underwater caves at Wakulla Springs. Located twenty three kilometers south of Tallahassee, this first magnitude spring holds secrets from the last glacial period. Divers navigate pitch black underwater passages where colossal mastodon bones rest undisturbed in freezing water. Which of these ancient prehistoric discoveries would shock you the most? Drop your answer below and subscribe because Wakulla Springs preserves the fossilized remains of at least ten extinct mammals hidden deep inside the Floridan Aquifer.",
     "The sarcastic fringehead turns underwater turf wars into a nightmare with its absurdly oversized jaws. This small tube blenny uses its flamboyant tissue ruff to intimidate rivals in explosive underwater showdowns. Named after Dr. S. B. Blanchard who collected the first specimens, this tiny fish turns aggressive combat into a bizarre spectacle. Which of these weird underwater battles would you watch next, and subscribe because the sarcastic fringehead",
-    "Step into the territory of the saltwater crocodile and you are already its next meal. This hypercarnivorous apex predator ambushes prey along riverbanks, dragging sharks and mammals underwater to drown or swallow them whole. Which of these terrifying river monsters would scare you the most? Drop your answer below and subscribe because the saltwater crocodile reaches a massive weight of 1,500 kilograms and grows up to 6 meters long as the largest living reptile on Earth."
+    "Step into the territory of the saltwater crocodile and you are already its next meal. This hypercarnivorous apex predator ambushes prey along riverbanks, dragging sharks and mammals underwater to drown or swallow them whole. Which of these terrifying river monsters would scare you the most? Drop your answer below and subscribe because the saltwater crocodile reaches a massive weight of 1,500 kilograms and grows up to 6 meters long as the largest living reptile on Earth.",
+    "The mimic octopus can instantly transform its body into poisonous sea snakes and aggressive flounders to terrify predators. Using specialized skin cells called chromatophores, this Indo Pacific cephalopod actively selects which dangerous animal to impersonate based on who is attacking it. While other species only blend into background rocks, this master actor is the only one known to actively play multiple distinct characters to survive. Which dangerous creature would you copy to escape danger, and drop your comment below because"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1000,7 +1002,10 @@
     "anomalocaris",
     "underwater cave systems (cenotes)",
     "sarcastic fringehead",
-    "saltwater crocodile"
+    "saltwater crocodile",
+    "sperm whale",
+    "goblin shark",
+    "mimic octopus"
   ],
   "format_weights": {
     "weights": {
@@ -1181,7 +1186,8 @@
     "The Thresher Shark Whips Its Tail Like A Baseball Bat! \ud83e\udd88": "duel",
     "The Underwater Cave System Hiding Ice Age Mastodons! \ud83e\uddb4": "deep_dive",
     "The Sarcastic Fringehead Expands Its Mouth To Freak Out Rivals! \ud83d\ude32": "deep_dive",
-    "The Saltwater Crocodile Weighs 1,500 Kilograms And Crushing Prey Alive! \ud83d\udc0a": "deep_dive"
+    "The Saltwater Crocodile Weighs 1,500 Kilograms And Crushing Prey Alive! \ud83d\udc0a": "deep_dive",
+    "The Mimic Octopus Shapeshifts Into Deadly Sea Snakes! \ud83d\udc19": "deep_dive"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1524,6 +1530,16 @@
       "variants": {
         "voice": "kid"
       }
+    },
+    {
+      "date": "2026-12-18",
+      "video_id": "VaGI1YlvWyA",
+      "title": "The Mimic Octopus Shapeshifts Into Deadly Sea Snakes! \ud83d\udc19",
+      "category": "deep_dive",
+      "hook_text": "SHAPESHIFTS INTO DEADLY SEA SNAKES",
+      "variants": {
+        "voice": "kid"
+      }
     }
   ],
   "video_meta": {
@@ -1690,6 +1706,12 @@
       "date": "2026-12-17"
     },
     "TyfOX_3iwc8": {
+      "variants": {
+        "voice": "kid"
+      },
+      "date": "2026-12-18"
+    },
+    "VaGI1YlvWyA": {
       "variants": {
         "voice": "kid"
       },
