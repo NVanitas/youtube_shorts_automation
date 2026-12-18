@@ -390,7 +390,8 @@
     "Dunkleosteus vs Nudibranch: The Ultimate Ancient Ocean Clash! \ud83e\udd4a",
     "The Thresher Shark Whips Its Tail Like A Baseball Bat! \ud83e\udd88",
     "The Underwater Cave System Hiding Ice Age Mastodons! \ud83e\uddb4",
-    "The Sarcastic Fringehead Expands Its Mouth To Freak Out Rivals! \ud83d\ude32"
+    "The Sarcastic Fringehead Expands Its Mouth To Freak Out Rivals! \ud83d\ude32",
+    "The Saltwater Crocodile Weighs 1,500 Kilograms And Crushing Prey Alive! \ud83d\udc0a"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -783,7 +784,8 @@
     "Dunkleosteus was a four-ton prehistoric apex predator that ruled open waters three hundred eighty million years ago with terrifying armor plates. Meanwhile, three thousand species of soft-bodied nudibranchs shed their shells after the larval stage, crawling along the ocean floor in brilliant colors. If these two crossed paths in a hypothetical duel, the enormous plate-skinned fish would easily crush the tiny sea slug in a single bite. Which prehistoric matchup should we feature next? Drop your comment and subscribe because",
     "The thresher shark hunts by cracking its massive tail like an underwater whip. Growing into a massive predatory sport fish, it hunts with pinpoint accuracy. Against it stands the ancient Cambrian arthropod Anomalocaris. Found in the Burgess Shale of British Columbia, this prehistoric apex predator reached up to thirty-eight centimeters long and grasped prey with spiky frontal appendages and large compound eyes. Which of these unique hunting weapons would you fear more? Drop your answer below and subscribe because the thresher shark uses its gigantic upper tail lobe as a biological whip to stun schooling fish in temperate and tropical oceans worldwide.",
     "Ten extinct ice age mammals lie preserved within dark underwater caves at Wakulla Springs. Located twenty three kilometers south of Tallahassee, this first magnitude spring holds secrets from the last glacial period. Divers navigate pitch black underwater passages where colossal mastodon bones rest undisturbed in freezing water. Which of these ancient prehistoric discoveries would shock you the most? Drop your answer below and subscribe because Wakulla Springs preserves the fossilized remains of at least ten extinct mammals hidden deep inside the Floridan Aquifer.",
-    "The sarcastic fringehead turns underwater turf wars into a nightmare with its absurdly oversized jaws. This small tube blenny uses its flamboyant tissue ruff to intimidate rivals in explosive underwater showdowns. Named after Dr. S. B. Blanchard who collected the first specimens, this tiny fish turns aggressive combat into a bizarre spectacle. Which of these weird underwater battles would you watch next, and subscribe because the sarcastic fringehead"
+    "The sarcastic fringehead turns underwater turf wars into a nightmare with its absurdly oversized jaws. This small tube blenny uses its flamboyant tissue ruff to intimidate rivals in explosive underwater showdowns. Named after Dr. S. B. Blanchard who collected the first specimens, this tiny fish turns aggressive combat into a bizarre spectacle. Which of these weird underwater battles would you watch next, and subscribe because the sarcastic fringehead",
+    "Step into the territory of the saltwater crocodile and you are already its next meal. This hypercarnivorous apex predator ambushes prey along riverbanks, dragging sharks and mammals underwater to drown or swallow them whole. Which of these terrifying river monsters would scare you the most? Drop your answer below and subscribe because the saltwater crocodile reaches a massive weight of 1,500 kilograms and grows up to 6 meters long as the largest living reptile on Earth."
   ],
   "used_fallbacks": {
     "facts": [],
@@ -997,14 +999,15 @@
     "thresher shark",
     "anomalocaris",
     "underwater cave systems (cenotes)",
-    "sarcastic fringehead"
+    "sarcastic fringehead",
+    "saltwater crocodile"
   ],
   "format_weights": {
     "weights": {
-      "deep_dive": 0.9,
-      "duel": 0.94,
-      "quiz": 1.07,
-      "guess": 1.35
+      "deep_dive": 0.88,
+      "duel": 0.98,
+      "quiz": 1.05,
+      "guess": 1.33
     },
     "top_titles": [
       "Who Wins: 20-Foot Crocodile vs. 160-Foot Deep Sea 'Jelly'?! \ud83e\udd2f",
@@ -1016,22 +1019,22 @@
     "stats": {
       "deep_dive": {
         "videos": 33,
-        "avg_views": 595
+        "avg_views": 597
       },
       "duel": {
-        "videos": 15,
-        "avg_views": 624
+        "videos": 14,
+        "avg_views": 669
       },
       "quiz": {
         "videos": 3,
-        "avg_views": 756
+        "avg_views": 758
       },
       "guess": {
-        "videos": 9,
-        "avg_views": 982
+        "videos": 10,
+        "avg_views": 974
       }
     },
-    "date": "2026-12-17"
+    "date": "2026-12-18"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1177,7 +1180,8 @@
     "Dunkleosteus vs Nudibranch: The Ultimate Ancient Ocean Clash! \ud83e\udd4a": "duel",
     "The Thresher Shark Whips Its Tail Like A Baseball Bat! \ud83e\udd88": "duel",
     "The Underwater Cave System Hiding Ice Age Mastodons! \ud83e\uddb4": "deep_dive",
-    "The Sarcastic Fringehead Expands Its Mouth To Freak Out Rivals! \ud83d\ude32": "deep_dive"
+    "The Sarcastic Fringehead Expands Its Mouth To Freak Out Rivals! \ud83d\ude32": "deep_dive",
+    "The Saltwater Crocodile Weighs 1,500 Kilograms And Crushing Prey Alive! \ud83d\udc0a": "deep_dive"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1230,14 +1234,15 @@
   ],
   "strategy": {
     "rules": [
-      "Always use a specific, weird biological weapon or body part in the title, like detaching jaws or protein slime.",
-      "Start the very first sentence immediately with a hard fact or shocking superpower, never with a generic 'Did you know' question.",
-      "Focus on concrete, single-subject animal profiles or direct VS matchups instead of vague abstract themes like immortal aliens or living shadows.",
-      "Keep runtime between 30 and 40 seconds to ensure high audience retention during the initial YouTube test phase.",
-      "Incorporate high-stakes physical comparisons, such as exact measurements or specific prey-predator dynamics, directly into the hook."
+      "Focus topics on specific, weird animals with verified facts rather than vague categories, quizzes, or abstract mysteries.",
+      "Start titles with concrete nouns and explicit action verbs like DETACHES, SLIMES, or WINS instead of asking rhetorical questions.",
+      "Open the very first sentence with a hard, shocking fact within 3 seconds, avoiding filler like 'Did you know' or 'Think you know'.",
+      "Keep video length between 33 and 40 seconds to balance deep-dive pacing with high audience retention rates.",
+      "Use direct head-to-head comparisons or bizarre biological mechanisms as the core narrative engine of every script.",
+      "Avoid sensationalized sci-fi tropes like 'immortal aliens' or 'living shadows' in favor of extreme, real zoological adaptations."
     ],
-    "summary_pt": "Analisando os dados, percebi que os Shorts que estouram a barreira inicial focam em um \u00fanico animal bizarro com uma superpot\u00eancia corporal bizarra e mensur\u00e1vel, direto ao ponto no t\u00edtulo e na primeira frase. Em contrapartida, os v\u00eddeos que falharam usam perguntas gen\u00e9ricas, conceitos abstratos demais como 'aliens imortais' ou quizzes vagos que fazem o espectador rolar a tela imediatamente. Para crescer, o canal precisa abandonar o mist\u00e9rio abstrato e focar em fatos biol\u00f3gicos absurdos e tang\u00edveis desde o primeiro segundo.",
-    "date": "2026-12-11"
+    "summary_pt": "Os v\u00eddeos de melhor desempenho focam em animais reais e espec\u00edficos com caracter\u00edsticas biol\u00f3gicas bizarras e comprovadas, utilizando t\u00edtulos diretos com verbos de a\u00e7\u00e3o forte e ganchos iniciais imediatos baseados em fatos chocantes. Em contraste, os v\u00eddeos que falharam usaram perguntas vagas, quizzes gen\u00e9ricos ou ganchos abstratos e pseudocient\u00edficos sobre 'aliens' e 'sombras', o que faz o p\u00fablico deslizar imediatamente. Para crescer, o canal deve abandonar os enigmas abstratos e focar estritamente em superpoderes animais reais narrados de forma direta nos primeiros segundos.",
+    "date": "2026-12-18"
   },
   "uploads": [
     {
@@ -1509,6 +1514,16 @@
       "variants": {
         "voice": "narrator"
       }
+    },
+    {
+      "date": "2026-12-18",
+      "video_id": "TyfOX_3iwc8",
+      "title": "The Saltwater Crocodile Weighs 1,500 Kilograms And Crushing Prey Alive! \ud83d\udc0a",
+      "category": "deep_dive",
+      "hook_text": "YOUR LAST FOOTSTEPS",
+      "variants": {
+        "voice": "kid"
+      }
     }
   ],
   "video_meta": {
@@ -1673,19 +1688,25 @@
         "voice": "narrator"
       },
       "date": "2026-12-17"
+    },
+    "TyfOX_3iwc8": {
+      "variants": {
+        "voice": "kid"
+      },
+      "date": "2026-12-18"
     }
   },
   "experiment_results": {
     "voice": {
       "narrator": {
-        "videos": 4,
-        "mean_views": 1067,
-        "median_views": 1046
+        "videos": 10,
+        "mean_views": 1010,
+        "median_views": 1023
       },
       "kid": {
-        "videos": 5,
-        "mean_views": 848,
-        "median_views": 999
+        "videos": 11,
+        "mean_views": 943,
+        "median_views": 1008
       }
     }
   }
