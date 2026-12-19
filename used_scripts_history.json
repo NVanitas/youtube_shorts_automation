@@ -393,7 +393,8 @@
     "The Sarcastic Fringehead Expands Its Mouth To Freak Out Rivals! \ud83d\ude32",
     "The Saltwater Crocodile Weighs 1,500 Kilograms And Crushing Prey Alive! \ud83d\udc0a",
     "The Mimic Octopus Shapeshifts Into Deadly Sea Snakes! \ud83d\udc19",
-    "This One-Foot Deep Sea Monster Has Teeth Too Long For Its Own Mouth! \ud83e\uddb7"
+    "This One-Foot Deep Sea Monster Has Teeth Too Long For Its Own Mouth! \ud83e\uddb7",
+    "Who Wins: 17-Meter Prehistoric Whale vs. 15-Inch Coral-Eating Fish! \ud83e\udd4a"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -789,7 +790,8 @@
     "The sarcastic fringehead turns underwater turf wars into a nightmare with its absurdly oversized jaws. This small tube blenny uses its flamboyant tissue ruff to intimidate rivals in explosive underwater showdowns. Named after Dr. S. B. Blanchard who collected the first specimens, this tiny fish turns aggressive combat into a bizarre spectacle. Which of these weird underwater battles would you watch next, and subscribe because the sarcastic fringehead",
     "Step into the territory of the saltwater crocodile and you are already its next meal. This hypercarnivorous apex predator ambushes prey along riverbanks, dragging sharks and mammals underwater to drown or swallow them whole. Which of these terrifying river monsters would scare you the most? Drop your answer below and subscribe because the saltwater crocodile reaches a massive weight of 1,500 kilograms and grows up to 6 meters long as the largest living reptile on Earth.",
     "The mimic octopus can instantly transform its body into poisonous sea snakes and aggressive flounders to terrify predators. Using specialized skin cells called chromatophores, this Indo Pacific cephalopod actively selects which dangerous animal to impersonate based on who is attacking it. While other species only blend into background rocks, this master actor is the only one known to actively play multiple distinct characters to survive. Which dangerous creature would you copy to escape danger, and drop your comment below because",
-    "This one foot predator hunts in the North Pacific with teeth so long they cannot even close its mouth. It is the largest of its nine genus species and showcases extreme deep sea gigantism. Females grow even larger and heavier than males while migrating vertically through pitch black waters every single night. Can you guess this fang bearing abyssal hunter before the timer hits zero? Drop your guess in the comments and subscribe because this one foot predator hunts in the North Pacific with teeth so long they cannot even close its mouth."
+    "This one foot predator hunts in the North Pacific with teeth so long they cannot even close its mouth. It is the largest of its nine genus species and showcases extreme deep sea gigantism. Females grow even larger and heavier than males while migrating vertically through pitch black waters every single night. Can you guess this fang bearing abyssal hunter before the timer hits zero? Drop your guess in the comments and subscribe because this one foot predator hunts in the North Pacific with teeth so long they cannot even close its mouth.",
+    "You would be crushed instantly by a seventeen-meter prehistoric whale boasting colossal biting teeth. This prehistoric sperm whale terrorized the Miocene oceans alongside Megalodon. Meanwhile, the parrotfish uses a specialized parrot-like beak to grind down hard coral reefs, biologically eroding rocks and pumping sand onto the ocean floor. Which of these extreme marine masters would dominate the ultimate size and power showdown? Drop your answer below and subscribe because"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1009,7 +1011,9 @@
     "goblin shark",
     "mimic octopus",
     "coelacanth",
-    "pacific viperfish"
+    "pacific viperfish",
+    "parrotfish",
+    "livyatan"
   ],
   "format_weights": {
     "weights": {
@@ -1192,7 +1196,8 @@
     "The Sarcastic Fringehead Expands Its Mouth To Freak Out Rivals! \ud83d\ude32": "deep_dive",
     "The Saltwater Crocodile Weighs 1,500 Kilograms And Crushing Prey Alive! \ud83d\udc0a": "deep_dive",
     "The Mimic Octopus Shapeshifts Into Deadly Sea Snakes! \ud83d\udc19": "deep_dive",
-    "This One-Foot Deep Sea Monster Has Teeth Too Long For Its Own Mouth! \ud83e\uddb7": "guess"
+    "This One-Foot Deep Sea Monster Has Teeth Too Long For Its Own Mouth! \ud83e\uddb7": "guess",
+    "Who Wins: 17-Meter Prehistoric Whale vs. 15-Inch Coral-Eating Fish! \ud83e\udd4a": "duel"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1555,6 +1560,16 @@
       "variants": {
         "voice": "narrator"
       }
+    },
+    {
+      "date": "2026-12-19",
+      "video_id": "_LQlCNuXVNE",
+      "title": "Who Wins: 17-Meter Prehistoric Whale vs. 15-Inch Coral-Eating Fish! \ud83e\udd4a",
+      "category": "duel",
+      "hook_text": "SEVENTEEN METERS OF TERROR",
+      "variants": {
+        "voice": "narrator"
+      }
     }
   ],
   "video_meta": {
@@ -1733,6 +1748,12 @@
       "date": "2026-12-18"
     },
     "HBTCrpO0qYQ": {
+      "variants": {
+        "voice": "narrator"
+      },
+      "date": "2026-12-19"
+    },
+    "_LQlCNuXVNE": {
       "variants": {
         "voice": "narrator"
       },
