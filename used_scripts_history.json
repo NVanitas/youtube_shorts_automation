@@ -392,7 +392,8 @@
     "The Underwater Cave System Hiding Ice Age Mastodons! \ud83e\uddb4",
     "The Sarcastic Fringehead Expands Its Mouth To Freak Out Rivals! \ud83d\ude32",
     "The Saltwater Crocodile Weighs 1,500 Kilograms And Crushing Prey Alive! \ud83d\udc0a",
-    "The Mimic Octopus Shapeshifts Into Deadly Sea Snakes! \ud83d\udc19"
+    "The Mimic Octopus Shapeshifts Into Deadly Sea Snakes! \ud83d\udc19",
+    "This One-Foot Deep Sea Monster Has Teeth Too Long For Its Own Mouth! \ud83e\uddb7"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -787,7 +788,8 @@
     "Ten extinct ice age mammals lie preserved within dark underwater caves at Wakulla Springs. Located twenty three kilometers south of Tallahassee, this first magnitude spring holds secrets from the last glacial period. Divers navigate pitch black underwater passages where colossal mastodon bones rest undisturbed in freezing water. Which of these ancient prehistoric discoveries would shock you the most? Drop your answer below and subscribe because Wakulla Springs preserves the fossilized remains of at least ten extinct mammals hidden deep inside the Floridan Aquifer.",
     "The sarcastic fringehead turns underwater turf wars into a nightmare with its absurdly oversized jaws. This small tube blenny uses its flamboyant tissue ruff to intimidate rivals in explosive underwater showdowns. Named after Dr. S. B. Blanchard who collected the first specimens, this tiny fish turns aggressive combat into a bizarre spectacle. Which of these weird underwater battles would you watch next, and subscribe because the sarcastic fringehead",
     "Step into the territory of the saltwater crocodile and you are already its next meal. This hypercarnivorous apex predator ambushes prey along riverbanks, dragging sharks and mammals underwater to drown or swallow them whole. Which of these terrifying river monsters would scare you the most? Drop your answer below and subscribe because the saltwater crocodile reaches a massive weight of 1,500 kilograms and grows up to 6 meters long as the largest living reptile on Earth.",
-    "The mimic octopus can instantly transform its body into poisonous sea snakes and aggressive flounders to terrify predators. Using specialized skin cells called chromatophores, this Indo Pacific cephalopod actively selects which dangerous animal to impersonate based on who is attacking it. While other species only blend into background rocks, this master actor is the only one known to actively play multiple distinct characters to survive. Which dangerous creature would you copy to escape danger, and drop your comment below because"
+    "The mimic octopus can instantly transform its body into poisonous sea snakes and aggressive flounders to terrify predators. Using specialized skin cells called chromatophores, this Indo Pacific cephalopod actively selects which dangerous animal to impersonate based on who is attacking it. While other species only blend into background rocks, this master actor is the only one known to actively play multiple distinct characters to survive. Which dangerous creature would you copy to escape danger, and drop your comment below because",
+    "This one foot predator hunts in the North Pacific with teeth so long they cannot even close its mouth. It is the largest of its nine genus species and showcases extreme deep sea gigantism. Females grow even larger and heavier than males while migrating vertically through pitch black waters every single night. Can you guess this fang bearing abyssal hunter before the timer hits zero? Drop your guess in the comments and subscribe because this one foot predator hunts in the North Pacific with teeth so long they cannot even close its mouth."
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1005,14 +1007,16 @@
     "saltwater crocodile",
     "sperm whale",
     "goblin shark",
-    "mimic octopus"
+    "mimic octopus",
+    "coelacanth",
+    "pacific viperfish"
   ],
   "format_weights": {
     "weights": {
-      "deep_dive": 0.88,
-      "duel": 0.98,
+      "deep_dive": 0.92,
+      "duel": 0.91,
       "quiz": 1.05,
-      "guess": 1.33
+      "guess": 1.31
     },
     "top_titles": [
       "Who Wins: 20-Foot Crocodile vs. 160-Foot Deep Sea 'Jelly'?! \ud83e\udd2f",
@@ -1023,12 +1027,12 @@
     ],
     "stats": {
       "deep_dive": {
-        "videos": 33,
-        "avg_views": 597
+        "videos": 31,
+        "avg_views": 636
       },
       "duel": {
-        "videos": 14,
-        "avg_views": 669
+        "videos": 16,
+        "avg_views": 616
       },
       "quiz": {
         "videos": 3,
@@ -1036,10 +1040,10 @@
       },
       "guess": {
         "videos": 10,
-        "avg_views": 974
+        "avg_views": 975
       }
     },
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1187,7 +1191,8 @@
     "The Underwater Cave System Hiding Ice Age Mastodons! \ud83e\uddb4": "deep_dive",
     "The Sarcastic Fringehead Expands Its Mouth To Freak Out Rivals! \ud83d\ude32": "deep_dive",
     "The Saltwater Crocodile Weighs 1,500 Kilograms And Crushing Prey Alive! \ud83d\udc0a": "deep_dive",
-    "The Mimic Octopus Shapeshifts Into Deadly Sea Snakes! \ud83d\udc19": "deep_dive"
+    "The Mimic Octopus Shapeshifts Into Deadly Sea Snakes! \ud83d\udc19": "deep_dive",
+    "This One-Foot Deep Sea Monster Has Teeth Too Long For Its Own Mouth! \ud83e\uddb7": "guess"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1540,6 +1545,16 @@
       "variants": {
         "voice": "kid"
       }
+    },
+    {
+      "date": "2026-12-19",
+      "video_id": "HBTCrpO0qYQ",
+      "title": "This One-Foot Deep Sea Monster Has Teeth Too Long For Its Own Mouth! \ud83e\uddb7",
+      "category": "guess",
+      "hook_text": "ONE FOOT DEEP SEA MONSTER",
+      "variants": {
+        "voice": "narrator"
+      }
     }
   ],
   "video_meta": {
@@ -1716,6 +1731,12 @@
         "voice": "kid"
       },
       "date": "2026-12-18"
+    },
+    "HBTCrpO0qYQ": {
+      "variants": {
+        "voice": "narrator"
+      },
+      "date": "2026-12-19"
     }
   },
   "experiment_results": {
