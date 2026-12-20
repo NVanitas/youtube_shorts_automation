@@ -394,7 +394,9 @@
     "The Saltwater Crocodile Weighs 1,500 Kilograms And Crushing Prey Alive! \ud83d\udc0a",
     "The Mimic Octopus Shapeshifts Into Deadly Sea Snakes! \ud83d\udc19",
     "This One-Foot Deep Sea Monster Has Teeth Too Long For Its Own Mouth! \ud83e\uddb7",
-    "Who Wins: 17-Meter Prehistoric Whale vs. 15-Inch Coral-Eating Fish! \ud83e\udd4a"
+    "Who Wins: 17-Meter Prehistoric Whale vs. 15-Inch Coral-Eating Fish! \ud83e\udd4a",
+    "The Iron-Armored Snail Wears Real Metal Metal Armor! \ud83d\udee1\ufe0f",
+    "Methane Ice Burns Underwater And Holds 800,000 Years Of Climate Secrets! \ud83d\udd25"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -791,7 +793,9 @@
     "Step into the territory of the saltwater crocodile and you are already its next meal. This hypercarnivorous apex predator ambushes prey along riverbanks, dragging sharks and mammals underwater to drown or swallow them whole. Which of these terrifying river monsters would scare you the most? Drop your answer below and subscribe because the saltwater crocodile reaches a massive weight of 1,500 kilograms and grows up to 6 meters long as the largest living reptile on Earth.",
     "The mimic octopus can instantly transform its body into poisonous sea snakes and aggressive flounders to terrify predators. Using specialized skin cells called chromatophores, this Indo Pacific cephalopod actively selects which dangerous animal to impersonate based on who is attacking it. While other species only blend into background rocks, this master actor is the only one known to actively play multiple distinct characters to survive. Which dangerous creature would you copy to escape danger, and drop your comment below because",
     "This one foot predator hunts in the North Pacific with teeth so long they cannot even close its mouth. It is the largest of its nine genus species and showcases extreme deep sea gigantism. Females grow even larger and heavier than males while migrating vertically through pitch black waters every single night. Can you guess this fang bearing abyssal hunter before the timer hits zero? Drop your guess in the comments and subscribe because this one foot predator hunts in the North Pacific with teeth so long they cannot even close its mouth.",
-    "You would be crushed instantly by a seventeen-meter prehistoric whale boasting colossal biting teeth. This prehistoric sperm whale terrorized the Miocene oceans alongside Megalodon. Meanwhile, the parrotfish uses a specialized parrot-like beak to grind down hard coral reefs, biologically eroding rocks and pumping sand onto the ocean floor. Which of these extreme marine masters would dominate the ultimate size and power showdown? Drop your answer below and subscribe because"
+    "You would be crushed instantly by a seventeen-meter prehistoric whale boasting colossal biting teeth. This prehistoric sperm whale terrorized the Miocene oceans alongside Megalodon. Meanwhile, the parrotfish uses a specialized parrot-like beak to grind down hard coral reefs, biologically eroding rocks and pumping sand onto the ocean floor. Which of these extreme marine masters would dominate the ultimate size and power showdown? Drop your answer below and subscribe because",
+    "This deep sea snail wears literal metal armor forged from iron sulfides. Meanwhile the soft sea pig crawls across the ocean floor on tube feet. The iron snail wins this showdown easily with its metal mineralized sclerites protecting its body from extreme predators. Which of these weird deep sea animals is your favorite and why because",
+    "You are sitting above massive underwater ice blocks that can literally catch fire. When water and methane meet at high pressures and low temperatures, they form a crystal structure that can literally catch fire underwater. In two thousand eight, scientists found these same ice crystals locked deep inside Antarctic ice cores dating back eight hundred thousand years. Could this mysterious fire ice trigger abrupt global warming if the ocean floor melts, and what happens when it burns?"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1013,14 +1017,17 @@
     "coelacanth",
     "pacific viperfish",
     "parrotfish",
-    "livyatan"
+    "livyatan",
+    "sea pig",
+    "scaly-foot snail",
+    "methane ice that burns underwater"
   ],
   "format_weights": {
     "weights": {
-      "deep_dive": 0.92,
-      "duel": 0.91,
-      "quiz": 1.05,
-      "guess": 1.31
+      "deep_dive": 0.94,
+      "duel": 0.89,
+      "quiz": 1.04,
+      "guess": 1.3
     },
     "top_titles": [
       "Who Wins: 20-Foot Crocodile vs. 160-Foot Deep Sea 'Jelly'?! \ud83e\udd2f",
@@ -1032,7 +1039,7 @@
     "stats": {
       "deep_dive": {
         "videos": 31,
-        "avg_views": 636
+        "avg_views": 658
       },
       "duel": {
         "videos": 16,
@@ -1047,7 +1054,7 @@
         "avg_views": 975
       }
     },
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1197,7 +1204,9 @@
     "The Saltwater Crocodile Weighs 1,500 Kilograms And Crushing Prey Alive! \ud83d\udc0a": "deep_dive",
     "The Mimic Octopus Shapeshifts Into Deadly Sea Snakes! \ud83d\udc19": "deep_dive",
     "This One-Foot Deep Sea Monster Has Teeth Too Long For Its Own Mouth! \ud83e\uddb7": "guess",
-    "Who Wins: 17-Meter Prehistoric Whale vs. 15-Inch Coral-Eating Fish! \ud83e\udd4a": "duel"
+    "Who Wins: 17-Meter Prehistoric Whale vs. 15-Inch Coral-Eating Fish! \ud83e\udd4a": "duel",
+    "The Iron-Armored Snail Wears Real Metal Metal Armor! \ud83d\udee1\ufe0f": "duel",
+    "Methane Ice Burns Underwater And Holds 800,000 Years Of Climate Secrets! \ud83d\udd25": "deep_dive"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1570,6 +1579,16 @@
       "variants": {
         "voice": "narrator"
       }
+    },
+    {
+      "date": "2026-12-20",
+      "video_id": "FTWBTRQsSao",
+      "title": "Methane Ice Burns Underwater And Holds 800,000 Years Of Climate Secrets! \ud83d\udd25",
+      "category": "deep_dive",
+      "hook_text": "FIRE UNDER THE SEA",
+      "variants": {
+        "voice": "kid"
+      }
     }
   ],
   "video_meta": {
@@ -1758,6 +1777,12 @@
         "voice": "narrator"
       },
       "date": "2026-12-19"
+    },
+    "FTWBTRQsSao": {
+      "variants": {
+        "voice": "kid"
+      },
+      "date": "2026-12-20"
     }
   },
   "experiment_results": {
