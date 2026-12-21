@@ -398,7 +398,9 @@
     "The Iron-Armored Snail Wears Real Metal Metal Armor! \ud83d\udee1\ufe0f",
     "Methane Ice Burns Underwater And Holds 800,000 Years Of Climate Secrets! \ud83d\udd25",
     "The Mid-Atlantic Ridge Splits the Entire Atlantic Ocean Apart! \ud83c\udf0d",
-    "This Boneless Worm Melts Solid Bone With Acid! \ud83e\uddb4"
+    "This Boneless Worm Melts Solid Bone With Acid! \ud83e\uddb4",
+    "Who Wins: 500-Kilogram Leatherback Turtle vs 4-Centimeter Christmas Tree Worm! \ud83e\udd4a",
+    "The Kronosaurus Weaponized A Skull The Length Of A Small Car! \ud83e\udd96"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -799,7 +801,9 @@
     "This deep sea snail wears literal metal armor forged from iron sulfides. Meanwhile the soft sea pig crawls across the ocean floor on tube feet. The iron snail wins this showdown easily with its metal mineralized sclerites protecting its body from extreme predators. Which of these weird deep sea animals is your favorite and why because",
     "You are sitting above massive underwater ice blocks that can literally catch fire. When water and methane meet at high pressures and low temperatures, they form a crystal structure that can literally catch fire underwater. In two thousand eight, scientists found these same ice crystals locked deep inside Antarctic ice cores dating back eight hundred thousand years. Could this mysterious fire ice trigger abrupt global warming if the ocean floor melts, and what happens when it burns?",
     "The Mid-Atlantic Ridge plunges four kilometers down into a massive underwater mountain range. This massive underwater mountain range stretches across a vast watery realm where tectonic plates tear apart. Ocean basins collectively cover sixty seven percent of the Earth and contain almost ninety seven percent of all planetary water. Which side of the shifting rift zone would you want to stand on? Drop your answer below and subscribe because the Mid Atlantic Ridge splits",
-    "The bone-devouring zombie worm uses acid roots to liquefy its meals. First discovered nearly three thousand meters down in Monterey Canyon, it completely lacks a mouth or a stomach. It anchors onto decaying whale skeletons using specialized root tissues to break through external layers. Scientists call this bone devouring creature the zombie worm. Which of these bizarre deep sea animals would scare you the most? Drop your answer below and subscribe because this bizarre deep sea worm dissolves solid bone using pure acid to feed on fat."
+    "The bone-devouring zombie worm uses acid roots to liquefy its meals. First discovered nearly three thousand meters down in Monterey Canyon, it completely lacks a mouth or a stomach. It anchors onto decaying whale skeletons using specialized root tissues to break through external layers. Scientists call this bone devouring creature the zombie worm. Which of these bizarre deep sea animals would scare you the most? Drop your answer below and subscribe because this bizarre deep sea worm dissolves solid bone using pure acid to feed on fat.",
+    "Weighing a staggering 500 kilograms, the leatherback turtle dominates as the heaviest living reptile. Its flexible rubbery skin protects it as it dives across global oceans. Meanwhile tiny christmas tree worms build calcareous tubes in Caribbean coral reefs. Which of these two ocean animals has the crazier survival weapon? Drop your answer below and subscribe because the massive leatherback sea turtle reaches lengths of 2.7 meters",
+    "Kronosaurus carried a terrifying three-meter skull packed with thirty-centimeter teeth built for pure destruction. This Cretaceous apex pliosaur hunted Australian seas with a massive lower jaw designed to crush thick shells. Its bite force vastly outperformed modern great white sharks, letting it rip large marine reptiles apart with brutal efficiency. Which of these ancient sea monsters would scare you the most? Drop your answer below and subscribe because"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1026,14 +1030,17 @@
     "scaly-foot snail",
     "methane ice that burns underwater",
     "the Mid-Atlantic Ridge splitting the planet",
-    "zombie worm (osedax)"
+    "zombie worm (osedax)",
+    "leatherback sea turtle",
+    "christmas tree worm",
+    "kronosaurus"
   ],
   "format_weights": {
     "weights": {
-      "deep_dive": 0.94,
-      "duel": 0.89,
-      "quiz": 1.04,
-      "guess": 1.3
+      "deep_dive": 0.92,
+      "duel": 0.91,
+      "quiz": 1.05,
+      "guess": 1.32
     },
     "top_titles": [
       "Who Wins: 20-Foot Crocodile vs. 160-Foot Deep Sea 'Jelly'?! \ud83e\udd2f",
@@ -1045,11 +1052,11 @@
     "stats": {
       "deep_dive": {
         "videos": 31,
-        "avg_views": 658
+        "avg_views": 632
       },
       "duel": {
         "videos": 16,
-        "avg_views": 616
+        "avg_views": 617
       },
       "quiz": {
         "videos": 3,
@@ -1060,7 +1067,7 @@
         "avg_views": 975
       }
     },
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1214,7 +1221,9 @@
     "The Iron-Armored Snail Wears Real Metal Metal Armor! \ud83d\udee1\ufe0f": "duel",
     "Methane Ice Burns Underwater And Holds 800,000 Years Of Climate Secrets! \ud83d\udd25": "deep_dive",
     "The Mid-Atlantic Ridge Splits the Entire Atlantic Ocean Apart! \ud83c\udf0d": "deep_dive",
-    "This Boneless Worm Melts Solid Bone With Acid! \ud83e\uddb4": "guess"
+    "This Boneless Worm Melts Solid Bone With Acid! \ud83e\uddb4": "guess",
+    "Who Wins: 500-Kilogram Leatherback Turtle vs 4-Centimeter Christmas Tree Worm! \ud83e\udd4a": "duel",
+    "The Kronosaurus Weaponized A Skull The Length Of A Small Car! \ud83e\udd96": "deep_dive"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1619,6 +1628,16 @@
       "variants": {
         "voice": "kid"
       }
+    },
+    {
+      "date": "2026-12-21",
+      "video_id": "N5XuzCY5avY",
+      "title": "The Kronosaurus Weaponized A Skull The Length Of A Small Car! \ud83e\udd96",
+      "category": "deep_dive",
+      "hook_text": "THREE METER SKULL",
+      "variants": {
+        "voice": "narrator"
+      }
     }
   ],
   "video_meta": {
@@ -1819,6 +1838,12 @@
         "voice": "kid"
       },
       "date": "2026-12-20"
+    },
+    "N5XuzCY5avY": {
+      "variants": {
+        "voice": "narrator"
+      },
+      "date": "2026-12-21"
     }
   },
   "experiment_results": {
