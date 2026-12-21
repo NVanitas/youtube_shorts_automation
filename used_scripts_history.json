@@ -400,7 +400,8 @@
     "The Mid-Atlantic Ridge Splits the Entire Atlantic Ocean Apart! \ud83c\udf0d",
     "This Boneless Worm Melts Solid Bone With Acid! \ud83e\uddb4",
     "Who Wins: 500-Kilogram Leatherback Turtle vs 4-Centimeter Christmas Tree Worm! \ud83e\udd4a",
-    "The Kronosaurus Weaponized A Skull The Length Of A Small Car! \ud83e\udd96"
+    "The Kronosaurus Weaponized A Skull The Length Of A Small Car! \ud83e\udd96",
+    "The Microscopic Water Bear Survives Outer Space! \ud83d\udc3b"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -803,7 +804,8 @@
     "The Mid-Atlantic Ridge plunges four kilometers down into a massive underwater mountain range. This massive underwater mountain range stretches across a vast watery realm where tectonic plates tear apart. Ocean basins collectively cover sixty seven percent of the Earth and contain almost ninety seven percent of all planetary water. Which side of the shifting rift zone would you want to stand on? Drop your answer below and subscribe because the Mid Atlantic Ridge splits",
     "The bone-devouring zombie worm uses acid roots to liquefy its meals. First discovered nearly three thousand meters down in Monterey Canyon, it completely lacks a mouth or a stomach. It anchors onto decaying whale skeletons using specialized root tissues to break through external layers. Scientists call this bone devouring creature the zombie worm. Which of these bizarre deep sea animals would scare you the most? Drop your answer below and subscribe because this bizarre deep sea worm dissolves solid bone using pure acid to feed on fat.",
     "Weighing a staggering 500 kilograms, the leatherback turtle dominates as the heaviest living reptile. Its flexible rubbery skin protects it as it dives across global oceans. Meanwhile tiny christmas tree worms build calcareous tubes in Caribbean coral reefs. Which of these two ocean animals has the crazier survival weapon? Drop your answer below and subscribe because the massive leatherback sea turtle reaches lengths of 2.7 meters",
-    "Kronosaurus carried a terrifying three-meter skull packed with thirty-centimeter teeth built for pure destruction. This Cretaceous apex pliosaur hunted Australian seas with a massive lower jaw designed to crush thick shells. Its bite force vastly outperformed modern great white sharks, letting it rip large marine reptiles apart with brutal efficiency. Which of these ancient sea monsters would scare you the most? Drop your answer below and subscribe because"
+    "Kronosaurus carried a terrifying three-meter skull packed with thirty-centimeter teeth built for pure destruction. This Cretaceous apex pliosaur hunted Australian seas with a massive lower jaw designed to crush thick shells. Its bite force vastly outperformed modern great white sharks, letting it rip large marine reptiles apart with brutal efficiency. Which of these ancient sea monsters would scare you the most? Drop your answer below and subscribe because",
+    "Tardigrades can survive the freezing vacuum of outer space and temperatures hotter than boiling water. When faced with lethal conditions this eight legged micro animal purges almost all the water from its body entering a cryptobiotic state. Fossils show this resilient survivor has endured mass extinction events for over five hundred million years. Which extreme environment would you test this microscopic survivor in? Drop your answer below and subscribe because"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1033,7 +1035,8 @@
     "zombie worm (osedax)",
     "leatherback sea turtle",
     "christmas tree worm",
-    "kronosaurus"
+    "kronosaurus",
+    "tardigrade"
   ],
   "format_weights": {
     "weights": {
@@ -1223,7 +1226,8 @@
     "The Mid-Atlantic Ridge Splits the Entire Atlantic Ocean Apart! \ud83c\udf0d": "deep_dive",
     "This Boneless Worm Melts Solid Bone With Acid! \ud83e\uddb4": "guess",
     "Who Wins: 500-Kilogram Leatherback Turtle vs 4-Centimeter Christmas Tree Worm! \ud83e\udd4a": "duel",
-    "The Kronosaurus Weaponized A Skull The Length Of A Small Car! \ud83e\udd96": "deep_dive"
+    "The Kronosaurus Weaponized A Skull The Length Of A Small Car! \ud83e\udd96": "deep_dive",
+    "The Microscopic Water Bear Survives Outer Space! \ud83d\udc3b": "deep_dive"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1638,6 +1642,16 @@
       "variants": {
         "voice": "narrator"
       }
+    },
+    {
+      "date": "2026-12-21",
+      "video_id": "_Z-XhYIhgI4",
+      "title": "The Microscopic Water Bear Survives Outer Space! \ud83d\udc3b",
+      "category": "deep_dive",
+      "hook_text": "SURVIVES THE VACUUM OF SPACE",
+      "variants": {
+        "voice": "narrator"
+      }
     }
   ],
   "video_meta": {
@@ -1840,6 +1854,12 @@
       "date": "2026-12-20"
     },
     "N5XuzCY5avY": {
+      "variants": {
+        "voice": "narrator"
+      },
+      "date": "2026-12-21"
+    },
+    "_Z-XhYIhgI4": {
       "variants": {
         "voice": "narrator"
       },
