@@ -402,7 +402,9 @@
     "Who Wins: 500-Kilogram Leatherback Turtle vs 4-Centimeter Christmas Tree Worm! \ud83e\udd4a",
     "The Kronosaurus Weaponized A Skull The Length Of A Small Car! \ud83e\udd96",
     "The Microscopic Water Bear Survives Outer Space! \ud83d\udc3b",
-    "Who Wins: The Transparent Barreleye Fish vs The 3-Meter Giant Tube Worm?! \ud83e\udd4a"
+    "Who Wins: The Transparent Barreleye Fish vs The 3-Meter Giant Tube Worm?! \ud83e\udd4a",
+    "The Giant Siphonophore Grows Longer Than A Blue Whale! \ud83d\udc0b",
+    "This Jurassic Marine Reptile Had The Biggest Eyes On Earth! \ud83d\udc41\ufe0f"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -807,7 +809,9 @@
     "Weighing a staggering 500 kilograms, the leatherback turtle dominates as the heaviest living reptile. Its flexible rubbery skin protects it as it dives across global oceans. Meanwhile tiny christmas tree worms build calcareous tubes in Caribbean coral reefs. Which of these two ocean animals has the crazier survival weapon? Drop your answer below and subscribe because the massive leatherback sea turtle reaches lengths of 2.7 meters",
     "Kronosaurus carried a terrifying three-meter skull packed with thirty-centimeter teeth built for pure destruction. This Cretaceous apex pliosaur hunted Australian seas with a massive lower jaw designed to crush thick shells. Its bite force vastly outperformed modern great white sharks, letting it rip large marine reptiles apart with brutal efficiency. Which of these ancient sea monsters would scare you the most? Drop your answer below and subscribe because",
     "Tardigrades can survive the freezing vacuum of outer space and temperatures hotter than boiling water. When faced with lethal conditions this eight legged micro animal purges almost all the water from its body entering a cryptobiotic state. Fossils show this resilient survivor has endured mass extinction events for over five hundred million years. Which extreme environment would you test this microscopic survivor in? Drop your answer below and subscribe because",
-    "The barreleye fish hunts in total darkness using barrel shaped tubular eyes locked inside a transparent dome filled with fluid. Against it stands the giant tubeworm reaching lengths of three meters near hydrothermal vents with zero digestive system relying entirely on symbiotic bacteria. While the barreleye rotates its eyes forward to capture prey, the tubeworm holds the fastest growth rate of any known marine invertebrate. Which of these deep sea weirdos wins this bizarre showdown? Drop your answer below and subscribe because the barreleye fish hunts in total darkness using barrel shaped tubular eyes locked inside a transparent dome filled with fluid."
+    "The barreleye fish hunts in total darkness using barrel shaped tubular eyes locked inside a transparent dome filled with fluid. Against it stands the giant tubeworm reaching lengths of three meters near hydrothermal vents with zero digestive system relying entirely on symbiotic bacteria. While the barreleye rotates its eyes forward to capture prey, the tubeworm holds the fastest growth rate of any known marine invertebrate. Which of these deep sea weirdos wins this bizarre showdown? Drop your answer below and subscribe because the barreleye fish hunts in total darkness using barrel shaped tubular eyes locked inside a transparent dome filled with fluid.",
+    "The giant siphonophore is actually thousands of separate bodies fused into one broomstick-thin nightmare. Living one thousand meters down, this creature is not a single animal, but a floating colony of tiny biological parts called zooids. Each specialized zooid handles hunting, digestion, or movement, yet none can survive on their own. Which of these bizarre colony creatures would scare you the most? Drop your answer below and subscribe because the giant siphonophore grows up to fifty meters long",
+    "The ichthyosaur possessed the largest eyes of any known animal in Earth's history. This marine reptile cruised the ancient seas breathing air like a modern dolphin while giving birth to live young. Its sleek torpedo body powered through the water at incredible speeds to catch slippery squid. Which of these ancient ocean hunters would scare you the most? Drop your answer below and subscribe because the ichthyosaur hunted in prehistoric oceans with gigantic thirty-centimeter eyes protected by heavy bony plates."
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1040,7 +1044,9 @@
     "kronosaurus",
     "tardigrade",
     "barreleye fish",
-    "giant tube worm"
+    "giant tube worm",
+    "giant siphonophore",
+    "ichthyosaur"
   ],
   "format_weights": {
     "weights": {
@@ -1232,7 +1238,9 @@
     "Who Wins: 500-Kilogram Leatherback Turtle vs 4-Centimeter Christmas Tree Worm! \ud83e\udd4a": "duel",
     "The Kronosaurus Weaponized A Skull The Length Of A Small Car! \ud83e\udd96": "deep_dive",
     "The Microscopic Water Bear Survives Outer Space! \ud83d\udc3b": "deep_dive",
-    "Who Wins: The Transparent Barreleye Fish vs The 3-Meter Giant Tube Worm?! \ud83e\udd4a": "duel"
+    "Who Wins: The Transparent Barreleye Fish vs The 3-Meter Giant Tube Worm?! \ud83e\udd4a": "duel",
+    "The Giant Siphonophore Grows Longer Than A Blue Whale! \ud83d\udc0b": "deep_dive",
+    "This Jurassic Marine Reptile Had The Biggest Eyes On Earth! \ud83d\udc41\ufe0f": "guess"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1667,6 +1675,16 @@
       "variants": {
         "voice": "kid"
       }
+    },
+    {
+      "date": "2026-12-22",
+      "video_id": "9R7kpFZTzPQ",
+      "title": "This Jurassic Marine Reptile Had The Biggest Eyes On Earth! \ud83d\udc41\ufe0f",
+      "category": "guess",
+      "hook_text": "BIGGEST EYES ON EARTH",
+      "variants": {
+        "voice": "narrator"
+      }
     }
   ],
   "video_meta": {
@@ -1883,6 +1901,12 @@
     "T7fk9e1nJ34": {
       "variants": {
         "voice": "kid"
+      },
+      "date": "2026-12-22"
+    },
+    "9R7kpFZTzPQ": {
+      "variants": {
+        "voice": "narrator"
       },
       "date": "2026-12-22"
     }
