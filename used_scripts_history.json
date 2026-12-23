@@ -404,7 +404,8 @@
     "The Microscopic Water Bear Survives Outer Space! \ud83d\udc3b",
     "Who Wins: The Transparent Barreleye Fish vs The 3-Meter Giant Tube Worm?! \ud83e\udd4a",
     "The Giant Siphonophore Grows Longer Than A Blue Whale! \ud83d\udc0b",
-    "This Jurassic Marine Reptile Had The Biggest Eyes On Earth! \ud83d\udc41\ufe0f"
+    "This Jurassic Marine Reptile Had The Biggest Eyes On Earth! \ud83d\udc41\ufe0f",
+    "The Megalodon Bit With 182,000 Newtons of Force! \ud83e\udd88"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -811,7 +812,8 @@
     "Tardigrades can survive the freezing vacuum of outer space and temperatures hotter than boiling water. When faced with lethal conditions this eight legged micro animal purges almost all the water from its body entering a cryptobiotic state. Fossils show this resilient survivor has endured mass extinction events for over five hundred million years. Which extreme environment would you test this microscopic survivor in? Drop your answer below and subscribe because",
     "The barreleye fish hunts in total darkness using barrel shaped tubular eyes locked inside a transparent dome filled with fluid. Against it stands the giant tubeworm reaching lengths of three meters near hydrothermal vents with zero digestive system relying entirely on symbiotic bacteria. While the barreleye rotates its eyes forward to capture prey, the tubeworm holds the fastest growth rate of any known marine invertebrate. Which of these deep sea weirdos wins this bizarre showdown? Drop your answer below and subscribe because the barreleye fish hunts in total darkness using barrel shaped tubular eyes locked inside a transparent dome filled with fluid.",
     "The giant siphonophore is actually thousands of separate bodies fused into one broomstick-thin nightmare. Living one thousand meters down, this creature is not a single animal, but a floating colony of tiny biological parts called zooids. Each specialized zooid handles hunting, digestion, or movement, yet none can survive on their own. Which of these bizarre colony creatures would scare you the most? Drop your answer below and subscribe because the giant siphonophore grows up to fifty meters long",
-    "The ichthyosaur possessed the largest eyes of any known animal in Earth's history. This marine reptile cruised the ancient seas breathing air like a modern dolphin while giving birth to live young. Its sleek torpedo body powered through the water at incredible speeds to catch slippery squid. Which of these ancient ocean hunters would scare you the most? Drop your answer below and subscribe because the ichthyosaur hunted in prehistoric oceans with gigantic thirty-centimeter eyes protected by heavy bony plates."
+    "The ichthyosaur possessed the largest eyes of any known animal in Earth's history. This marine reptile cruised the ancient seas breathing air like a modern dolphin while giving birth to live young. Its sleek torpedo body powered through the water at incredible speeds to catch slippery squid. Which of these ancient ocean hunters would scare you the most? Drop your answer below and subscribe because the ichthyosaur hunted in prehistoric oceans with gigantic thirty-centimeter eyes protected by heavy bony plates.",
+    "Megalodon could crush a car with jaws exerting one hundred eighty two thousand newtons. Did this giant shark go extinct three point five million years ago? And did its massive jaws exert a bone crushing bite force of one hundred eighty two thousand newtons? One of these facts is completely fake. Drop your answer in the comments and subscribe because Otodus megalodon reached up to twenty four meters long and hunted whales."
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1046,14 +1048,15 @@
     "barreleye fish",
     "giant tube worm",
     "giant siphonophore",
-    "ichthyosaur"
+    "ichthyosaur",
+    "megalodon"
   ],
   "format_weights": {
     "weights": {
       "deep_dive": 0.93,
-      "duel": 0.91,
-      "quiz": 1.03,
-      "guess": 1.29
+      "quiz": 1.02,
+      "duel": 0.93,
+      "guess": 1.22
     },
     "top_titles": [
       "Who Wins: 20-Foot Crocodile vs. 160-Foot Deep Sea 'Jelly'?! \ud83e\udd2f",
@@ -1065,22 +1068,22 @@
     "stats": {
       "deep_dive": {
         "videos": 29,
-        "avg_views": 659
-      },
-      "duel": {
-        "videos": 17,
-        "avg_views": 640
+        "avg_views": 675
       },
       "quiz": {
         "videos": 3,
         "avg_views": 758
       },
+      "duel": {
+        "videos": 16,
+        "avg_views": 670
+      },
       "guess": {
-        "videos": 11,
-        "avg_views": 978
+        "videos": 12,
+        "avg_views": 931
       }
     },
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1240,7 +1243,8 @@
     "The Microscopic Water Bear Survives Outer Space! \ud83d\udc3b": "deep_dive",
     "Who Wins: The Transparent Barreleye Fish vs The 3-Meter Giant Tube Worm?! \ud83e\udd4a": "duel",
     "The Giant Siphonophore Grows Longer Than A Blue Whale! \ud83d\udc0b": "deep_dive",
-    "This Jurassic Marine Reptile Had The Biggest Eyes On Earth! \ud83d\udc41\ufe0f": "guess"
+    "This Jurassic Marine Reptile Had The Biggest Eyes On Earth! \ud83d\udc41\ufe0f": "guess",
+    "The Megalodon Bit With 182,000 Newtons of Force! \ud83e\udd88": "quiz"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1685,6 +1689,16 @@
       "variants": {
         "voice": "narrator"
       }
+    },
+    {
+      "date": "2026-12-23",
+      "video_id": "ntq_sn6vVhM",
+      "title": "The Megalodon Bit With 182,000 Newtons of Force! \ud83e\udd88",
+      "category": "quiz",
+      "hook_text": "CRUSHING CAR BITE FORCE",
+      "variants": {
+        "voice": "kid"
+      }
     }
   ],
   "video_meta": {
@@ -1909,6 +1923,12 @@
         "voice": "narrator"
       },
       "date": "2026-12-22"
+    },
+    "ntq_sn6vVhM": {
+      "variants": {
+        "voice": "kid"
+      },
+      "date": "2026-12-23"
     }
   },
   "experiment_results": {
