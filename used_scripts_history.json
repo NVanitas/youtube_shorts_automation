@@ -409,7 +409,8 @@
     "Who Wins: The Arctic Narwhal vs The World's Longest Oarfish! \ud83e\udd4a",
     "This Eight-Armed Ghost Has Built-In Binoculars For Eyes! \ud83d\udc7b",
     "Milky Seas Glow Brighter Than Cities Visible From Space! \ud83c\udf0c",
-    "Hydrothermal Black Smoker Vents Boil Water At 400 Degrees Celsius! \ud83c\udf0b"
+    "Hydrothermal Black Smoker Vents Boil Water At 400 Degrees Celsius! \ud83c\udf0b",
+    "The Megamouth Shark Swims With A Glowing Mega Mouth! \ud83e\udd88"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -821,7 +822,8 @@
     "A male narwhal sports a three-meter spiralled tusk that can function as a weapon or sensory organ. This stocky cetacean dives two thousand three hundred seventy meters into freezing Arctic waters to hunt Greenland halibut and armhook squid. Facing off against it is the giant oarfish, the world's longest ray-finned fish reaching ribbon-like proportions. With its crimson fins and undulating swimming style, could this silver predator survive a strike? Which of these ocean giants would win this clash? Drop your answer below and subscribe because",
     "The telescope octopus has bizarre tubular eyes that are physically unable to turn in their sockets. Measuring twenty centimeters long, its eight identical arms form a web in tropical and subtropical waters. It is the only octopus on earth with this strange binocular vision. Can you name this ghostly eight-armed predator swimming in the open ocean? Drop your answer below and subscribe because this transparent creature possesses bizarre tubular eyes that never turn!",
     "Milky seas cover up to one hundred thousand square kilometers of ocean in a continuous blue glow. In two thousand five, scientists captured photographic evidence of this massive glow persisting for over forty days at a time. Unlike algae tides, this phenomenon originates entirely from glowing bacteria shining brightly enough to be seen from satellites orbiting Earth. Which of these strange glowing oceans would terrify you the most? Drop your answer below and subscribe because milky seas cover",
-    "Hydrothermal black smoker vents blast mineral rich water reaching four hundred degrees Celsius directly into the deep sea. Falling inside one of these volcanic fissures means instant thermal shock and severe chemical burns from boiling acidic fluids. Yet chemosynthetic bacteria thrive right at the edge using dissolved minerals to fuel entire ecosystems of giant tube worms. Which deep sea extreme environment would terrify you the most? Drop your answer below and subscribe because hydrothermal black smoker vents blast mineral rich water reaching four hundred degrees Celsius directly into the deep sea."
+    "Hydrothermal black smoker vents blast mineral rich water reaching four hundred degrees Celsius directly into the deep sea. Falling inside one of these volcanic fissures means instant thermal shock and severe chemical burns from boiling acidic fluids. Yet chemosynthetic bacteria thrive right at the edge using dissolved minerals to fuel entire ecosystems of giant tube worms. Which deep sea extreme environment would terrify you the most? Drop your answer below and subscribe because hydrothermal black smoker vents blast mineral rich water reaching four hundred degrees Celsius directly into the deep sea.",
+    "The ghostly megamouth shark has been seen by humans fewer times than people have walked on the moon. This bizarre creature swims with its massive mouth wide open to filter out plankton. It features weird rubbery lips and a huge head unlike any other shark family. Which rare deep sea shark would you want to find next? Drop your answer below and subscribe because"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1062,7 +1064,8 @@
     "giant oarfish",
     "telescope octopus",
     "milky seas glowing for miles",
-    "hydrothermal black smoker vents"
+    "hydrothermal black smoker vents",
+    "megamouth shark"
   ],
   "format_weights": {
     "weights": {
@@ -1261,7 +1264,8 @@
     "Who Wins: The Arctic Narwhal vs The World's Longest Oarfish! \ud83e\udd4a": "duel",
     "This Eight-Armed Ghost Has Built-In Binoculars For Eyes! \ud83d\udc7b": "guess",
     "Milky Seas Glow Brighter Than Cities Visible From Space! \ud83c\udf0c": "deep_dive",
-    "Hydrothermal Black Smoker Vents Boil Water At 400 Degrees Celsius! \ud83c\udf0b": "deep_dive"
+    "Hydrothermal Black Smoker Vents Boil Water At 400 Degrees Celsius! \ud83c\udf0b": "deep_dive",
+    "The Megamouth Shark Swims With A Glowing Mega Mouth! \ud83e\udd88": "quiz"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1736,6 +1740,16 @@
       "variants": {
         "voice": "kid"
       }
+    },
+    {
+      "date": "2026-12-24",
+      "video_id": "t8DrxYYjg5M",
+      "title": "The Megamouth Shark Swims With A Glowing Mega Mouth! \ud83e\udd88",
+      "category": "quiz",
+      "hook_text": "ONLY 296 SIGHTINGS EVER",
+      "variants": {
+        "voice": "kid"
+      }
     }
   ],
   "video_meta": {
@@ -1974,6 +1988,12 @@
       "date": "2026-12-23"
     },
     "8DO5dW-GHrA": {
+      "variants": {
+        "voice": "kid"
+      },
+      "date": "2026-12-24"
+    },
+    "t8DrxYYjg5M": {
       "variants": {
         "voice": "kid"
       },
