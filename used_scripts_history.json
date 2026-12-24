@@ -407,7 +407,9 @@
     "This Jurassic Marine Reptile Had The Biggest Eyes On Earth! \ud83d\udc41\ufe0f",
     "The Megalodon Bit With 182,000 Newtons of Force! \ud83e\udd88",
     "Who Wins: The Arctic Narwhal vs The World's Longest Oarfish! \ud83e\udd4a",
-    "This Eight-Armed Ghost Has Built-In Binoculars For Eyes! \ud83d\udc7b"
+    "This Eight-Armed Ghost Has Built-In Binoculars For Eyes! \ud83d\udc7b",
+    "Milky Seas Glow Brighter Than Cities Visible From Space! \ud83c\udf0c",
+    "Hydrothermal Black Smoker Vents Boil Water At 400 Degrees Celsius! \ud83c\udf0b"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -817,7 +819,9 @@
     "The ichthyosaur possessed the largest eyes of any known animal in Earth's history. This marine reptile cruised the ancient seas breathing air like a modern dolphin while giving birth to live young. Its sleek torpedo body powered through the water at incredible speeds to catch slippery squid. Which of these ancient ocean hunters would scare you the most? Drop your answer below and subscribe because the ichthyosaur hunted in prehistoric oceans with gigantic thirty-centimeter eyes protected by heavy bony plates.",
     "Megalodon could crush a car with jaws exerting one hundred eighty two thousand newtons. Did this giant shark go extinct three point five million years ago? And did its massive jaws exert a bone crushing bite force of one hundred eighty two thousand newtons? One of these facts is completely fake. Drop your answer in the comments and subscribe because Otodus megalodon reached up to twenty four meters long and hunted whales.",
     "A male narwhal sports a three-meter spiralled tusk that can function as a weapon or sensory organ. This stocky cetacean dives two thousand three hundred seventy meters into freezing Arctic waters to hunt Greenland halibut and armhook squid. Facing off against it is the giant oarfish, the world's longest ray-finned fish reaching ribbon-like proportions. With its crimson fins and undulating swimming style, could this silver predator survive a strike? Which of these ocean giants would win this clash? Drop your answer below and subscribe because",
-    "The telescope octopus has bizarre tubular eyes that are physically unable to turn in their sockets. Measuring twenty centimeters long, its eight identical arms form a web in tropical and subtropical waters. It is the only octopus on earth with this strange binocular vision. Can you name this ghostly eight-armed predator swimming in the open ocean? Drop your answer below and subscribe because this transparent creature possesses bizarre tubular eyes that never turn!"
+    "The telescope octopus has bizarre tubular eyes that are physically unable to turn in their sockets. Measuring twenty centimeters long, its eight identical arms form a web in tropical and subtropical waters. It is the only octopus on earth with this strange binocular vision. Can you name this ghostly eight-armed predator swimming in the open ocean? Drop your answer below and subscribe because this transparent creature possesses bizarre tubular eyes that never turn!",
+    "Milky seas cover up to one hundred thousand square kilometers of ocean in a continuous blue glow. In two thousand five, scientists captured photographic evidence of this massive glow persisting for over forty days at a time. Unlike algae tides, this phenomenon originates entirely from glowing bacteria shining brightly enough to be seen from satellites orbiting Earth. Which of these strange glowing oceans would terrify you the most? Drop your answer below and subscribe because milky seas cover",
+    "Hydrothermal black smoker vents blast mineral rich water reaching four hundred degrees Celsius directly into the deep sea. Falling inside one of these volcanic fissures means instant thermal shock and severe chemical burns from boiling acidic fluids. Yet chemosynthetic bacteria thrive right at the edge using dissolved minerals to fuel entire ecosystems of giant tube worms. Which deep sea extreme environment would terrify you the most? Drop your answer below and subscribe because hydrothermal black smoker vents blast mineral rich water reaching four hundred degrees Celsius directly into the deep sea."
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1056,41 +1060,43 @@
     "megalodon",
     "narwhal",
     "giant oarfish",
-    "telescope octopus"
+    "telescope octopus",
+    "milky seas glowing for miles",
+    "hydrothermal black smoker vents"
   ],
   "format_weights": {
     "weights": {
-      "deep_dive": 0.93,
-      "quiz": 1.02,
+      "quiz": 1.05,
       "duel": 0.93,
-      "guess": 1.22
+      "guess": 1.27,
+      "deep_dive": 0.91
     },
     "top_titles": [
       "Who Wins: 20-Foot Crocodile vs. 160-Foot Deep Sea 'Jelly'?! \ud83e\udd2f",
       "The Viperfish Has Invisibility Powers Glowing In The Dark! \ud83d\udca1",
       "The Goblin Shark: Its Mouth DETACHES To Eat! \ud83e\udd2f",
-      "The Ancient Ocean Monster So Weird, Scientists Put Its Head On Its Tail! \ud83e\udd2f",
-      "The Hagfish Slimes Its Enemies With Pure Protein! \ud83e\udd2e"
+      "The Hagfish Slimes Its Enemies With Pure Protein! \ud83e\udd2e",
+      "Guess the Mysterious Ocean GIANT Only Seen 296 Times! \ud83e\udd2f"
     ],
     "stats": {
-      "deep_dive": {
-        "videos": 29,
-        "avg_views": 675
-      },
       "quiz": {
         "videos": 3,
         "avg_views": 758
       },
       "duel": {
-        "videos": 16,
-        "avg_views": 670
+        "videos": 17,
+        "avg_views": 635
       },
       "guess": {
         "videos": 12,
         "avg_views": 931
+      },
+      "deep_dive": {
+        "videos": 28,
+        "avg_views": 623
       }
     },
-    "date": "2026-12-23"
+    "date": "2026-12-24"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1253,7 +1259,9 @@
     "This Jurassic Marine Reptile Had The Biggest Eyes On Earth! \ud83d\udc41\ufe0f": "guess",
     "The Megalodon Bit With 182,000 Newtons of Force! \ud83e\udd88": "quiz",
     "Who Wins: The Arctic Narwhal vs The World's Longest Oarfish! \ud83e\udd4a": "duel",
-    "This Eight-Armed Ghost Has Built-In Binoculars For Eyes! \ud83d\udc7b": "guess"
+    "This Eight-Armed Ghost Has Built-In Binoculars For Eyes! \ud83d\udc7b": "guess",
+    "Milky Seas Glow Brighter Than Cities Visible From Space! \ud83c\udf0c": "deep_dive",
+    "Hydrothermal Black Smoker Vents Boil Water At 400 Degrees Celsius! \ud83c\udf0b": "deep_dive"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1718,6 +1726,16 @@
       "variants": {
         "voice": "narrator"
       }
+    },
+    {
+      "date": "2026-12-24",
+      "video_id": "8DO5dW-GHrA",
+      "title": "Hydrothermal Black Smoker Vents Boil Water At 400 Degrees Celsius! \ud83c\udf0b",
+      "category": "deep_dive",
+      "hook_text": "WATER BOILS AT 400 DEGREES",
+      "variants": {
+        "voice": "kid"
+      }
     }
   ],
   "video_meta": {
@@ -1954,6 +1972,12 @@
         "voice": "narrator"
       },
       "date": "2026-12-23"
+    },
+    "8DO5dW-GHrA": {
+      "variants": {
+        "voice": "kid"
+      },
+      "date": "2026-12-24"
     }
   },
   "experiment_results": {
