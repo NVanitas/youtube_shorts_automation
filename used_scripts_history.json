@@ -410,7 +410,9 @@
     "This Eight-Armed Ghost Has Built-In Binoculars For Eyes! \ud83d\udc7b",
     "Milky Seas Glow Brighter Than Cities Visible From Space! \ud83c\udf0c",
     "Hydrothermal Black Smoker Vents Boil Water At 400 Degrees Celsius! \ud83c\udf0b",
-    "The Megamouth Shark Swims With A Glowing Mega Mouth! \ud83e\udd88"
+    "The Megamouth Shark Swims With A Glowing Mega Mouth! \ud83e\udd88",
+    "Guess the Mysterious Ocean GIANT That Flashes Red and White! \ud83e\udd2f",
+    "Who Wins: 1,500-Pound Colossal Squid vs 860-Volt Electric Eel?! \ud83e\udd4a"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -823,7 +825,9 @@
     "The telescope octopus has bizarre tubular eyes that are physically unable to turn in their sockets. Measuring twenty centimeters long, its eight identical arms form a web in tropical and subtropical waters. It is the only octopus on earth with this strange binocular vision. Can you name this ghostly eight-armed predator swimming in the open ocean? Drop your answer below and subscribe because this transparent creature possesses bizarre tubular eyes that never turn!",
     "Milky seas cover up to one hundred thousand square kilometers of ocean in a continuous blue glow. In two thousand five, scientists captured photographic evidence of this massive glow persisting for over forty days at a time. Unlike algae tides, this phenomenon originates entirely from glowing bacteria shining brightly enough to be seen from satellites orbiting Earth. Which of these strange glowing oceans would terrify you the most? Drop your answer below and subscribe because milky seas cover",
     "Hydrothermal black smoker vents blast mineral rich water reaching four hundred degrees Celsius directly into the deep sea. Falling inside one of these volcanic fissures means instant thermal shock and severe chemical burns from boiling acidic fluids. Yet chemosynthetic bacteria thrive right at the edge using dissolved minerals to fuel entire ecosystems of giant tube worms. Which deep sea extreme environment would terrify you the most? Drop your answer below and subscribe because hydrothermal black smoker vents blast mineral rich water reaching four hundred degrees Celsius directly into the deep sea.",
-    "The ghostly megamouth shark has been seen by humans fewer times than people have walked on the moon. This bizarre creature swims with its massive mouth wide open to filter out plankton. It features weird rubbery lips and a huge head unlike any other shark family. Which rare deep sea shark would you want to find next? Drop your answer below and subscribe because"
+    "The ghostly megamouth shark has been seen by humans fewer times than people have walked on the moon. This bizarre creature swims with its massive mouth wide open to filter out plankton. It features weird rubbery lips and a huge head unlike any other shark family. Which rare deep sea shark would you want to find next? Drop your answer below and subscribe because",
+    "Humboldt squid will aggressively swarm human divers in the freezing midnight zone. It flashes its skin from red to white using special cells called chromatophores. This jumbo creature has a lifespan of just two years. Which of these bizarre deep sea hunters would scare you the most? Drop your answer below and subscribe because",
+    "You would feel every single one of an electric eel's 860 volts rip through you. Meanwhile the colossal squid weighs at least 495 kilograms and wields rotating hooks on its arms to ambush prey in the deep Southern Ocean. Which of these heavyweights would win this clash? Drop your answer below and subscribe because"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1065,14 +1069,17 @@
     "telescope octopus",
     "milky seas glowing for miles",
     "hydrothermal black smoker vents",
-    "megamouth shark"
+    "megamouth shark",
+    "humboldt squid",
+    "colossal squid",
+    "electric eel"
   ],
   "format_weights": {
     "weights": {
-      "quiz": 1.05,
-      "duel": 0.93,
-      "guess": 1.27,
-      "deep_dive": 0.91
+      "duel": 0.94,
+      "guess": 1.23,
+      "deep_dive": 0.92,
+      "quiz": 0.96
     },
     "top_titles": [
       "Who Wins: 20-Foot Crocodile vs. 160-Foot Deep Sea 'Jelly'?! \ud83e\udd2f",
@@ -1082,24 +1089,24 @@
       "Guess the Mysterious Ocean GIANT Only Seen 296 Times! \ud83e\udd2f"
     ],
     "stats": {
-      "quiz": {
-        "videos": 3,
-        "avg_views": 758
-      },
       "duel": {
         "videos": 17,
         "avg_views": 635
       },
       "guess": {
-        "videos": 12,
-        "avg_views": 931
+        "videos": 13,
+        "avg_views": 875
       },
       "deep_dive": {
         "videos": 28,
         "avg_views": 623
+      },
+      "quiz": {
+        "videos": 2,
+        "avg_views": 614
       }
     },
-    "date": "2026-12-24"
+    "date": "2026-12-25"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1265,7 +1272,9 @@
     "This Eight-Armed Ghost Has Built-In Binoculars For Eyes! \ud83d\udc7b": "guess",
     "Milky Seas Glow Brighter Than Cities Visible From Space! \ud83c\udf0c": "deep_dive",
     "Hydrothermal Black Smoker Vents Boil Water At 400 Degrees Celsius! \ud83c\udf0b": "deep_dive",
-    "The Megamouth Shark Swims With A Glowing Mega Mouth! \ud83e\udd88": "quiz"
+    "The Megamouth Shark Swims With A Glowing Mega Mouth! \ud83e\udd88": "quiz",
+    "Guess the Mysterious Ocean GIANT That Flashes Red and White! \ud83e\udd2f": "guess",
+    "Who Wins: 1,500-Pound Colossal Squid vs 860-Volt Electric Eel?! \ud83e\udd4a": "duel"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1330,15 +1339,15 @@
   ],
   "strategy": {
     "rules": [
-      "Focus topics on specific, weird animals with verified facts rather than vague categories, quizzes, or abstract mysteries.",
-      "Start titles with concrete nouns and explicit action verbs like DETACHES, SLIMES, or WINS instead of asking rhetorical questions.",
-      "Open the very first sentence with a hard, shocking fact within 3 seconds, avoiding filler like 'Did you know' or 'Think you know'.",
-      "Keep video length between 33 and 40 seconds to balance deep-dive pacing with high audience retention rates.",
-      "Use direct head-to-head comparisons or bizarre biological mechanisms as the core narrative engine of every script.",
-      "Avoid sensationalized sci-fi tropes like 'immortal aliens' or 'living shadows' in favor of extreme, real zoological adaptations."
+      "Focus every Short on a single specific creature with a bizarre physical adaptation rather than broad ecosystem or historical topics.",
+      "Start titles with strong action verbs, specific numbers, or direct comparison rivalries instead of vague existential questions.",
+      "Begin the very first sentence with a hard biological fact or shocking physical action within the first three seconds.",
+      "Avoid starting sentences with generic filler phrases like 'Did you know' or 'Ever wondered what'.",
+      "Keep total duration between 33 and 40 seconds to maintain high audience retention on the initial test loop.",
+      "Use high-contrast hook text on screen for gross or lethal mechanics like slime or venom to stop the scroll immediately."
     ],
-    "summary_pt": "Os v\u00eddeos de melhor desempenho focam em animais reais e espec\u00edficos com caracter\u00edsticas biol\u00f3gicas bizarras e comprovadas, utilizando t\u00edtulos diretos com verbos de a\u00e7\u00e3o forte e ganchos iniciais imediatos baseados em fatos chocantes. Em contraste, os v\u00eddeos que falharam usaram perguntas vagas, quizzes gen\u00e9ricos ou ganchos abstratos e pseudocient\u00edficos sobre 'aliens' e 'sombras', o que faz o p\u00fablico deslizar imediatamente. Para crescer, o canal deve abandonar os enigmas abstratos e focar estritamente em superpoderes animais reais narrados de forma direta nos primeiros segundos.",
-    "date": "2026-12-18"
+    "summary_pt": "O padr\u00e3o revela que os Shorts de melhor desempenho focam em uma \u00fanica criatura espec\u00edfica com uma adapta\u00e7\u00e3o f\u00edsica bizarra ou confronto direto, usando t\u00edtulos agressivos e abrindo a primeira frase diretamente com um fato biol\u00f3gico impressionante, sem perguntas vagas ou introdu\u00e7\u00f5es gen\u00e9ricas. Em contrapartida, os piores v\u00eddeos abordam conceitos amplos, mist\u00e9rios abstratos ou come\u00e7am com 'Voc\u00ea sabia que...', o que faz o p\u00fablico deslizar o dedo imediatamente durante os primeiros segundos do teste do YouTube.",
+    "date": "2026-12-25"
   },
   "uploads": [
     {
@@ -1750,6 +1759,16 @@
       "variants": {
         "voice": "kid"
       }
+    },
+    {
+      "date": "2026-12-25",
+      "video_id": "5Vde7nSGHpo",
+      "title": "Who Wins: 1,500-Pound Colossal Squid vs 860-Volt Electric Eel?! \ud83e\udd4a",
+      "category": "duel",
+      "hook_text": "YOUR NERVES WOULD FRY",
+      "variants": {
+        "voice": "narrator"
+      }
     }
   ],
   "video_meta": {
@@ -1998,19 +2017,25 @@
         "voice": "kid"
       },
       "date": "2026-12-24"
+    },
+    "5Vde7nSGHpo": {
+      "variants": {
+        "voice": "narrator"
+      },
+      "date": "2026-12-25"
     }
   },
   "experiment_results": {
     "voice": {
       "narrator": {
-        "videos": 10,
-        "mean_views": 1010,
-        "median_views": 1023
+        "videos": 18,
+        "mean_views": 803,
+        "median_views": 1005
       },
       "kid": {
-        "videos": 11,
-        "mean_views": 943,
-        "median_views": 1008
+        "videos": 18,
+        "mean_views": 690,
+        "median_views": 972
       }
     }
   }
