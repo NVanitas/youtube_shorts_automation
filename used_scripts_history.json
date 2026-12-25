@@ -412,7 +412,8 @@
     "Hydrothermal Black Smoker Vents Boil Water At 400 Degrees Celsius! \ud83c\udf0b",
     "The Megamouth Shark Swims With A Glowing Mega Mouth! \ud83e\udd88",
     "Guess the Mysterious Ocean GIANT That Flashes Red and White! \ud83e\udd2f",
-    "Who Wins: 1,500-Pound Colossal Squid vs 860-Volt Electric Eel?! \ud83e\udd4a"
+    "Who Wins: 1,500-Pound Colossal Squid vs 860-Volt Electric Eel?! \ud83e\udd4a",
+    "The Deep Sea Dragonfish Has Red Flashlight Vision! \ud83d\udca1"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -827,7 +828,8 @@
     "Hydrothermal black smoker vents blast mineral rich water reaching four hundred degrees Celsius directly into the deep sea. Falling inside one of these volcanic fissures means instant thermal shock and severe chemical burns from boiling acidic fluids. Yet chemosynthetic bacteria thrive right at the edge using dissolved minerals to fuel entire ecosystems of giant tube worms. Which deep sea extreme environment would terrify you the most? Drop your answer below and subscribe because hydrothermal black smoker vents blast mineral rich water reaching four hundred degrees Celsius directly into the deep sea.",
     "The ghostly megamouth shark has been seen by humans fewer times than people have walked on the moon. This bizarre creature swims with its massive mouth wide open to filter out plankton. It features weird rubbery lips and a huge head unlike any other shark family. Which rare deep sea shark would you want to find next? Drop your answer below and subscribe because",
     "Humboldt squid will aggressively swarm human divers in the freezing midnight zone. It flashes its skin from red to white using special cells called chromatophores. This jumbo creature has a lifespan of just two years. Which of these bizarre deep sea hunters would scare you the most? Drop your answer below and subscribe because",
-    "You would feel every single one of an electric eel's 860 volts rip through you. Meanwhile the colossal squid weighs at least 495 kilograms and wields rotating hooks on its arms to ambush prey in the deep Southern Ocean. Which of these heavyweights would win this clash? Drop your answer below and subscribe because"
+    "You would feel every single one of an electric eel's 860 volts rip through you. Meanwhile the colossal squid weighs at least 495 kilograms and wields rotating hooks on its arms to ambush prey in the deep Southern Ocean. Which of these heavyweights would win this clash? Drop your answer below and subscribe because",
+    "The deep sea dragonfish stalks the pitch black ocean using a secret red spotlight. While normal sea creatures only see blue and green light, this fifteen centimeter predator secretes a specialized red beam to illuminate its victims completely by surprise. Its stomach is even lined with black pigment to hide the glow of swallowed meals from hungry enemies above. Which deep sea monster has the most terrifying superpower of all, and why does this vicious predator need a custom red flashlight because"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1072,7 +1074,9 @@
     "megamouth shark",
     "humboldt squid",
     "colossal squid",
-    "electric eel"
+    "electric eel",
+    "orca",
+    "dragonfish"
   ],
   "format_weights": {
     "weights": {
@@ -1274,7 +1278,8 @@
     "Hydrothermal Black Smoker Vents Boil Water At 400 Degrees Celsius! \ud83c\udf0b": "deep_dive",
     "The Megamouth Shark Swims With A Glowing Mega Mouth! \ud83e\udd88": "quiz",
     "Guess the Mysterious Ocean GIANT That Flashes Red and White! \ud83e\udd2f": "guess",
-    "Who Wins: 1,500-Pound Colossal Squid vs 860-Volt Electric Eel?! \ud83e\udd4a": "duel"
+    "Who Wins: 1,500-Pound Colossal Squid vs 860-Volt Electric Eel?! \ud83e\udd4a": "duel",
+    "The Deep Sea Dragonfish Has Red Flashlight Vision! \ud83d\udca1": "deep_dive"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1769,6 +1774,16 @@
       "variants": {
         "voice": "narrator"
       }
+    },
+    {
+      "date": "2026-12-25",
+      "video_id": "8OFfx6H89s8",
+      "title": "The Deep Sea Dragonfish Has Red Flashlight Vision! \ud83d\udca1",
+      "category": "deep_dive",
+      "hook_text": "INVISIBLE RED LASER",
+      "variants": {
+        "voice": "kid"
+      }
     }
   ],
   "video_meta": {
@@ -2021,6 +2036,12 @@
     "5Vde7nSGHpo": {
       "variants": {
         "voice": "narrator"
+      },
+      "date": "2026-12-25"
+    },
+    "8OFfx6H89s8": {
+      "variants": {
+        "voice": "kid"
       },
       "date": "2026-12-25"
     }
