@@ -413,7 +413,9 @@
     "The Megamouth Shark Swims With A Glowing Mega Mouth! \ud83e\udd88",
     "Guess the Mysterious Ocean GIANT That Flashes Red and White! \ud83e\udd2f",
     "Who Wins: 1,500-Pound Colossal Squid vs 860-Volt Electric Eel?! \ud83e\udd4a",
-    "The Deep Sea Dragonfish Has Red Flashlight Vision! \ud83d\udca1"
+    "The Deep Sea Dragonfish Has Red Flashlight Vision! \ud83d\udca1",
+    "The Mosasaur Had A Second Set Of Teeth In Its Throat! \ud83e\udd96",
+    "Guess the Creepy Jawless Fish With No Bones! \ud83e\udd2f"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -829,7 +831,9 @@
     "The ghostly megamouth shark has been seen by humans fewer times than people have walked on the moon. This bizarre creature swims with its massive mouth wide open to filter out plankton. It features weird rubbery lips and a huge head unlike any other shark family. Which rare deep sea shark would you want to find next? Drop your answer below and subscribe because",
     "Humboldt squid will aggressively swarm human divers in the freezing midnight zone. It flashes its skin from red to white using special cells called chromatophores. This jumbo creature has a lifespan of just two years. Which of these bizarre deep sea hunters would scare you the most? Drop your answer below and subscribe because",
     "You would feel every single one of an electric eel's 860 volts rip through you. Meanwhile the colossal squid weighs at least 495 kilograms and wields rotating hooks on its arms to ambush prey in the deep Southern Ocean. Which of these heavyweights would win this clash? Drop your answer below and subscribe because",
-    "The deep sea dragonfish stalks the pitch black ocean using a secret red spotlight. While normal sea creatures only see blue and green light, this fifteen centimeter predator secretes a specialized red beam to illuminate its victims completely by surprise. Its stomach is even lined with black pigment to hide the glow of swallowed meals from hungry enemies above. Which deep sea monster has the most terrifying superpower of all, and why does this vicious predator need a custom red flashlight because"
+    "The deep sea dragonfish stalks the pitch black ocean using a secret red spotlight. While normal sea creatures only see blue and green light, this fifteen centimeter predator secretes a specialized red beam to illuminate its victims completely by surprise. Its stomach is even lined with black pigment to hide the glow of swallowed meals from hungry enemies above. Which deep sea monster has the most terrifying superpower of all, and why does this vicious predator need a custom red flashlight because",
+    "Mosasaurs had a second set of teeth planted deep inside their throats to drag victims down. Discovered first in a Maastricht limestone quarry in 1764, this giant lizard evolved double-hinged jaws to drag struggling victims straight down into its gullet. After dominating marine food webs when pliosaurs vanished, it finally went extinct 66 million years ago during the global K-Pg asteroid impact. Which of these ancient sea beasts would you fear swimming with the most? Drop your answer below and subscribe because",
+    "This boneless marine nightmare has been sliming the ocean floor for 310 million years. When attacked by hungry predators, specialized skin glands release copious amounts of thick sticky slime to clog their gills instantly. Which of these bizarre jawless creatures would scare you the most? Drop your answer below and subscribe because this eel shaped marine scavenger has a skull but zero backbone and dates back three hundred ten million years."
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1076,14 +1080,16 @@
     "colossal squid",
     "electric eel",
     "orca",
-    "dragonfish"
+    "dragonfish",
+    "mosasaur",
+    "hagfish"
   ],
   "format_weights": {
     "weights": {
       "duel": 0.94,
-      "guess": 1.23,
-      "deep_dive": 0.92,
-      "quiz": 0.96
+      "deep_dive": 0.96,
+      "guess": 1.19,
+      "quiz": 0.89
     },
     "top_titles": [
       "Who Wins: 20-Foot Crocodile vs. 160-Foot Deep Sea 'Jelly'?! \ud83e\udd2f",
@@ -1094,23 +1100,23 @@
     ],
     "stats": {
       "duel": {
-        "videos": 17,
-        "avg_views": 635
-      },
-      "guess": {
-        "videos": 13,
-        "avg_views": 875
+        "videos": 16,
+        "avg_views": 610
       },
       "deep_dive": {
         "videos": 28,
-        "avg_views": 623
+        "avg_views": 624
+      },
+      "guess": {
+        "videos": 13,
+        "avg_views": 810
       },
       "quiz": {
-        "videos": 2,
-        "avg_views": 614
+        "videos": 3,
+        "avg_views": 512
       }
     },
-    "date": "2026-12-25"
+    "date": "2026-12-26"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1279,7 +1285,9 @@
     "The Megamouth Shark Swims With A Glowing Mega Mouth! \ud83e\udd88": "quiz",
     "Guess the Mysterious Ocean GIANT That Flashes Red and White! \ud83e\udd2f": "guess",
     "Who Wins: 1,500-Pound Colossal Squid vs 860-Volt Electric Eel?! \ud83e\udd4a": "duel",
-    "The Deep Sea Dragonfish Has Red Flashlight Vision! \ud83d\udca1": "deep_dive"
+    "The Deep Sea Dragonfish Has Red Flashlight Vision! \ud83d\udca1": "deep_dive",
+    "The Mosasaur Had A Second Set Of Teeth In Its Throat! \ud83e\udd96": "deep_dive",
+    "Guess the Creepy Jawless Fish With No Bones! \ud83e\udd2f": "guess"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1784,6 +1792,16 @@
       "variants": {
         "voice": "kid"
       }
+    },
+    {
+      "date": "2026-12-26",
+      "video_id": "jqE8as7lV-o",
+      "title": "The Mosasaur Had A Second Set Of Teeth In Its Throat! \ud83e\udd96",
+      "category": "deep_dive",
+      "hook_text": "DOUBLE THROAT JAWS",
+      "variants": {
+        "voice": "narrator"
+      }
     }
   ],
   "video_meta": {
@@ -2044,6 +2062,12 @@
         "voice": "kid"
       },
       "date": "2026-12-25"
+    },
+    "jqE8as7lV-o": {
+      "variants": {
+        "voice": "narrator"
+      },
+      "date": "2026-12-26"
     }
   },
   "experiment_results": {
