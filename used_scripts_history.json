@@ -415,7 +415,8 @@
     "Who Wins: 1,500-Pound Colossal Squid vs 860-Volt Electric Eel?! \ud83e\udd4a",
     "The Deep Sea Dragonfish Has Red Flashlight Vision! \ud83d\udca1",
     "The Mosasaur Had A Second Set Of Teeth In Its Throat! \ud83e\udd96",
-    "Guess the Creepy Jawless Fish With No Bones! \ud83e\udd2f"
+    "Guess the Creepy Jawless Fish With No Bones! \ud83e\udd2f",
+    "Guess the Ocean Monster That Can Survive 5 Years Without Food! \ud83e\udd2f"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -833,7 +834,8 @@
     "You would feel every single one of an electric eel's 860 volts rip through you. Meanwhile the colossal squid weighs at least 495 kilograms and wields rotating hooks on its arms to ambush prey in the deep Southern Ocean. Which of these heavyweights would win this clash? Drop your answer below and subscribe because",
     "The deep sea dragonfish stalks the pitch black ocean using a secret red spotlight. While normal sea creatures only see blue and green light, this fifteen centimeter predator secretes a specialized red beam to illuminate its victims completely by surprise. Its stomach is even lined with black pigment to hide the glow of swallowed meals from hungry enemies above. Which deep sea monster has the most terrifying superpower of all, and why does this vicious predator need a custom red flashlight because",
     "Mosasaurs had a second set of teeth planted deep inside their throats to drag victims down. Discovered first in a Maastricht limestone quarry in 1764, this giant lizard evolved double-hinged jaws to drag struggling victims straight down into its gullet. After dominating marine food webs when pliosaurs vanished, it finally went extinct 66 million years ago during the global K-Pg asteroid impact. Which of these ancient sea beasts would you fear swimming with the most? Drop your answer below and subscribe because",
-    "This boneless marine nightmare has been sliming the ocean floor for 310 million years. When attacked by hungry predators, specialized skin glands release copious amounts of thick sticky slime to clog their gills instantly. Which of these bizarre jawless creatures would scare you the most? Drop your answer below and subscribe because this eel shaped marine scavenger has a skull but zero backbone and dates back three hundred ten million years."
+    "This boneless marine nightmare has been sliming the ocean floor for 310 million years. When attacked by hungry predators, specialized skin glands release copious amounts of thick sticky slime to clog their gills instantly. Which of these bizarre jawless creatures would scare you the most? Drop your answer below and subscribe because this eel shaped marine scavenger has a skull but zero backbone and dates back three hundred ten million years.",
+    "This deep-sea scavenger can survive five whole years without eating a single meal. It looks like an oversized armor-plated cousin of the backyard woodlouse scuttling across the dark ocean floor. French zoologist Alphonse Milne Edwards first described the genus in 1879 after a specimen was hauled from the Gulf of Mexico. Which bizarre giant crustacean can go half a decade without food and still survive? Drop your guess below and subscribe because this deep-sea scavenger can survive five whole years"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1082,7 +1084,8 @@
     "orca",
     "dragonfish",
     "mosasaur",
-    "hagfish"
+    "hagfish",
+    "giant isopod"
   ],
   "format_weights": {
     "weights": {
@@ -1287,7 +1290,8 @@
     "Who Wins: 1,500-Pound Colossal Squid vs 860-Volt Electric Eel?! \ud83e\udd4a": "duel",
     "The Deep Sea Dragonfish Has Red Flashlight Vision! \ud83d\udca1": "deep_dive",
     "The Mosasaur Had A Second Set Of Teeth In Its Throat! \ud83e\udd96": "deep_dive",
-    "Guess the Creepy Jawless Fish With No Bones! \ud83e\udd2f": "guess"
+    "Guess the Creepy Jawless Fish With No Bones! \ud83e\udd2f": "guess",
+    "Guess the Ocean Monster That Can Survive 5 Years Without Food! \ud83e\udd2f": "guess"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1802,6 +1806,16 @@
       "variants": {
         "voice": "narrator"
       }
+    },
+    {
+      "date": "2026-12-26",
+      "video_id": "mjS0asY1BcA",
+      "title": "Guess the Ocean Monster That Can Survive 5 Years Without Food! \ud83e\udd2f",
+      "category": "guess",
+      "hook_text": "SURVIVES FIVE YEARS WITHOUT FOOD",
+      "variants": {
+        "voice": "narrator"
+      }
     }
   ],
   "video_meta": {
@@ -2064,6 +2078,12 @@
       "date": "2026-12-25"
     },
     "jqE8as7lV-o": {
+      "variants": {
+        "voice": "narrator"
+      },
+      "date": "2026-12-26"
+    },
+    "mjS0asY1BcA": {
       "variants": {
         "voice": "narrator"
       },
