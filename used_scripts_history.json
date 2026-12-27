@@ -416,7 +416,9 @@
     "The Deep Sea Dragonfish Has Red Flashlight Vision! \ud83d\udca1",
     "The Mosasaur Had A Second Set Of Teeth In Its Throat! \ud83e\udd96",
     "Guess the Creepy Jawless Fish With No Bones! \ud83e\udd2f",
-    "Guess the Ocean Monster That Can Survive 5 Years Without Food! \ud83e\udd2f"
+    "Guess the Ocean Monster That Can Survive 5 Years Without Food! \ud83e\udd2f",
+    "Guess the 2,000-Meter Deep Giant Pacific Octopus! \ud83d\udc19",
+    "This Shark Lives 500 Years and Does Not Breed Until 150! \ud83e\udd88"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -835,7 +837,9 @@
     "The deep sea dragonfish stalks the pitch black ocean using a secret red spotlight. While normal sea creatures only see blue and green light, this fifteen centimeter predator secretes a specialized red beam to illuminate its victims completely by surprise. Its stomach is even lined with black pigment to hide the glow of swallowed meals from hungry enemies above. Which deep sea monster has the most terrifying superpower of all, and why does this vicious predator need a custom red flashlight because",
     "Mosasaurs had a second set of teeth planted deep inside their throats to drag victims down. Discovered first in a Maastricht limestone quarry in 1764, this giant lizard evolved double-hinged jaws to drag struggling victims straight down into its gullet. After dominating marine food webs when pliosaurs vanished, it finally went extinct 66 million years ago during the global K-Pg asteroid impact. Which of these ancient sea beasts would you fear swimming with the most? Drop your answer below and subscribe because",
     "This boneless marine nightmare has been sliming the ocean floor for 310 million years. When attacked by hungry predators, specialized skin glands release copious amounts of thick sticky slime to clog their gills instantly. Which of these bizarre jawless creatures would scare you the most? Drop your answer below and subscribe because this eel shaped marine scavenger has a skull but zero backbone and dates back three hundred ten million years.",
-    "This deep-sea scavenger can survive five whole years without eating a single meal. It looks like an oversized armor-plated cousin of the backyard woodlouse scuttling across the dark ocean floor. French zoologist Alphonse Milne Edwards first described the genus in 1879 after a specimen was hauled from the Gulf of Mexico. Which bizarre giant crustacean can go half a decade without food and still survive? Drop your guess below and subscribe because this deep-sea scavenger can survive five whole years"
+    "This deep-sea scavenger can survive five whole years without eating a single meal. It looks like an oversized armor-plated cousin of the backyard woodlouse scuttling across the dark ocean floor. French zoologist Alphonse Milne Edwards first described the genus in 1879 after a specimen was hauled from the Gulf of Mexico. Which bizarre giant crustacean can go half a decade without food and still survive? Drop your guess below and subscribe because this deep-sea scavenger can survive five whole years",
+    "You would freeze instantly swimming alongside the giant Pacific octopus at two thousand meters. Two true facts and one lie about this giant cephalopod. Fact one: it is the largest octopus species on earth. Fact two: it lives exclusively in warm tropical coral reefs. Fact three: it ranges from california north to alaska and across to japan. Which of these facts is the fake lie? Drop your answer below and subscribe because",
+    "The Greenland shark can live for an astonishing five hundred years, making it the longest-living vertebrate on Earth. Growing up to twenty-one feet long in the freezing Arctic depths, this massive predator does not even reach sexual maturity until one hundred and fifty years of age. Its flesh is totally toxic to mammals due to high levels of chemical compounds. Which of these bizarre deep sea creatures would scare you the most? Drop your answer below and subscribe because"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1085,14 +1089,16 @@
     "dragonfish",
     "mosasaur",
     "hagfish",
-    "giant isopod"
+    "giant isopod",
+    "giant pacific octopus",
+    "greenland shark"
   ],
   "format_weights": {
     "weights": {
-      "duel": 0.94,
-      "deep_dive": 0.96,
+      "deep_dive": 0.93,
+      "duel": 1.01,
       "guess": 1.19,
-      "quiz": 0.89
+      "quiz": 0.85
     },
     "top_titles": [
       "Who Wins: 20-Foot Crocodile vs. 160-Foot Deep Sea 'Jelly'?! \ud83e\udd2f",
@@ -1102,24 +1108,24 @@
       "Guess the Mysterious Ocean GIANT Only Seen 296 Times! \ud83e\udd2f"
     ],
     "stats": {
-      "duel": {
-        "videos": 16,
-        "avg_views": 610
-      },
       "deep_dive": {
-        "videos": 28,
-        "avg_views": 624
+        "videos": 29,
+        "avg_views": 604
+      },
+      "duel": {
+        "videos": 14,
+        "avg_views": 663
       },
       "guess": {
         "videos": 13,
         "avg_views": 810
       },
       "quiz": {
-        "videos": 3,
-        "avg_views": 512
+        "videos": 4,
+        "avg_views": 482
       }
     },
-    "date": "2026-12-26"
+    "date": "2026-12-27"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1291,7 +1297,9 @@
     "The Deep Sea Dragonfish Has Red Flashlight Vision! \ud83d\udca1": "deep_dive",
     "The Mosasaur Had A Second Set Of Teeth In Its Throat! \ud83e\udd96": "deep_dive",
     "Guess the Creepy Jawless Fish With No Bones! \ud83e\udd2f": "guess",
-    "Guess the Ocean Monster That Can Survive 5 Years Without Food! \ud83e\udd2f": "guess"
+    "Guess the Ocean Monster That Can Survive 5 Years Without Food! \ud83e\udd2f": "guess",
+    "Guess the 2,000-Meter Deep Giant Pacific Octopus! \ud83d\udc19": "quiz",
+    "This Shark Lives 500 Years and Does Not Breed Until 150! \ud83e\udd88": "deep_dive"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1816,6 +1824,16 @@
       "variants": {
         "voice": "narrator"
       }
+    },
+    {
+      "date": "2026-12-27",
+      "video_id": "-F5i7-84ECw",
+      "title": "This Shark Lives 500 Years and Does Not Breed Until 150! \ud83e\udd88",
+      "category": "deep_dive",
+      "hook_text": "LIVES FIVE HUNDRED YEARS OLD",
+      "variants": {
+        "voice": "kid"
+      }
     }
   ],
   "video_meta": {
@@ -2088,6 +2106,12 @@
         "voice": "narrator"
       },
       "date": "2026-12-26"
+    },
+    "-F5i7-84ECw": {
+      "variants": {
+        "voice": "kid"
+      },
+      "date": "2026-12-27"
     }
   },
   "experiment_results": {
