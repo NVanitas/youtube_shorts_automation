@@ -418,7 +418,8 @@
     "Guess the Creepy Jawless Fish With No Bones! \ud83e\udd2f",
     "Guess the Ocean Monster That Can Survive 5 Years Without Food! \ud83e\udd2f",
     "Guess the 2,000-Meter Deep Giant Pacific Octopus! \ud83d\udc19",
-    "This Shark Lives 500 Years and Does Not Breed Until 150! \ud83e\udd88"
+    "This Shark Lives 500 Years and Does Not Breed Until 150! \ud83e\udd88",
+    "Who Wins: The 3-Meter Moray Eel vs The Soft Blobfish! \ud83e\udd4a"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -839,7 +840,8 @@
     "This boneless marine nightmare has been sliming the ocean floor for 310 million years. When attacked by hungry predators, specialized skin glands release copious amounts of thick sticky slime to clog their gills instantly. Which of these bizarre jawless creatures would scare you the most? Drop your answer below and subscribe because this eel shaped marine scavenger has a skull but zero backbone and dates back three hundred ten million years.",
     "This deep-sea scavenger can survive five whole years without eating a single meal. It looks like an oversized armor-plated cousin of the backyard woodlouse scuttling across the dark ocean floor. French zoologist Alphonse Milne Edwards first described the genus in 1879 after a specimen was hauled from the Gulf of Mexico. Which bizarre giant crustacean can go half a decade without food and still survive? Drop your guess below and subscribe because this deep-sea scavenger can survive five whole years",
     "You would freeze instantly swimming alongside the giant Pacific octopus at two thousand meters. Two true facts and one lie about this giant cephalopod. Fact one: it is the largest octopus species on earth. Fact two: it lives exclusively in warm tropical coral reefs. Fact three: it ranges from california north to alaska and across to japan. Which of these facts is the fake lie? Drop your answer below and subscribe because",
-    "The Greenland shark can live for an astonishing five hundred years, making it the longest-living vertebrate on Earth. Growing up to twenty-one feet long in the freezing Arctic depths, this massive predator does not even reach sexual maturity until one hundred and fifty years of age. Its flesh is totally toxic to mammals due to high levels of chemical compounds. Which of these bizarre deep sea creatures would scare you the most? Drop your answer below and subscribe because"
+    "The Greenland shark can live for an astonishing five hundred years, making it the longest-living vertebrate on Earth. Growing up to twenty-one feet long in the freezing Arctic depths, this massive predator does not even reach sexual maturity until one hundred and fifty years of age. Its flesh is totally toxic to mammals due to high levels of chemical compounds. Which of these bizarre deep sea creatures would scare you the most? Drop your answer below and subscribe because",
+    "The moray eel uses a terrifying second set of pharyngeal jaws inside its throat to drag living prey directly into its stomach. Across two hundred different species spanning the globe, this apex hunter wields razor sharp teeth and unstoppable muscle power. Meanwhile, the gelatinous smooth head blobfish floats passively at crushing depths without a single active weapon to defend itself. Drop your answer below on who wins this matchup and subscribe because the moray eel uses a terrifying second set of pharyngeal jaws inside its throat to drag living prey directly into its stomach."
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1091,7 +1093,9 @@
     "hagfish",
     "giant isopod",
     "giant pacific octopus",
-    "greenland shark"
+    "greenland shark",
+    "moray eel",
+    "blobfish"
   ],
   "format_weights": {
     "weights": {
@@ -1299,7 +1303,8 @@
     "Guess the Creepy Jawless Fish With No Bones! \ud83e\udd2f": "guess",
     "Guess the Ocean Monster That Can Survive 5 Years Without Food! \ud83e\udd2f": "guess",
     "Guess the 2,000-Meter Deep Giant Pacific Octopus! \ud83d\udc19": "quiz",
-    "This Shark Lives 500 Years and Does Not Breed Until 150! \ud83e\udd88": "deep_dive"
+    "This Shark Lives 500 Years and Does Not Breed Until 150! \ud83e\udd88": "deep_dive",
+    "Who Wins: The 3-Meter Moray Eel vs The Soft Blobfish! \ud83e\udd4a": "duel"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1834,6 +1839,16 @@
       "variants": {
         "voice": "kid"
       }
+    },
+    {
+      "date": "2026-12-27",
+      "video_id": "dMoYA-VPQYw",
+      "title": "Who Wins: The 3-Meter Moray Eel vs The Soft Blobfish! \ud83e\udd4a",
+      "category": "duel",
+      "hook_text": "TWO JAWS TEAR FLESH",
+      "variants": {
+        "voice": "kid"
+      }
     }
   ],
   "video_meta": {
@@ -2108,6 +2123,12 @@
       "date": "2026-12-26"
     },
     "-F5i7-84ECw": {
+      "variants": {
+        "voice": "kid"
+      },
+      "date": "2026-12-27"
+    },
+    "dMoYA-VPQYw": {
       "variants": {
         "voice": "kid"
       },
