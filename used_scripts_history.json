@@ -419,7 +419,9 @@
     "Guess the Ocean Monster That Can Survive 5 Years Without Food! \ud83e\udd2f",
     "Guess the 2,000-Meter Deep Giant Pacific Octopus! \ud83d\udc19",
     "This Shark Lives 500 Years and Does Not Breed Until 150! \ud83e\udd88",
-    "Who Wins: The 3-Meter Moray Eel vs The Soft Blobfish! \ud83e\udd4a"
+    "Who Wins: The 3-Meter Moray Eel vs The Soft Blobfish! \ud83e\udd4a",
+    "Cuvier's Beaked Whale Dives 2,992 Meters Deep Into The Dark! \ud83d\udc0b",
+    "Guess the Killer Marine Animal With 3-Meter Fatal Tentacles! \ud83e\udd2f"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -841,7 +843,9 @@
     "This deep-sea scavenger can survive five whole years without eating a single meal. It looks like an oversized armor-plated cousin of the backyard woodlouse scuttling across the dark ocean floor. French zoologist Alphonse Milne Edwards first described the genus in 1879 after a specimen was hauled from the Gulf of Mexico. Which bizarre giant crustacean can go half a decade without food and still survive? Drop your guess below and subscribe because this deep-sea scavenger can survive five whole years",
     "You would freeze instantly swimming alongside the giant Pacific octopus at two thousand meters. Two true facts and one lie about this giant cephalopod. Fact one: it is the largest octopus species on earth. Fact two: it lives exclusively in warm tropical coral reefs. Fact three: it ranges from california north to alaska and across to japan. Which of these facts is the fake lie? Drop your answer below and subscribe because",
     "The Greenland shark can live for an astonishing five hundred years, making it the longest-living vertebrate on Earth. Growing up to twenty-one feet long in the freezing Arctic depths, this massive predator does not even reach sexual maturity until one hundred and fifty years of age. Its flesh is totally toxic to mammals due to high levels of chemical compounds. Which of these bizarre deep sea creatures would scare you the most? Drop your answer below and subscribe because",
-    "The moray eel uses a terrifying second set of pharyngeal jaws inside its throat to drag living prey directly into its stomach. Across two hundred different species spanning the globe, this apex hunter wields razor sharp teeth and unstoppable muscle power. Meanwhile, the gelatinous smooth head blobfish floats passively at crushing depths without a single active weapon to defend itself. Drop your answer below on who wins this matchup and subscribe because the moray eel uses a terrifying second set of pharyngeal jaws inside its throat to drag living prey directly into its stomach."
+    "The moray eel uses a terrifying second set of pharyngeal jaws inside its throat to drag living prey directly into its stomach. Across two hundred different species spanning the globe, this apex hunter wields razor sharp teeth and unstoppable muscle power. Meanwhile, the gelatinous smooth head blobfish floats passively at crushing depths without a single active weapon to defend itself. Drop your answer below on who wins this matchup and subscribe because the moray eel uses a terrifying second set of pharyngeal jaws inside its throat to drag living prey directly into its stomach.",
+    "Surviving nearly four hours underwater, Cuviers beaked whale braves pressure that would instantly crush a submarine. Facing immense pressure, this 3,100 kilogram titan hunts giant squid in pitch black depths. Meanwhile, the tiny immortal jellyfish defies aging entirely by reverting its cells back to a polyp stage through transdifferentiation when stressed. Which of these ocean legends impresses you more with their extreme survival skills? Drop your answer below and subscribe because",
+    "This cube shaped swimmer carries enough lethal neurotoxin to stop a human heart in minutes. Its translucent bell pulses silently through warm coastal waters while dragging up to fifteen tentacles per corner that stretch three meters long. Each tentacle holds millions of stinging cells releasing venom on contact. Which of these bizarre creatures would scare you the most? Drop your answer below and subscribe because this cube shaped swimmer carries enough lethal neurotoxin to stop a human heart in minutes."
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1095,14 +1099,17 @@
     "giant pacific octopus",
     "greenland shark",
     "moray eel",
-    "blobfish"
+    "blobfish",
+    "cuvier's beaked whale",
+    "immortal jellyfish",
+    "box jellyfish"
   ],
   "format_weights": {
     "weights": {
       "deep_dive": 0.93,
-      "duel": 1.01,
-      "guess": 1.19,
-      "quiz": 0.85
+      "duel": 0.99,
+      "guess": 1.2,
+      "quiz": 0.86
     },
     "top_titles": [
       "Who Wins: 20-Foot Crocodile vs. 160-Foot Deep Sea 'Jelly'?! \ud83e\udd2f",
@@ -1113,12 +1120,12 @@
     ],
     "stats": {
       "deep_dive": {
-        "videos": 29,
-        "avg_views": 604
+        "videos": 28,
+        "avg_views": 598
       },
       "duel": {
-        "videos": 14,
-        "avg_views": 663
+        "videos": 15,
+        "avg_views": 642
       },
       "guess": {
         "videos": 13,
@@ -1126,10 +1133,10 @@
       },
       "quiz": {
         "videos": 4,
-        "avg_views": 482
+        "avg_views": 484
       }
     },
-    "date": "2026-12-27"
+    "date": "2026-12-28"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1304,7 +1311,9 @@
     "Guess the Ocean Monster That Can Survive 5 Years Without Food! \ud83e\udd2f": "guess",
     "Guess the 2,000-Meter Deep Giant Pacific Octopus! \ud83d\udc19": "quiz",
     "This Shark Lives 500 Years and Does Not Breed Until 150! \ud83e\udd88": "deep_dive",
-    "Who Wins: The 3-Meter Moray Eel vs The Soft Blobfish! \ud83e\udd4a": "duel"
+    "Who Wins: The 3-Meter Moray Eel vs The Soft Blobfish! \ud83e\udd4a": "duel",
+    "Cuvier's Beaked Whale Dives 2,992 Meters Deep Into The Dark! \ud83d\udc0b": "duel",
+    "Guess the Killer Marine Animal With 3-Meter Fatal Tentacles! \ud83e\udd2f": "guess"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1864,6 +1873,16 @@
       "variants": {
         "voice": "kid"
       }
+    },
+    {
+      "date": "2026-12-28",
+      "video_id": "8H6kTTWHQOM",
+      "title": "Guess the Killer Marine Animal With 3-Meter Fatal Tentacles! \ud83e\udd2f",
+      "category": "guess",
+      "hook_text": "ITS TENTACLES KILL HUMANS FAST",
+      "variants": {
+        "voice": "narrator"
+      }
     }
   ],
   "video_meta": {
@@ -2148,6 +2167,12 @@
         "voice": "kid"
       },
       "date": "2026-12-27"
+    },
+    "8H6kTTWHQOM": {
+      "variants": {
+        "voice": "narrator"
+      },
+      "date": "2026-12-28"
     }
   },
   "experiment_results": {
