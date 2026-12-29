@@ -422,7 +422,8 @@
     "Who Wins: The 3-Meter Moray Eel vs The Soft Blobfish! \ud83e\udd4a",
     "Cuvier's Beaked Whale Dives 2,992 Meters Deep Into The Dark! \ud83d\udc0b",
     "Guess the Killer Marine Animal With 3-Meter Fatal Tentacles! \ud83e\udd2f",
-    "Guess the 30-Centimeter Sea Monster With Needle Teeth! \ud83e\uddb7"
+    "Guess the 30-Centimeter Sea Monster With Needle Teeth! \ud83e\uddb7",
+    "The Elasmosaurus Grew A 23-Foot Neck With 72 Vertebrae! \ud83e\udd96"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -847,7 +848,8 @@
     "The moray eel uses a terrifying second set of pharyngeal jaws inside its throat to drag living prey directly into its stomach. Across two hundred different species spanning the globe, this apex hunter wields razor sharp teeth and unstoppable muscle power. Meanwhile, the gelatinous smooth head blobfish floats passively at crushing depths without a single active weapon to defend itself. Drop your answer below on who wins this matchup and subscribe because the moray eel uses a terrifying second set of pharyngeal jaws inside its throat to drag living prey directly into its stomach.",
     "Surviving nearly four hours underwater, Cuviers beaked whale braves pressure that would instantly crush a submarine. Facing immense pressure, this 3,100 kilogram titan hunts giant squid in pitch black depths. Meanwhile, the tiny immortal jellyfish defies aging entirely by reverting its cells back to a polyp stage through transdifferentiation when stressed. Which of these ocean legends impresses you more with their extreme survival skills? Drop your answer below and subscribe because",
     "This cube shaped swimmer carries enough lethal neurotoxin to stop a human heart in minutes. Its translucent bell pulses silently through warm coastal waters while dragging up to fifteen tentacles per corner that stretch three meters long. Each tentacle holds millions of stinging cells releasing venom on contact. Which of these bizarre creatures would scare you the most? Drop your answer below and subscribe because this cube shaped swimmer carries enough lethal neurotoxin to stop a human heart in minutes.",
-    "This twilight zone predator grows to just thirty centimeters long yet carries teeth so massive they cannot even fit inside its mouth. It hunts six hundred meters deep in tropical oceans using glowing photophores along its belly to match sunlight from above. It migrates vertically every single night to feed on smaller fish in the dark. Which twilight zone hunter hides these impossibly long needle teeth and glowing belly lights? Drop your answer in the comments and subscribe because"
+    "This twilight zone predator grows to just thirty centimeters long yet carries teeth so massive they cannot even fit inside its mouth. It hunts six hundred meters deep in tropical oceans using glowing photophores along its belly to match sunlight from above. It migrates vertically every single night to feed on smaller fish in the dark. Which twilight zone hunter hides these impossibly long needle teeth and glowing belly lights? Drop your answer in the comments and subscribe because",
+    "Elasmosaurus dragged a ridiculous twenty-three-foot neck around while hunting with a tiny head. This prehistoric marine reptile swam using four paddle-like limbs while a tiny head hunted with fang-like teeth. Which of these bizarre prehistoric creatures would scare you the most? Drop your answer below and subscribe because"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1105,41 +1107,42 @@
     "cuvier's beaked whale",
     "immortal jellyfish",
     "box jellyfish",
-    "viperfish"
+    "viperfish",
+    "elasmosaurus"
   ],
   "format_weights": {
     "weights": {
-      "deep_dive": 0.93,
-      "duel": 0.99,
-      "guess": 1.2,
-      "quiz": 0.86
+      "deep_dive": 0.92,
+      "duel": 1.01,
+      "guess": 1.18,
+      "quiz": 0.87
     },
     "top_titles": [
       "Who Wins: 20-Foot Crocodile vs. 160-Foot Deep Sea 'Jelly'?! \ud83e\udd2f",
       "The Viperfish Has Invisibility Powers Glowing In The Dark! \ud83d\udca1",
-      "The Goblin Shark: Its Mouth DETACHES To Eat! \ud83e\udd2f",
       "The Hagfish Slimes Its Enemies With Pure Protein! \ud83e\udd2e",
-      "Guess the Mysterious Ocean GIANT Only Seen 296 Times! \ud83e\udd2f"
+      "Guess the Mysterious Ocean GIANT Only Seen 296 Times! \ud83e\udd2f",
+      "The Lionfish Has Venomous Spines That Are Pure Pure Chaos! \ud83e\udd81"
     ],
     "stats": {
       "deep_dive": {
-        "videos": 28,
-        "avg_views": 598
+        "videos": 27,
+        "avg_views": 577
       },
       "duel": {
         "videos": 15,
         "avg_views": 642
       },
       "guess": {
-        "videos": 13,
-        "avg_views": 810
+        "videos": 14,
+        "avg_views": 775
       },
       "quiz": {
         "videos": 4,
-        "avg_views": 484
+        "avg_views": 485
       }
     },
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1317,7 +1320,8 @@
     "Who Wins: The 3-Meter Moray Eel vs The Soft Blobfish! \ud83e\udd4a": "duel",
     "Cuvier's Beaked Whale Dives 2,992 Meters Deep Into The Dark! \ud83d\udc0b": "duel",
     "Guess the Killer Marine Animal With 3-Meter Fatal Tentacles! \ud83e\udd2f": "guess",
-    "Guess the 30-Centimeter Sea Monster With Needle Teeth! \ud83e\uddb7": "guess"
+    "Guess the 30-Centimeter Sea Monster With Needle Teeth! \ud83e\uddb7": "guess",
+    "The Elasmosaurus Grew A 23-Foot Neck With 72 Vertebrae! \ud83e\udd96": "deep_dive"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1897,6 +1901,16 @@
       "variants": {
         "voice": "narrator"
       }
+    },
+    {
+      "date": "2026-12-29",
+      "video_id": "p4GozykqYjc",
+      "title": "The Elasmosaurus Grew A 23-Foot Neck With 72 Vertebrae! \ud83e\udd96",
+      "category": "deep_dive",
+      "hook_text": "A NECK LONGER THAN A BUS",
+      "variants": {
+        "voice": "kid"
+      }
     }
   ],
   "video_meta": {
@@ -2191,6 +2205,12 @@
     "OScX_koIrp8": {
       "variants": {
         "voice": "narrator"
+      },
+      "date": "2026-12-29"
+    },
+    "p4GozykqYjc": {
+      "variants": {
+        "voice": "kid"
       },
       "date": "2026-12-29"
     }
