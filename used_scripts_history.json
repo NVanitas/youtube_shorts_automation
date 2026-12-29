@@ -421,7 +421,8 @@
     "This Shark Lives 500 Years and Does Not Breed Until 150! \ud83e\udd88",
     "Who Wins: The 3-Meter Moray Eel vs The Soft Blobfish! \ud83e\udd4a",
     "Cuvier's Beaked Whale Dives 2,992 Meters Deep Into The Dark! \ud83d\udc0b",
-    "Guess the Killer Marine Animal With 3-Meter Fatal Tentacles! \ud83e\udd2f"
+    "Guess the Killer Marine Animal With 3-Meter Fatal Tentacles! \ud83e\udd2f",
+    "Guess the 30-Centimeter Sea Monster With Needle Teeth! \ud83e\uddb7"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -845,7 +846,8 @@
     "The Greenland shark can live for an astonishing five hundred years, making it the longest-living vertebrate on Earth. Growing up to twenty-one feet long in the freezing Arctic depths, this massive predator does not even reach sexual maturity until one hundred and fifty years of age. Its flesh is totally toxic to mammals due to high levels of chemical compounds. Which of these bizarre deep sea creatures would scare you the most? Drop your answer below and subscribe because",
     "The moray eel uses a terrifying second set of pharyngeal jaws inside its throat to drag living prey directly into its stomach. Across two hundred different species spanning the globe, this apex hunter wields razor sharp teeth and unstoppable muscle power. Meanwhile, the gelatinous smooth head blobfish floats passively at crushing depths without a single active weapon to defend itself. Drop your answer below on who wins this matchup and subscribe because the moray eel uses a terrifying second set of pharyngeal jaws inside its throat to drag living prey directly into its stomach.",
     "Surviving nearly four hours underwater, Cuviers beaked whale braves pressure that would instantly crush a submarine. Facing immense pressure, this 3,100 kilogram titan hunts giant squid in pitch black depths. Meanwhile, the tiny immortal jellyfish defies aging entirely by reverting its cells back to a polyp stage through transdifferentiation when stressed. Which of these ocean legends impresses you more with their extreme survival skills? Drop your answer below and subscribe because",
-    "This cube shaped swimmer carries enough lethal neurotoxin to stop a human heart in minutes. Its translucent bell pulses silently through warm coastal waters while dragging up to fifteen tentacles per corner that stretch three meters long. Each tentacle holds millions of stinging cells releasing venom on contact. Which of these bizarre creatures would scare you the most? Drop your answer below and subscribe because this cube shaped swimmer carries enough lethal neurotoxin to stop a human heart in minutes."
+    "This cube shaped swimmer carries enough lethal neurotoxin to stop a human heart in minutes. Its translucent bell pulses silently through warm coastal waters while dragging up to fifteen tentacles per corner that stretch three meters long. Each tentacle holds millions of stinging cells releasing venom on contact. Which of these bizarre creatures would scare you the most? Drop your answer below and subscribe because this cube shaped swimmer carries enough lethal neurotoxin to stop a human heart in minutes.",
+    "This twilight zone predator grows to just thirty centimeters long yet carries teeth so massive they cannot even fit inside its mouth. It hunts six hundred meters deep in tropical oceans using glowing photophores along its belly to match sunlight from above. It migrates vertically every single night to feed on smaller fish in the dark. Which twilight zone hunter hides these impossibly long needle teeth and glowing belly lights? Drop your answer in the comments and subscribe because"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1102,7 +1104,8 @@
     "blobfish",
     "cuvier's beaked whale",
     "immortal jellyfish",
-    "box jellyfish"
+    "box jellyfish",
+    "viperfish"
   ],
   "format_weights": {
     "weights": {
@@ -1313,7 +1316,8 @@
     "This Shark Lives 500 Years and Does Not Breed Until 150! \ud83e\udd88": "deep_dive",
     "Who Wins: The 3-Meter Moray Eel vs The Soft Blobfish! \ud83e\udd4a": "duel",
     "Cuvier's Beaked Whale Dives 2,992 Meters Deep Into The Dark! \ud83d\udc0b": "duel",
-    "Guess the Killer Marine Animal With 3-Meter Fatal Tentacles! \ud83e\udd2f": "guess"
+    "Guess the Killer Marine Animal With 3-Meter Fatal Tentacles! \ud83e\udd2f": "guess",
+    "Guess the 30-Centimeter Sea Monster With Needle Teeth! \ud83e\uddb7": "guess"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1883,6 +1887,16 @@
       "variants": {
         "voice": "narrator"
       }
+    },
+    {
+      "date": "2026-12-29",
+      "video_id": "OScX_koIrp8",
+      "title": "Guess the 30-Centimeter Sea Monster With Needle Teeth! \ud83e\uddb7",
+      "category": "guess",
+      "hook_text": "TEETH TOO LONG FOR MOUTH",
+      "variants": {
+        "voice": "narrator"
+      }
     }
   ],
   "video_meta": {
@@ -2173,6 +2187,12 @@
         "voice": "narrator"
       },
       "date": "2026-12-28"
+    },
+    "OScX_koIrp8": {
+      "variants": {
+        "voice": "narrator"
+      },
+      "date": "2026-12-29"
     }
   },
   "experiment_results": {
