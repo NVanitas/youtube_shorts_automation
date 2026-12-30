@@ -425,7 +425,8 @@
     "Guess the 30-Centimeter Sea Monster With Needle Teeth! \ud83e\uddb7",
     "The Elasmosaurus Grew A 23-Foot Neck With 72 Vertebrae! \ud83e\udd96",
     "The Tiny Blue-Ringed Octopus Holds Lethal Neurotoxin! \ud83d\udc19",
-    "The Liopleurodon Tracked Prey Using A Built-In Radar Organ! \ud83e\udd96"
+    "The Liopleurodon Tracked Prey Using A Built-In Radar Organ! \ud83e\udd96",
+    "The Extinct Ammonite Used Jet Propulsion To Escape Predators! \ud83d\ude80"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -853,7 +854,8 @@
     "This twilight zone predator grows to just thirty centimeters long yet carries teeth so massive they cannot even fit inside its mouth. It hunts six hundred meters deep in tropical oceans using glowing photophores along its belly to match sunlight from above. It migrates vertically every single night to feed on smaller fish in the dark. Which twilight zone hunter hides these impossibly long needle teeth and glowing belly lights? Drop your answer in the comments and subscribe because",
     "Elasmosaurus dragged a ridiculous twenty-three-foot neck around while hunting with a tiny head. This prehistoric marine reptile swam using four paddle-like limbs while a tiny head hunted with fang-like teeth. Which of these bizarre prehistoric creatures would scare you the most? Drop your answer below and subscribe because",
     "The blue-ringed octopus packs venom powerful enough to end twenty-six adult lives instantly. This fifteen-centimeter marine predator hides in Pacific and Indian Ocean tide pools flashing electric blue warning rings. When threatened by crabs or humans, its venom shuts down motor nerves while victims stay fully conscious. Which of these tiny venomous killers would scare you the most? Drop your answer below and subscribe because",
-    "The Jurassic marine reptile Liopleurodon tracked its prey using a specialized sensory organ on its snout. This eight-meter apex predator hunted fish and cephalopods across European oceans one hundred sixty million years ago. Despite movie myths exaggerating its size to twenty-five meters, this pliosaur relied on sophisticated underwater smelling to locate hidden meals. Which prehistoric reptile would terrify you the most in the water? Drop your answer below and subscribe because the Jurassic marine reptile Liopleurodon tracked its prey using a specialized sensory organ on its snout."
+    "The Jurassic marine reptile Liopleurodon tracked its prey using a specialized sensory organ on its snout. This eight-meter apex predator hunted fish and cephalopods across European oceans one hundred sixty million years ago. Despite movie myths exaggerating its size to twenty-five meters, this pliosaur relied on sophisticated underwater smelling to locate hidden meals. Which prehistoric reptile would terrify you the most in the water? Drop your answer below and subscribe because the Jurassic marine reptile Liopleurodon tracked its prey using a specialized sensory organ on its snout.",
+    "Prehistoric ammonites used built-in rocket propulsion to blast backward away from hungry aquatic predators. This cephalopod forced water through a specialized funnel organ to blast backward away from hungry predators. With over ten thousand diverse species growing up to massive sizes, their intricate coiled shells mapped entire geologic epochs. Which of these prehistoric mollusks would amaze you the most? Drop your answer below and subscribe because the extinct ammonite ruled ancient oceans for over three hundred million years using built-in jet propulsion."
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1114,7 +1116,8 @@
     "viperfish",
     "elasmosaurus",
     "blue-ringed octopus",
-    "liopleurodon"
+    "liopleurodon",
+    "ammonite"
   ],
   "format_weights": {
     "weights": {
@@ -1329,7 +1332,8 @@
     "Guess the 30-Centimeter Sea Monster With Needle Teeth! \ud83e\uddb7": "guess",
     "The Elasmosaurus Grew A 23-Foot Neck With 72 Vertebrae! \ud83e\udd96": "deep_dive",
     "The Tiny Blue-Ringed Octopus Holds Lethal Neurotoxin! \ud83d\udc19": "deep_dive",
-    "The Liopleurodon Tracked Prey Using A Built-In Radar Organ! \ud83e\udd96": "deep_dive"
+    "The Liopleurodon Tracked Prey Using A Built-In Radar Organ! \ud83e\udd96": "deep_dive",
+    "The Extinct Ammonite Used Jet Propulsion To Escape Predators! \ud83d\ude80": "deep_dive"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1929,6 +1933,16 @@
       "variants": {
         "voice": "narrator"
       }
+    },
+    {
+      "date": "2026-12-30",
+      "video_id": "11i913Hjd_g",
+      "title": "The Extinct Ammonite Used Jet Propulsion To Escape Predators! \ud83d\ude80",
+      "category": "deep_dive",
+      "hook_text": "BUILT-IN ROCKET PROPULSION",
+      "variants": {
+        "voice": "kid"
+      }
     }
   ],
   "video_meta": {
@@ -2235,6 +2249,12 @@
     "Qyo4hU1fgwA": {
       "variants": {
         "voice": "narrator"
+      },
+      "date": "2026-12-30"
+    },
+    "11i913Hjd_g": {
+      "variants": {
+        "voice": "kid"
       },
       "date": "2026-12-30"
     }
