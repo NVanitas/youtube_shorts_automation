@@ -423,7 +423,9 @@
     "Cuvier's Beaked Whale Dives 2,992 Meters Deep Into The Dark! \ud83d\udc0b",
     "Guess the Killer Marine Animal With 3-Meter Fatal Tentacles! \ud83e\udd2f",
     "Guess the 30-Centimeter Sea Monster With Needle Teeth! \ud83e\uddb7",
-    "The Elasmosaurus Grew A 23-Foot Neck With 72 Vertebrae! \ud83e\udd96"
+    "The Elasmosaurus Grew A 23-Foot Neck With 72 Vertebrae! \ud83e\udd96",
+    "The Tiny Blue-Ringed Octopus Holds Lethal Neurotoxin! \ud83d\udc19",
+    "The Liopleurodon Tracked Prey Using A Built-In Radar Organ! \ud83e\udd96"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -849,7 +851,9 @@
     "Surviving nearly four hours underwater, Cuviers beaked whale braves pressure that would instantly crush a submarine. Facing immense pressure, this 3,100 kilogram titan hunts giant squid in pitch black depths. Meanwhile, the tiny immortal jellyfish defies aging entirely by reverting its cells back to a polyp stage through transdifferentiation when stressed. Which of these ocean legends impresses you more with their extreme survival skills? Drop your answer below and subscribe because",
     "This cube shaped swimmer carries enough lethal neurotoxin to stop a human heart in minutes. Its translucent bell pulses silently through warm coastal waters while dragging up to fifteen tentacles per corner that stretch three meters long. Each tentacle holds millions of stinging cells releasing venom on contact. Which of these bizarre creatures would scare you the most? Drop your answer below and subscribe because this cube shaped swimmer carries enough lethal neurotoxin to stop a human heart in minutes.",
     "This twilight zone predator grows to just thirty centimeters long yet carries teeth so massive they cannot even fit inside its mouth. It hunts six hundred meters deep in tropical oceans using glowing photophores along its belly to match sunlight from above. It migrates vertically every single night to feed on smaller fish in the dark. Which twilight zone hunter hides these impossibly long needle teeth and glowing belly lights? Drop your answer in the comments and subscribe because",
-    "Elasmosaurus dragged a ridiculous twenty-three-foot neck around while hunting with a tiny head. This prehistoric marine reptile swam using four paddle-like limbs while a tiny head hunted with fang-like teeth. Which of these bizarre prehistoric creatures would scare you the most? Drop your answer below and subscribe because"
+    "Elasmosaurus dragged a ridiculous twenty-three-foot neck around while hunting with a tiny head. This prehistoric marine reptile swam using four paddle-like limbs while a tiny head hunted with fang-like teeth. Which of these bizarre prehistoric creatures would scare you the most? Drop your answer below and subscribe because",
+    "The blue-ringed octopus packs venom powerful enough to end twenty-six adult lives instantly. This fifteen-centimeter marine predator hides in Pacific and Indian Ocean tide pools flashing electric blue warning rings. When threatened by crabs or humans, its venom shuts down motor nerves while victims stay fully conscious. Which of these tiny venomous killers would scare you the most? Drop your answer below and subscribe because",
+    "The Jurassic marine reptile Liopleurodon tracked its prey using a specialized sensory organ on its snout. This eight-meter apex predator hunted fish and cephalopods across European oceans one hundred sixty million years ago. Despite movie myths exaggerating its size to twenty-five meters, this pliosaur relied on sophisticated underwater smelling to locate hidden meals. Which prehistoric reptile would terrify you the most in the water? Drop your answer below and subscribe because the Jurassic marine reptile Liopleurodon tracked its prey using a specialized sensory organ on its snout."
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1108,14 +1112,16 @@
     "immortal jellyfish",
     "box jellyfish",
     "viperfish",
-    "elasmosaurus"
+    "elasmosaurus",
+    "blue-ringed octopus",
+    "liopleurodon"
   ],
   "format_weights": {
     "weights": {
-      "deep_dive": 0.92,
-      "duel": 1.01,
-      "guess": 1.18,
-      "quiz": 0.87
+      "duel": 1.0,
+      "deep_dive": 0.91,
+      "guess": 1.21,
+      "quiz": 0.88
     },
     "top_titles": [
       "Who Wins: 20-Foot Crocodile vs. 160-Foot Deep Sea 'Jelly'?! \ud83e\udd2f",
@@ -1125,13 +1131,13 @@
       "The Lionfish Has Venomous Spines That Are Pure Pure Chaos! \ud83e\udd81"
     ],
     "stats": {
-      "deep_dive": {
-        "videos": 27,
-        "avg_views": 577
-      },
       "duel": {
-        "videos": 15,
-        "avg_views": 642
+        "videos": 14,
+        "avg_views": 615
+      },
+      "deep_dive": {
+        "videos": 28,
+        "avg_views": 554
       },
       "guess": {
         "videos": 14,
@@ -1139,10 +1145,10 @@
       },
       "quiz": {
         "videos": 4,
-        "avg_views": 485
+        "avg_views": 486
       }
     },
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1321,7 +1327,9 @@
     "Cuvier's Beaked Whale Dives 2,992 Meters Deep Into The Dark! \ud83d\udc0b": "duel",
     "Guess the Killer Marine Animal With 3-Meter Fatal Tentacles! \ud83e\udd2f": "guess",
     "Guess the 30-Centimeter Sea Monster With Needle Teeth! \ud83e\uddb7": "guess",
-    "The Elasmosaurus Grew A 23-Foot Neck With 72 Vertebrae! \ud83e\udd96": "deep_dive"
+    "The Elasmosaurus Grew A 23-Foot Neck With 72 Vertebrae! \ud83e\udd96": "deep_dive",
+    "The Tiny Blue-Ringed Octopus Holds Lethal Neurotoxin! \ud83d\udc19": "deep_dive",
+    "The Liopleurodon Tracked Prey Using A Built-In Radar Organ! \ud83e\udd96": "deep_dive"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1911,6 +1919,16 @@
       "variants": {
         "voice": "kid"
       }
+    },
+    {
+      "date": "2026-12-30",
+      "video_id": "Qyo4hU1fgwA",
+      "title": "The Liopleurodon Tracked Prey Using A Built-In Radar Organ! \ud83e\udd96",
+      "category": "deep_dive",
+      "hook_text": "SENSES PREY WITH ITS NOSE",
+      "variants": {
+        "voice": "narrator"
+      }
     }
   ],
   "video_meta": {
@@ -2213,6 +2231,12 @@
         "voice": "kid"
       },
       "date": "2026-12-29"
+    },
+    "Qyo4hU1fgwA": {
+      "variants": {
+        "voice": "narrator"
+      },
+      "date": "2026-12-30"
     }
   },
   "experiment_results": {
