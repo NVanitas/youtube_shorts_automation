@@ -426,7 +426,9 @@
     "The Elasmosaurus Grew A 23-Foot Neck With 72 Vertebrae! \ud83e\udd96",
     "The Tiny Blue-Ringed Octopus Holds Lethal Neurotoxin! \ud83d\udc19",
     "The Liopleurodon Tracked Prey Using A Built-In Radar Organ! \ud83e\udd96",
-    "The Extinct Ammonite Used Jet Propulsion To Escape Predators! \ud83d\ude80"
+    "The Extinct Ammonite Used Jet Propulsion To Escape Predators! \ud83d\ude80",
+    "Stonefish vs Japanese Spider Crab: The Ultimate Lethal Showdown! \ud83e\udd80",
+    "The Pelican Eel Unhinges A Giant Pouch To Swallow Prey Whole! \ud83e\udd85"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -855,7 +857,9 @@
     "Elasmosaurus dragged a ridiculous twenty-three-foot neck around while hunting with a tiny head. This prehistoric marine reptile swam using four paddle-like limbs while a tiny head hunted with fang-like teeth. Which of these bizarre prehistoric creatures would scare you the most? Drop your answer below and subscribe because",
     "The blue-ringed octopus packs venom powerful enough to end twenty-six adult lives instantly. This fifteen-centimeter marine predator hides in Pacific and Indian Ocean tide pools flashing electric blue warning rings. When threatened by crabs or humans, its venom shuts down motor nerves while victims stay fully conscious. Which of these tiny venomous killers would scare you the most? Drop your answer below and subscribe because",
     "The Jurassic marine reptile Liopleurodon tracked its prey using a specialized sensory organ on its snout. This eight-meter apex predator hunted fish and cephalopods across European oceans one hundred sixty million years ago. Despite movie myths exaggerating its size to twenty-five meters, this pliosaur relied on sophisticated underwater smelling to locate hidden meals. Which prehistoric reptile would terrify you the most in the water? Drop your answer below and subscribe because the Jurassic marine reptile Liopleurodon tracked its prey using a specialized sensory organ on its snout.",
-    "Prehistoric ammonites used built-in rocket propulsion to blast backward away from hungry aquatic predators. This cephalopod forced water through a specialized funnel organ to blast backward away from hungry predators. With over ten thousand diverse species growing up to massive sizes, their intricate coiled shells mapped entire geologic epochs. Which of these prehistoric mollusks would amaze you the most? Drop your answer below and subscribe because the extinct ammonite ruled ancient oceans for over three hundred million years using built-in jet propulsion."
+    "Prehistoric ammonites used built-in rocket propulsion to blast backward away from hungry aquatic predators. This cephalopod forced water through a specialized funnel organ to blast backward away from hungry predators. With over ten thousand diverse species growing up to massive sizes, their intricate coiled shells mapped entire geologic epochs. Which of these prehistoric mollusks would amaze you the most? Drop your answer below and subscribe because the extinct ammonite ruled ancient oceans for over three hundred million years using built-in jet propulsion.",
+    "The stonefish packs venom so potent that a single sting can kill a human. Facing off against it is the Japanese giant spider crab holding the record for the largest leg-span of any arthropod at 3.75 meters across. While the stonefish packs a lethal toxic punch its rival brings massive armor and sheer size spanning nearly twelve feet wide. Which of these bizarre marine heavyweights would scare you the most? Drop your answer below and subscribe because the stonefish is",
+    "The pelican eel unhinges a massive expandable jaw to swallow prey twice its own size whole. Living in the deep ocean, this strange fish carries a pouch reminiscent of a pelican that stretches out to trap meals in the dark abyss. Its whip-like tail ends in a glowing pink organ that lures unsuspecting victims right into its trap. Which of these bizarre deep sea creatures scares you the most? Drop your answer below and subscribe because"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1117,41 +1121,44 @@
     "elasmosaurus",
     "blue-ringed octopus",
     "liopleurodon",
-    "ammonite"
+    "ammonite",
+    "stonefish",
+    "japanese spider crab",
+    "gulper eel"
   ],
   "format_weights": {
     "weights": {
-      "duel": 1.0,
-      "deep_dive": 0.91,
-      "guess": 1.21,
-      "quiz": 0.88
+      "guess": 1.15,
+      "quiz": 0.89,
+      "deep_dive": 0.96,
+      "duel": 0.95
     },
     "top_titles": [
-      "Who Wins: 20-Foot Crocodile vs. 160-Foot Deep Sea 'Jelly'?! \ud83e\udd2f",
       "The Viperfish Has Invisibility Powers Glowing In The Dark! \ud83d\udca1",
       "The Hagfish Slimes Its Enemies With Pure Protein! \ud83e\udd2e",
       "Guess the Mysterious Ocean GIANT Only Seen 296 Times! \ud83e\udd2f",
-      "The Lionfish Has Venomous Spines That Are Pure Pure Chaos! \ud83e\udd81"
+      "The Lionfish Has Venomous Spines That Are Pure Pure Chaos! \ud83e\udd81",
+      "Stonefish Venom: Modern Killer vs. Ammonite's Armored Legacy! \ud83d\udc80"
     ],
     "stats": {
-      "duel": {
-        "videos": 14,
-        "avg_views": 615
-      },
-      "deep_dive": {
-        "videos": 28,
-        "avg_views": 554
-      },
       "guess": {
-        "videos": 14,
-        "avg_views": 775
+        "videos": 16,
+        "avg_views": 704
       },
       "quiz": {
         "videos": 4,
-        "avg_views": 486
+        "avg_views": 487
+      },
+      "deep_dive": {
+        "videos": 27,
+        "avg_views": 568
+      },
+      "duel": {
+        "videos": 13,
+        "avg_views": 563
       }
     },
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1333,7 +1340,9 @@
     "The Elasmosaurus Grew A 23-Foot Neck With 72 Vertebrae! \ud83e\udd96": "deep_dive",
     "The Tiny Blue-Ringed Octopus Holds Lethal Neurotoxin! \ud83d\udc19": "deep_dive",
     "The Liopleurodon Tracked Prey Using A Built-In Radar Organ! \ud83e\udd96": "deep_dive",
-    "The Extinct Ammonite Used Jet Propulsion To Escape Predators! \ud83d\ude80": "deep_dive"
+    "The Extinct Ammonite Used Jet Propulsion To Escape Predators! \ud83d\ude80": "deep_dive",
+    "Stonefish vs Japanese Spider Crab: The Ultimate Lethal Showdown! \ud83e\udd80": "duel",
+    "The Pelican Eel Unhinges A Giant Pouch To Swallow Prey Whole! \ud83e\udd85": "deep_dive"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1943,6 +1952,16 @@
       "variants": {
         "voice": "kid"
       }
+    },
+    {
+      "date": "2026-12-31",
+      "video_id": "sCFISQNwN7w",
+      "title": "Stonefish vs Japanese Spider Crab: The Ultimate Lethal Showdown! \ud83e\udd80",
+      "category": "duel",
+      "hook_text": "ONE STING IS FATAL",
+      "variants": {
+        "voice": "kid"
+      }
     }
   ],
   "video_meta": {
@@ -2257,6 +2276,12 @@
         "voice": "kid"
       },
       "date": "2026-12-30"
+    },
+    "sCFISQNwN7w": {
+      "variants": {
+        "voice": "kid"
+      },
+      "date": "2026-12-31"
     }
   },
   "experiment_results": {
