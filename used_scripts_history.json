@@ -428,7 +428,9 @@
     "The Liopleurodon Tracked Prey Using A Built-In Radar Organ! \ud83e\udd96",
     "The Extinct Ammonite Used Jet Propulsion To Escape Predators! \ud83d\ude80",
     "Stonefish vs Japanese Spider Crab: The Ultimate Lethal Showdown! \ud83e\udd80",
-    "The Pelican Eel Unhinges A Giant Pouch To Swallow Prey Whole! \ud83e\udd85"
+    "The Pelican Eel Unhinges A Giant Pouch To Swallow Prey Whole! \ud83e\udd85",
+    "The Midnight Zone Crushes Humans With 1,000 Atmospheres! \ud83c\udf11",
+    "The Coconut Octopus Walks On Two Legs And Builds Armor! \ud83e\udd65"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -859,7 +861,9 @@
     "The Jurassic marine reptile Liopleurodon tracked its prey using a specialized sensory organ on its snout. This eight-meter apex predator hunted fish and cephalopods across European oceans one hundred sixty million years ago. Despite movie myths exaggerating its size to twenty-five meters, this pliosaur relied on sophisticated underwater smelling to locate hidden meals. Which prehistoric reptile would terrify you the most in the water? Drop your answer below and subscribe because the Jurassic marine reptile Liopleurodon tracked its prey using a specialized sensory organ on its snout.",
     "Prehistoric ammonites used built-in rocket propulsion to blast backward away from hungry aquatic predators. This cephalopod forced water through a specialized funnel organ to blast backward away from hungry predators. With over ten thousand diverse species growing up to massive sizes, their intricate coiled shells mapped entire geologic epochs. Which of these prehistoric mollusks would amaze you the most? Drop your answer below and subscribe because the extinct ammonite ruled ancient oceans for over three hundred million years using built-in jet propulsion.",
     "The stonefish packs venom so potent that a single sting can kill a human. Facing off against it is the Japanese giant spider crab holding the record for the largest leg-span of any arthropod at 3.75 meters across. While the stonefish packs a lethal toxic punch its rival brings massive armor and sheer size spanning nearly twelve feet wide. Which of these bizarre marine heavyweights would scare you the most? Drop your answer below and subscribe because the stonefish is",
-    "The pelican eel unhinges a massive expandable jaw to swallow prey twice its own size whole. Living in the deep ocean, this strange fish carries a pouch reminiscent of a pelican that stretches out to trap meals in the dark abyss. Its whip-like tail ends in a glowing pink organ that lures unsuspecting victims right into its trap. Which of these bizarre deep sea creatures scares you the most? Drop your answer below and subscribe because"
+    "The pelican eel unhinges a massive expandable jaw to swallow prey twice its own size whole. Living in the deep ocean, this strange fish carries a pouch reminiscent of a pelican that stretches out to trap meals in the dark abyss. Its whip-like tail ends in a glowing pink organ that lures unsuspecting victims right into its trap. Which of these bizarre deep sea creatures scares you the most? Drop your answer below and subscribe because",
+    "Your lungs would collapse instantly into a paper cup at one thousand meters deep. At this depth hydrostatic pressure reaches a crushing one hundred megapascals forcing your lungs to collapse instantly like a paper cup. Total darkness rules this realm where bioluminescent anglerfish use glowing lures to hunt ghostlike prey in total silence. Which of these extreme ocean depths would terrify you the most? Drop your answer below and subscribe because plunging one thousand meters deep into the midnight zone",
+    "Armed with human garbage, the coconut octopus sprints across sandy seabeds using only two legs. Fact one: this medium-sized cephalopod collects discarded coconut shells and seashells to build portable underground armor. Fact two: it is one of only two octopus species on earth known to use bipedal walking. Which of these two bizarre traits is actually a fabricated lie, or are both true facts? Drop your answer below and subscribe because the coconut octopus walks upright on two legs across sandy ocean floors."
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1124,7 +1128,9 @@
     "ammonite",
     "stonefish",
     "japanese spider crab",
-    "gulper eel"
+    "gulper eel",
+    "the midnight zone where light never reaches",
+    "coconut octopus"
   ],
   "format_weights": {
     "weights": {
@@ -1342,7 +1348,9 @@
     "The Liopleurodon Tracked Prey Using A Built-In Radar Organ! \ud83e\udd96": "deep_dive",
     "The Extinct Ammonite Used Jet Propulsion To Escape Predators! \ud83d\ude80": "deep_dive",
     "Stonefish vs Japanese Spider Crab: The Ultimate Lethal Showdown! \ud83e\udd80": "duel",
-    "The Pelican Eel Unhinges A Giant Pouch To Swallow Prey Whole! \ud83e\udd85": "deep_dive"
+    "The Pelican Eel Unhinges A Giant Pouch To Swallow Prey Whole! \ud83e\udd85": "deep_dive",
+    "The Midnight Zone Crushes Humans With 1,000 Atmospheres! \ud83c\udf11": "deep_dive",
+    "The Coconut Octopus Walks On Two Legs And Builds Armor! \ud83e\udd65": "quiz"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1962,6 +1970,16 @@
       "variants": {
         "voice": "kid"
       }
+    },
+    {
+      "date": "2026-12-31",
+      "video_id": "718TSwA46eM",
+      "title": "The Coconut Octopus Walks On Two Legs And Builds Armor! \ud83e\udd65",
+      "category": "quiz",
+      "hook_text": "SPRINTS ON TWO LEGS",
+      "variants": {
+        "voice": "narrator"
+      }
     }
   ],
   "video_meta": {
@@ -2280,6 +2298,12 @@
     "sCFISQNwN7w": {
       "variants": {
         "voice": "kid"
+      },
+      "date": "2026-12-31"
+    },
+    "718TSwA46eM": {
+      "variants": {
+        "voice": "narrator"
       },
       "date": "2026-12-31"
     }
