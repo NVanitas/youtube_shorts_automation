@@ -431,7 +431,8 @@
     "The Pelican Eel Unhinges A Giant Pouch To Swallow Prey Whole! \ud83e\udd85",
     "The Midnight Zone Crushes Humans With 1,000 Atmospheres! \ud83c\udf11",
     "The Coconut Octopus Walks On Two Legs And Builds Armor! \ud83e\udd65",
-    "The Helicoprion Wore A Buzzsaw Jaw Inside Its Mouth! \ud83e\udd88"
+    "The Helicoprion Wore A Buzzsaw Jaw Inside Its Mouth! \ud83e\udd88",
+    "Harmful Algal Blooms Create Toxic Dead Zones That Suffocate Oceans! \u2620\ufe0f"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -865,7 +866,8 @@
     "The pelican eel unhinges a massive expandable jaw to swallow prey twice its own size whole. Living in the deep ocean, this strange fish carries a pouch reminiscent of a pelican that stretches out to trap meals in the dark abyss. Its whip-like tail ends in a glowing pink organ that lures unsuspecting victims right into its trap. Which of these bizarre deep sea creatures scares you the most? Drop your answer below and subscribe because",
     "Your lungs would collapse instantly into a paper cup at one thousand meters deep. At this depth hydrostatic pressure reaches a crushing one hundred megapascals forcing your lungs to collapse instantly like a paper cup. Total darkness rules this realm where bioluminescent anglerfish use glowing lures to hunt ghostlike prey in total silence. Which of these extreme ocean depths would terrify you the most? Drop your answer below and subscribe because plunging one thousand meters deep into the midnight zone",
     "Armed with human garbage, the coconut octopus sprints across sandy seabeds using only two legs. Fact one: this medium-sized cephalopod collects discarded coconut shells and seashells to build portable underground armor. Fact two: it is one of only two octopus species on earth known to use bipedal walking. Which of these two bizarre traits is actually a fabricated lie, or are both true facts? Drop your answer below and subscribe because the coconut octopus walks upright on two legs across sandy ocean floors.",
-    "Growing up to twelve meters long, Helicoprion sliced prey with a relentless conveyor belt of teeth. Growing up to twelve meters long during the Permian period, this pelagic predator used its spiral saw to slice soft-bodied cephalopods and extract shelled nautiloids. Its fused tooth whorls kept adding new rows as it aged, creating a conveyor belt of death. Which prehistoric predator would scare you the most? Drop your answer below and subscribe because"
+    "Growing up to twelve meters long, Helicoprion sliced prey with a relentless conveyor belt of teeth. Growing up to twelve meters long during the Permian period, this pelagic predator used its spiral saw to slice soft-bodied cephalopods and extract shelled nautiloids. Its fused tooth whorls kept adding new rows as it aged, creating a conveyor belt of death. Which prehistoric predator would scare you the most? Drop your answer below and subscribe because",
+    "Toxic algal sludge creates sprawling underwater dead zones where nothing living can possibly survive. These harmful algal blooms release potent natural toxins and trigger massive bacteria decomposition that strips oxygen completely out of the water. When these suffocating zones cover vast areas for months, entire marine ecosystems collapse under chemical pollution and agricultural runoff. Which of these toxic coastal disasters would scare you the most? Drop your answer below and subscribe because toxic red tides create massive underwater dead zones where zero fish or plants can survive."
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1133,7 +1135,8 @@
     "gulper eel",
     "the midnight zone where light never reaches",
     "coconut octopus",
-    "helicoprion"
+    "helicoprion",
+    "red tides and toxic algae blooms"
   ],
   "format_weights": {
     "weights": {
@@ -1354,7 +1357,8 @@
     "The Pelican Eel Unhinges A Giant Pouch To Swallow Prey Whole! \ud83e\udd85": "deep_dive",
     "The Midnight Zone Crushes Humans With 1,000 Atmospheres! \ud83c\udf11": "deep_dive",
     "The Coconut Octopus Walks On Two Legs And Builds Armor! \ud83e\udd65": "quiz",
-    "The Helicoprion Wore A Buzzsaw Jaw Inside Its Mouth! \ud83e\udd88": "deep_dive"
+    "The Helicoprion Wore A Buzzsaw Jaw Inside Its Mouth! \ud83e\udd88": "deep_dive",
+    "Harmful Algal Blooms Create Toxic Dead Zones That Suffocate Oceans! \u2620\ufe0f": "deep_dive"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1993,6 +1997,16 @@
       "variants": {
         "voice": "kid"
       }
+    },
+    {
+      "date": "2027-01-01",
+      "video_id": "9Zmo7RlWue0",
+      "title": "Harmful Algal Blooms Create Toxic Dead Zones That Suffocate Oceans! \u2620\ufe0f",
+      "category": "deep_dive",
+      "hook_text": "TOTAL ECOSYSTEM COLLAPSE",
+      "variants": {
+        "voice": "narrator"
+      }
     }
   ],
   "video_meta": {
@@ -2323,6 +2337,12 @@
     "mtxS24azJ10": {
       "variants": {
         "voice": "kid"
+      },
+      "date": "2027-01-01"
+    },
+    "9Zmo7RlWue0": {
+      "variants": {
+        "voice": "narrator"
       },
       "date": "2027-01-01"
     }
