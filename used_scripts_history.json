@@ -430,7 +430,8 @@
     "Stonefish vs Japanese Spider Crab: The Ultimate Lethal Showdown! \ud83e\udd80",
     "The Pelican Eel Unhinges A Giant Pouch To Swallow Prey Whole! \ud83e\udd85",
     "The Midnight Zone Crushes Humans With 1,000 Atmospheres! \ud83c\udf11",
-    "The Coconut Octopus Walks On Two Legs And Builds Armor! \ud83e\udd65"
+    "The Coconut Octopus Walks On Two Legs And Builds Armor! \ud83e\udd65",
+    "The Helicoprion Wore A Buzzsaw Jaw Inside Its Mouth! \ud83e\udd88"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -863,7 +864,8 @@
     "The stonefish packs venom so potent that a single sting can kill a human. Facing off against it is the Japanese giant spider crab holding the record for the largest leg-span of any arthropod at 3.75 meters across. While the stonefish packs a lethal toxic punch its rival brings massive armor and sheer size spanning nearly twelve feet wide. Which of these bizarre marine heavyweights would scare you the most? Drop your answer below and subscribe because the stonefish is",
     "The pelican eel unhinges a massive expandable jaw to swallow prey twice its own size whole. Living in the deep ocean, this strange fish carries a pouch reminiscent of a pelican that stretches out to trap meals in the dark abyss. Its whip-like tail ends in a glowing pink organ that lures unsuspecting victims right into its trap. Which of these bizarre deep sea creatures scares you the most? Drop your answer below and subscribe because",
     "Your lungs would collapse instantly into a paper cup at one thousand meters deep. At this depth hydrostatic pressure reaches a crushing one hundred megapascals forcing your lungs to collapse instantly like a paper cup. Total darkness rules this realm where bioluminescent anglerfish use glowing lures to hunt ghostlike prey in total silence. Which of these extreme ocean depths would terrify you the most? Drop your answer below and subscribe because plunging one thousand meters deep into the midnight zone",
-    "Armed with human garbage, the coconut octopus sprints across sandy seabeds using only two legs. Fact one: this medium-sized cephalopod collects discarded coconut shells and seashells to build portable underground armor. Fact two: it is one of only two octopus species on earth known to use bipedal walking. Which of these two bizarre traits is actually a fabricated lie, or are both true facts? Drop your answer below and subscribe because the coconut octopus walks upright on two legs across sandy ocean floors."
+    "Armed with human garbage, the coconut octopus sprints across sandy seabeds using only two legs. Fact one: this medium-sized cephalopod collects discarded coconut shells and seashells to build portable underground armor. Fact two: it is one of only two octopus species on earth known to use bipedal walking. Which of these two bizarre traits is actually a fabricated lie, or are both true facts? Drop your answer below and subscribe because the coconut octopus walks upright on two legs across sandy ocean floors.",
+    "Growing up to twelve meters long, Helicoprion sliced prey with a relentless conveyor belt of teeth. Growing up to twelve meters long during the Permian period, this pelagic predator used its spiral saw to slice soft-bodied cephalopods and extract shelled nautiloids. Its fused tooth whorls kept adding new rows as it aged, creating a conveyor belt of death. Which prehistoric predator would scare you the most? Drop your answer below and subscribe because"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1130,14 +1132,15 @@
     "japanese spider crab",
     "gulper eel",
     "the midnight zone where light never reaches",
-    "coconut octopus"
+    "coconut octopus",
+    "helicoprion"
   ],
   "format_weights": {
     "weights": {
-      "guess": 1.15,
-      "quiz": 0.89,
-      "deep_dive": 0.96,
-      "duel": 0.95
+      "quiz": 0.9,
+      "deep_dive": 0.94,
+      "duel": 0.96,
+      "guess": 1.17
     },
     "top_titles": [
       "The Viperfish Has Invisibility Powers Glowing In The Dark! \ud83d\udca1",
@@ -1147,24 +1150,24 @@
       "Stonefish Venom: Modern Killer vs. Ammonite's Armored Legacy! \ud83d\udc80"
     ],
     "stats": {
-      "guess": {
-        "videos": 16,
-        "avg_views": 704
-      },
       "quiz": {
         "videos": 4,
-        "avg_views": 487
+        "avg_views": 488
       },
       "deep_dive": {
-        "videos": 27,
-        "avg_views": 568
+        "videos": 28,
+        "avg_views": 554
       },
       "duel": {
         "videos": 13,
         "avg_views": 563
+      },
+      "guess": {
+        "videos": 15,
+        "avg_views": 712
       }
     },
-    "date": "2026-12-31"
+    "date": "2027-01-01"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1350,7 +1353,8 @@
     "Stonefish vs Japanese Spider Crab: The Ultimate Lethal Showdown! \ud83e\udd80": "duel",
     "The Pelican Eel Unhinges A Giant Pouch To Swallow Prey Whole! \ud83e\udd85": "deep_dive",
     "The Midnight Zone Crushes Humans With 1,000 Atmospheres! \ud83c\udf11": "deep_dive",
-    "The Coconut Octopus Walks On Two Legs And Builds Armor! \ud83e\udd65": "quiz"
+    "The Coconut Octopus Walks On Two Legs And Builds Armor! \ud83e\udd65": "quiz",
+    "The Helicoprion Wore A Buzzsaw Jaw Inside Its Mouth! \ud83e\udd88": "deep_dive"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -1430,15 +1434,14 @@
   ],
   "strategy": {
     "rules": [
-      "Focus every Short on a single specific creature with a bizarre physical adaptation rather than broad ecosystem or historical topics.",
-      "Start titles with strong action verbs, specific numbers, or direct comparison rivalries instead of vague existential questions.",
-      "Begin the very first sentence with a hard biological fact or shocking physical action within the first three seconds.",
-      "Avoid starting sentences with generic filler phrases like 'Did you know' or 'Ever wondered what'.",
-      "Keep total duration between 33 and 40 seconds to maintain high audience retention on the initial test loop.",
-      "Use high-contrast hook text on screen for gross or lethal mechanics like slime or venom to stop the scroll immediately."
+      "Focus topics exclusively on single bizarre animals with extreme biological superpowers, avoiding abstract geography, general phenomena, or freshwater disasters.",
+      "Use direct versus matchups or specific body part shockers in titles instead of generic landscape or geological descriptions.",
+      "Start the first sentence immediately with an active, shocking physical trait or numerical stat rather than hypothetical questions or imagination prompts.",
+      "Keep total duration strictly between 24 and 40 seconds to maintain high viewer retention for the algorithm test audience.",
+      "Avoid overly speculative or clickbait sci-fi themes like 'immortal aliens' and stick to verified, bizarre paleontology or deep-sea biology facts."
     ],
-    "summary_pt": "O padr\u00e3o revela que os Shorts de melhor desempenho focam em uma \u00fanica criatura espec\u00edfica com uma adapta\u00e7\u00e3o f\u00edsica bizarra ou confronto direto, usando t\u00edtulos agressivos e abrindo a primeira frase diretamente com um fato biol\u00f3gico impressionante, sem perguntas vagas ou introdu\u00e7\u00f5es gen\u00e9ricas. Em contrapartida, os piores v\u00eddeos abordam conceitos amplos, mist\u00e9rios abstratos ou come\u00e7am com 'Voc\u00ea sabia que...', o que faz o p\u00fablico deslizar o dedo imediatamente durante os primeiros segundos do teste do YouTube.",
-    "date": "2026-12-25"
+    "summary_pt": "O padr\u00e3o revela que os Shorts de sucesso focam em animais espec\u00edficos com superpoderes biol\u00f3gicos bizarros, combates diretos ou falas num\u00e9ricas diretas logo na primeira frase. Em contrapartida, os v\u00eddeos que falharam abordaram temas abstratos como geologia submarina, vulc\u00f5es, lagos de \u00e1gua doce ou teorias especulativas. Para crescer, o canal deve abandonar cen\u00e1rios e focar exclusivamente em criaturas extremas e f\u00f3sseis marinhos com ganchos diretos e agressivos.",
+    "date": "2027-01-01"
   },
   "uploads": [
     {
@@ -1980,6 +1983,16 @@
       "variants": {
         "voice": "narrator"
       }
+    },
+    {
+      "date": "2027-01-01",
+      "video_id": "mtxS24azJ10",
+      "title": "The Helicoprion Wore A Buzzsaw Jaw Inside Its Mouth! \ud83e\udd88",
+      "category": "deep_dive",
+      "hook_text": "CONVEYOR BELT OF TEETH",
+      "variants": {
+        "voice": "kid"
+      }
     }
   ],
   "video_meta": {
@@ -2306,19 +2319,25 @@
         "voice": "narrator"
       },
       "date": "2026-12-31"
+    },
+    "mtxS24azJ10": {
+      "variants": {
+        "voice": "kid"
+      },
+      "date": "2027-01-01"
     }
   },
   "experiment_results": {
     "voice": {
       "narrator": {
-        "videos": 18,
-        "mean_views": 803,
-        "median_views": 1005
+        "videos": 25,
+        "mean_views": 656,
+        "median_views": 889
       },
       "kid": {
-        "videos": 18,
-        "mean_views": 690,
-        "median_views": 972
+        "videos": 24,
+        "mean_views": 576,
+        "median_views": 411
       }
     }
   }
