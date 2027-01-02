@@ -432,7 +432,9 @@
     "The Midnight Zone Crushes Humans With 1,000 Atmospheres! \ud83c\udf11",
     "The Coconut Octopus Walks On Two Legs And Builds Armor! \ud83e\udd65",
     "The Helicoprion Wore A Buzzsaw Jaw Inside Its Mouth! \ud83e\udd88",
-    "Harmful Algal Blooms Create Toxic Dead Zones That Suffocate Oceans! \u2620\ufe0f"
+    "Harmful Algal Blooms Create Toxic Dead Zones That Suffocate Oceans! \u2620\ufe0f",
+    "The Black Swallower Can Eat Prey Twice Its Own Size! \ud83d\udc1f",
+    "The Venomous Lionfish Has 18 Poisonous Spines! \ud83e\udd81"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -867,7 +869,9 @@
     "Your lungs would collapse instantly into a paper cup at one thousand meters deep. At this depth hydrostatic pressure reaches a crushing one hundred megapascals forcing your lungs to collapse instantly like a paper cup. Total darkness rules this realm where bioluminescent anglerfish use glowing lures to hunt ghostlike prey in total silence. Which of these extreme ocean depths would terrify you the most? Drop your answer below and subscribe because plunging one thousand meters deep into the midnight zone",
     "Armed with human garbage, the coconut octopus sprints across sandy seabeds using only two legs. Fact one: this medium-sized cephalopod collects discarded coconut shells and seashells to build portable underground armor. Fact two: it is one of only two octopus species on earth known to use bipedal walking. Which of these two bizarre traits is actually a fabricated lie, or are both true facts? Drop your answer below and subscribe because the coconut octopus walks upright on two legs across sandy ocean floors.",
     "Growing up to twelve meters long, Helicoprion sliced prey with a relentless conveyor belt of teeth. Growing up to twelve meters long during the Permian period, this pelagic predator used its spiral saw to slice soft-bodied cephalopods and extract shelled nautiloids. Its fused tooth whorls kept adding new rows as it aged, creating a conveyor belt of death. Which prehistoric predator would scare you the most? Drop your answer below and subscribe because",
-    "Toxic algal sludge creates sprawling underwater dead zones where nothing living can possibly survive. These harmful algal blooms release potent natural toxins and trigger massive bacteria decomposition that strips oxygen completely out of the water. When these suffocating zones cover vast areas for months, entire marine ecosystems collapse under chemical pollution and agricultural runoff. Which of these toxic coastal disasters would scare you the most? Drop your answer below and subscribe because toxic red tides create massive underwater dead zones where zero fish or plants can survive."
+    "Toxic algal sludge creates sprawling underwater dead zones where nothing living can possibly survive. These harmful algal blooms release potent natural toxins and trigger massive bacteria decomposition that strips oxygen completely out of the water. When these suffocating zones cover vast areas for months, entire marine ecosystems collapse under chemical pollution and agricultural runoff. Which of these toxic coastal disasters would scare you the most? Drop your answer below and subscribe because toxic red tides create massive underwater dead zones where zero fish or plants can survive.",
+    "The black swallower can consume entire fish larger than its own body. Floating two thousand meters down in pitch black tropical waters, this small deep sea predator uses an expandable stomach that stretches like a thin balloon. After eating oversized prey, the meals decompose before digestion finishes, releasing gas that floats the fish helplessly to the surface. Which of these bizarre ocean monsters would scare you the most? Drop your answer below and subscribe because the black swallower can consume entire fish larger than its own body.",
+    "Two of these lionfish facts are real and one is a total lie. Fact one: lionfish boast majestic dorsal fins tipped with potent venomous spines. Fact two: these invasive marine fish can survive indefinitely out of water walking on land. Fact three: they have established themselves as invasive species across the Atlantic ocean. The fake lie is fact two because lionfish cannot walk on land. Can you spot the trick? Drop your answer below and subscribe because"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1136,41 +1140,43 @@
     "the midnight zone where light never reaches",
     "coconut octopus",
     "helicoprion",
-    "red tides and toxic algae blooms"
+    "red tides and toxic algae blooms",
+    "black swallower",
+    "lionfish"
   ],
   "format_weights": {
     "weights": {
-      "quiz": 0.9,
-      "deep_dive": 0.94,
-      "duel": 0.96,
-      "guess": 1.17
+      "guess": 1.2,
+      "deep_dive": 0.9,
+      "quiz": 1.06,
+      "duel": 0.95
     },
     "top_titles": [
       "The Viperfish Has Invisibility Powers Glowing In The Dark! \ud83d\udca1",
       "The Hagfish Slimes Its Enemies With Pure Protein! \ud83e\udd2e",
       "Guess the Mysterious Ocean GIANT Only Seen 296 Times! \ud83e\udd2f",
       "The Lionfish Has Venomous Spines That Are Pure Pure Chaos! \ud83e\udd81",
-      "Stonefish Venom: Modern Killer vs. Ammonite's Armored Legacy! \ud83d\udc80"
+      "The Great White Shark Has A Massive Liver That Powers Its Warm Blood! \ud83e\udd88"
     ],
     "stats": {
-      "quiz": {
-        "videos": 4,
-        "avg_views": 488
-      },
-      "deep_dive": {
-        "videos": 28,
-        "avg_views": 554
-      },
-      "duel": {
-        "videos": 13,
-        "avg_views": 563
-      },
       "guess": {
         "videos": 15,
         "avg_views": 712
+      },
+      "deep_dive": {
+        "videos": 29,
+        "avg_views": 510
+      },
+      "quiz": {
+        "videos": 3,
+        "avg_views": 647
+      },
+      "duel": {
+        "videos": 13,
+        "avg_views": 539
       }
     },
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   "title_formats": {
     "This Tiny Shark Bites HUGE Chunks Out of Great Whites! \ud83e\udd88": "deep_dive",
@@ -1358,7 +1364,9 @@
     "The Midnight Zone Crushes Humans With 1,000 Atmospheres! \ud83c\udf11": "deep_dive",
     "The Coconut Octopus Walks On Two Legs And Builds Armor! \ud83e\udd65": "quiz",
     "The Helicoprion Wore A Buzzsaw Jaw Inside Its Mouth! \ud83e\udd88": "deep_dive",
-    "Harmful Algal Blooms Create Toxic Dead Zones That Suffocate Oceans! \u2620\ufe0f": "deep_dive"
+    "Harmful Algal Blooms Create Toxic Dead Zones That Suffocate Oceans! \u2620\ufe0f": "deep_dive",
+    "The Black Swallower Can Eat Prey Twice Its Own Size! \ud83d\udc1f": "deep_dive",
+    "The Venomous Lionfish Has 18 Poisonous Spines! \ud83e\udd81": "quiz"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -2007,6 +2015,16 @@
       "variants": {
         "voice": "narrator"
       }
+    },
+    {
+      "date": "2027-01-02",
+      "video_id": "v5BGKq7LUB8",
+      "title": "The Venomous Lionfish Has 18 Poisonous Spines! \ud83e\udd81",
+      "category": "quiz",
+      "hook_text": "TWO OF THESE FACTS ARE REAL",
+      "variants": {
+        "voice": "narrator"
+      }
     }
   ],
   "video_meta": {
@@ -2345,6 +2363,12 @@
         "voice": "narrator"
       },
       "date": "2027-01-01"
+    },
+    "v5BGKq7LUB8": {
+      "variants": {
+        "voice": "narrator"
+      },
+      "date": "2027-01-02"
     }
   },
   "experiment_results": {
