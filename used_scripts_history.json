@@ -434,7 +434,8 @@
     "The Helicoprion Wore A Buzzsaw Jaw Inside Its Mouth! \ud83e\udd88",
     "Harmful Algal Blooms Create Toxic Dead Zones That Suffocate Oceans! \u2620\ufe0f",
     "The Black Swallower Can Eat Prey Twice Its Own Size! \ud83d\udc1f",
-    "The Venomous Lionfish Has 18 Poisonous Spines! \ud83e\udd81"
+    "The Venomous Lionfish Has 18 Poisonous Spines! \ud83e\udd81",
+    "Leafy Seadragon vs Lions Mane Jellyfish Size Showdown! \ud83e\udd4a"
   ],
   "used_scripts": [
     "Here are three psychological facts that will mess with your head! One, your brain can't create new faces in dreams, every person you dream of is someone you've seen! Two, if you announce your goals to others, you are less likely to succeed. Three, the average person tells four lies a day. Hit subscribe if you didn't lie today!",
@@ -871,7 +872,8 @@
     "Growing up to twelve meters long, Helicoprion sliced prey with a relentless conveyor belt of teeth. Growing up to twelve meters long during the Permian period, this pelagic predator used its spiral saw to slice soft-bodied cephalopods and extract shelled nautiloids. Its fused tooth whorls kept adding new rows as it aged, creating a conveyor belt of death. Which prehistoric predator would scare you the most? Drop your answer below and subscribe because",
     "Toxic algal sludge creates sprawling underwater dead zones where nothing living can possibly survive. These harmful algal blooms release potent natural toxins and trigger massive bacteria decomposition that strips oxygen completely out of the water. When these suffocating zones cover vast areas for months, entire marine ecosystems collapse under chemical pollution and agricultural runoff. Which of these toxic coastal disasters would scare you the most? Drop your answer below and subscribe because toxic red tides create massive underwater dead zones where zero fish or plants can survive.",
     "The black swallower can consume entire fish larger than its own body. Floating two thousand meters down in pitch black tropical waters, this small deep sea predator uses an expandable stomach that stretches like a thin balloon. After eating oversized prey, the meals decompose before digestion finishes, releasing gas that floats the fish helplessly to the surface. Which of these bizarre ocean monsters would scare you the most? Drop your answer below and subscribe because the black swallower can consume entire fish larger than its own body.",
-    "Two of these lionfish facts are real and one is a total lie. Fact one: lionfish boast majestic dorsal fins tipped with potent venomous spines. Fact two: these invasive marine fish can survive indefinitely out of water walking on land. Fact three: they have established themselves as invasive species across the Atlantic ocean. The fake lie is fact two because lionfish cannot walk on land. Can you spot the trick? Drop your answer below and subscribe because"
+    "Two of these lionfish facts are real and one is a total lie. Fact one: lionfish boast majestic dorsal fins tipped with potent venomous spines. Fact two: these invasive marine fish can survive indefinitely out of water walking on land. Fact three: they have established themselves as invasive species across the Atlantic ocean. The fake lie is fact two because lionfish cannot walk on land. Can you spot the trick? Drop your answer below and subscribe because",
+    "A giant lion's mane jellyfish drags venomous tentacles stretching an astonishing 120 feet. Meanwhile, the delicate leafy seadragon relies purely on 7-foot body camouflage and transparent pectoral fins to drift safely away from predators. Which of these two ocean icons is your favorite fighter? Drop your answer below and subscribe because"
   ],
   "used_fallbacks": {
     "facts": [],
@@ -1142,7 +1144,9 @@
     "helicoprion",
     "red tides and toxic algae blooms",
     "black swallower",
-    "lionfish"
+    "lionfish",
+    "leafy seadragon",
+    "lion's mane jellyfish"
   ],
   "format_weights": {
     "weights": {
@@ -1366,7 +1370,8 @@
     "The Helicoprion Wore A Buzzsaw Jaw Inside Its Mouth! \ud83e\udd88": "deep_dive",
     "Harmful Algal Blooms Create Toxic Dead Zones That Suffocate Oceans! \u2620\ufe0f": "deep_dive",
     "The Black Swallower Can Eat Prey Twice Its Own Size! \ud83d\udc1f": "deep_dive",
-    "The Venomous Lionfish Has 18 Poisonous Spines! \ud83e\udd81": "quiz"
+    "The Venomous Lionfish Has 18 Poisonous Spines! \ud83e\udd81": "quiz",
+    "Leafy Seadragon vs Lions Mane Jellyfish Size Showdown! \ud83e\udd4a": "duel"
   },
   "compiled_ids": [
     "8rnIHmScydQ",
@@ -2025,6 +2030,16 @@
       "variants": {
         "voice": "narrator"
       }
+    },
+    {
+      "date": "2027-01-02",
+      "video_id": "TJfsyKcUjow",
+      "title": "Leafy Seadragon vs Lions Mane Jellyfish Size Showdown! \ud83e\udd4a",
+      "category": "duel",
+      "hook_text": "120 FEET OF VENOM",
+      "variants": {
+        "voice": "kid"
+      }
     }
   ],
   "video_meta": {
@@ -2367,6 +2382,12 @@
     "v5BGKq7LUB8": {
       "variants": {
         "voice": "narrator"
+      },
+      "date": "2027-01-02"
+    },
+    "TJfsyKcUjow": {
+      "variants": {
+        "voice": "kid"
       },
       "date": "2027-01-02"
     }
